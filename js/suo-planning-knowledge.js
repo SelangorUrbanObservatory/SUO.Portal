@@ -9,9 +9,36 @@
  const link=q=>"knowledge-hub/?q="+encodeURIComponent(q);
  const expand=q=>normalize(q).replace(/\btransit oriented development\b/g,"tod").replace(/\bland use\b/g,"guna tanah").replace(/\bvillage\b/g,"kampung").replace(/\bforest reserve\b/g,"hutan simpan kekal").replace(/\bsolar farm\b/g,"ladang solar").replace(/\bsocial impact assessment\b/g,"sia").replace(/\btourism\b/g,"pelancongan").replace(/\bdefinition\b/g,"takrifan").replace(/\bpublic transport\b/g,"pengangkutan awam");
  function rank(q,title,body,aliases=[]){const ts=tokens(q),head=normalize(title),hay=normalize(body);let n=0,hit=0;for(const t of ts){if(has(head,t)){n+=5;hit++}else if(has(hay,t)){n+=2;hit++}}for(const a of aliases){const k=normalize(a);if(k&&has(q,k))n+=k.includes(" ")?12:7}return {n,hit,ratio:hit/Math.max(1,ts.length)}}
+ let pageCache;
+ const loadPages=()=>pageCache||(pageCache=fetch("data/suo-page-index-manifest.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(async m=>(await Promise.allSettled(m.files.map(u=>fetch("data/"+u).then(r=>{if(!r.ok)throw Error(r.status);return r.json()})))).flatMap(r=>r.status==="fulfilled"?r.value.documents:[])).catch(e=>{pageCache=null;throw e}));
+ async function pageAnswer(q,db){
+  const terms=tokens(q).filter(t=>!["cari","find","buka","open","senarai","list","dokumen","document","pdf","rujukan","garis","panduan","manual","dasar","policy","piawaian","standard","minimum","berapa","maksud","definisi","takrifan","syarat","keperluan","requirement","requirements","what","which","page","halaman","suo"].includes(t));
+  if(!terms.length)return null;
+  let indexed;try{indexed=await loadPages()}catch(e){return null}
+  const hits=[];
+  for(const d of indexed){
+   const doc=db.documents.find(x=>x.id===d.id&&x.available);if(!doc)continue;
+   const title=normalize(doc.title);
+   const specific=terms.filter(t=>!has(title,t));
+   for(const p of d.pages){
+    const words=new Set(p.terms);
+    const match=terms.filter(t=>words.has(t));
+    const bodyMatch=specific.filter(t=>words.has(t));
+    if(!match.length||specific.length&&!bodyMatch.length)continue;
+    const covered=terms.filter(t=>words.has(t)||has(title,t));
+    if(covered.length/terms.length<.67)continue;
+    const score=covered.length*4+bodyMatch.length*3+match.length+terms.filter(t=>has(title,t)).length*2;
+    hits.push({doc,page:p.page,match,score});
+   }
+  }
+  hits.sort((a,b)=>b.score-a.score||a.page-b.page);
+  const best=hits[0];if(!best)return null;
+  const picked=hits.filter(x=>x.score>=best.score-3).slice(0,4);
+  return {title:"Padanan kandungan dokumen",badge:"CARIAN HALAMAN PDF",summary:"Saya menemui halaman yang mengandungi kata kunci berkaitan. Padanan ini menunjukkan lokasi rujukan, bukan pengesahan ketetapan atau jawapan berangka.",insights:picked.map(x=>({label:"Halaman PDF "+x.page,title:x.doc.title,text:"Kata kunci: "+x.match.join(", ")})),sources:picked.map(x=>x.doc.title+" · PDF hlm. "+x.page),actions:[...new Set(picked.map(x=>x.doc.title))].map(t=>({label:"Baca "+t,url:link(t)}))};
+ }
  async function answer(raw){
   const q=expand(raw),ts=tokens(q);if(!ts.length)return null;
-  const docIntent=/\b(dokumen|pdf|rujukan|guideline|document|library|perpustakaan|katalog|garis panduan|manual|dasar|policy|piawaian|standard|takrifan|definisi|maksud|tod|zpt|ksas|kpu|mp\d+|gtn[123]|zoning|kampung|sia|akta|ladang solar|pelancongan)\b/.test(q);
+  const docIntent=/\b(dokumen|pdf|rujukan|guideline|document|library|perpustakaan|katalog|garis panduan|manual|dasar|policy|piawaian|standard|takrifan|definisi|maksud|tod|zpt|ksas|kpu|mp\d+|gtn[123]|zon neutralisasi|anjakan|densiti|nisbah plot|tahfiz|zoning|kampung|sia|akta|ladang solar|pelancongan)\b/.test(q);
   if(!docIntent)return null;
   if(/\b(buka|open|cari|find|senarai|list)\b/.test(q)&&/\b(dashboard|aplikasi|geoportal|storymap)\b/.test(q)&&!/\b(dokumen|pdf|rujukan)\b/.test(q))return null;
   const [db,g]=await load();
@@ -30,6 +57,7 @@
   if(facts.length&&!allList&&!(/\b(cari|buka|senarai|find|open|list)\b/.test(q)&&catalogue)){
    return {title:facts[0].title,badge:"RUJUKAN PERANCANGAN",summary:escape(facts[0].text)+"<br><small>Rujukan sumber disemak; pemakaian semasa perlu disahkan. Rekod ini bukan keputusan kelulusan.</small>",insights:facts.slice(1).map(x=>({label:x.kind,title:x.title,text:x.text+" · "+x.source})),sources:[...new Set(facts.map(x=>x.source))],actions:[...new Set(facts.map(x=>x.query).filter(Boolean))].map(x=>({label:"Rujuk "+x,url:link(x)}))};
   }
+  if(!allList&&!/\b(cari|buka|senarai|find|open|list)\b/.test(q)){const page=await pageAnswer(q,db);if(page)return page;}
   if(matches.length||allList){
    const list=allList?db.documents.filter(x=>x.available).slice(0,4):matches;
    return {title:"Dokumen rujukan SUO",badge:"KNOWLEDGE HUB",summary:allList?escape(db.documents.filter(x=>x.available).length+" dokumen tersedia daripada "+db.documents.length+" rekod katalog.")+" Buka inventori untuk senarai penuh.": "Dokumen berikut mempunyai padanan tajuk. Kandungan penuh belum diindeks; saya tidak dapat mengesahkan jawapan khusus daripada tajuk sahaja.",insights:list.map(x=>({label:x.available?"Dokumen tersedia":"Dalam pengemaskinian",title:x.title,text:x.category})),sources:[],actions:[...list.filter(x=>x.available).map(x=>({label:x.title,url:link(x.title)})),{label:"Pusat Rujukan Perancangan",url:"knowledge-hub/"}]};
