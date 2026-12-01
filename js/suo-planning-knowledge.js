@@ -37,11 +37,12 @@
   const loc=x=>x.section?x.section:"Halaman PDF "+x.page+(x.pageReference?" · "+x.pageReference:"");
   return {title:"Padanan kandungan dokumen",badge:"CARIAN KANDUNGAN PDF",summary:"Saya menemui halaman atau bahagian dokumen yang mengandungi kata kunci berkaitan. Padanan ini menunjukkan lokasi rujukan, bukan pengesahan ketetapan atau jawapan berangka.",insights:picked.map(x=>({label:loc(x),title:x.doc.title,text:"Kata kunci: "+x.match.join(", ")})),sources:picked.map(x=>x.doc.title+" · "+loc(x)),actions:[...new Set(picked.map(x=>x.doc.title))].map(t=>({label:"Baca "+t,url:link(t)}))};
  }
+ const gisCode=/\b(?:trm|tpk|tpi|tis|tlr|tp|ipg|ifu|pt|htn|ba|pn)\d{3,4}\b/g;
  let technicalCache;
  const loadTechnical=()=>technicalCache||(technicalCache=fetch("data/suo-technical-knowledge.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).catch(e=>{technicalCache=null;throw e}));
  function technicalTable(rec,data){
   const p=rec.parameter||{};
-  if(rec.id==="GIS-CLASS"&&Array.isArray(p.counts))return {summary:"Manual GIS Versi 3 menetapkan <strong>12 jenis GT1, 55 kategori GT2 dan 381 aktiviti GT3</strong>.",table:{caption:"Klasifikasi guna tanah semasa",columns:["Jenis guna tanah (GT1)","GT2","GT3"],rows:p.counts,total:["Jumlah",p.gt2,p.gt3],numericColumns:[1,2]}};
+  if(rec.id==="GIS-CLASS"&&Array.isArray(p.counts))return {summary:"Jadual 3.4 melaporkan <strong>12 jenis GT1, 55 kategori GT2 dan 381 aktiviti GT3</strong>. Jadual perincian 3.7–3.18 memberikan 378 kod GT3 unik untuk carian.",table:{caption:"Klasifikasi guna tanah semasa menurut Jadual 3.4",columns:["Jenis guna tanah (GT1)","GT2","GT3"],rows:p.counts,total:["Jumlah",p.gt2,p.gt3],numericColumns:[1,2]}};
   if(rec.id==="GIS-AGRI"){
     const rows=data.records.filter(r=>r.documentId==="C-01"&&r.parameter?.level===2&&r.parameter.gtn1==="Pertanian").map(r=>[r.parameter.code,r.parameter.gtn2,r.parameter.rgb.join(", ")]);
     return {summary:"Pertanian (PT000) mempunyai <strong>7 kategori GT2 dan 34 aktiviti GT3</strong>.",table:{caption:"Kategori pertanian (GT2)",columns:["Kod GTN","Kategori","RGB"],rows}};
@@ -55,14 +56,33 @@
  }
  async function technicalAnswer(q,db){
   let data;try{data=await loadTechnical()}catch(e){return null}
-  const gisIntent=/\b(gis|gtn[123]|gt[123]|kod gtn|kod guna tanah|kod warna|rgb|klasifikasi|metadata|pt\d{3}|upi|fcode|dd1000)\b/.test(q);
-  if(gisIntent){
+  const codes=[...new Set(q.match(gisCode)||[])];
+  const gisIntent=codes.length||/\b(gis|gtn[123]|gt[123]|kod gtn|kod guna tanah|kod warna|rgb|klasifikasi|metadata|upi|fcode|dd1000)\b/.test(q);
+  const otherClassification=/\b(zoning|zon guna tanah|komited|guna tanah utama)\b/.test(q);
+  if(gisIntent&&!otherClassification){
     const gis=data.records.filter(x=>x.documentId==="C-01"&&x.reviewStatus==="source_checked");
-    const code=q.match(/\bpt\d{3}\b/);
-    const exact=code&&gis.find(x=>x.parameter?.code===code[0].toUpperCase());
-    const named=gis.filter(x=>x.parameter?.level&&has(q,normalize(x.parameter.level===3?x.parameter.gtn3:x.parameter.gtn2))).sort((a,b)=>b.title.length-a.title.length);
-    const rec=exact||(/\b(metadata|upi|fcode|dd1000)\b/.test(q)?gis.find(x=>x.id==="GIS-META"):null)||((/\b(kod|rgb|warna)\b/.test(q)&&named.length)?named[0]:null)||(/\bpertanian\b/.test(q)?gis.find(x=>x.id==="GIS-AGRI"):null)||(/\b(klasifikasi|gt1|gt2|gt3|gtn1|gtn2|gtn3)\b/.test(q)?gis.find(x=>x.id==="GIS-CLASS"):null);
-    if(rec&&!/\b(zoning|komited|guna tanah utama)\b/.test(q))return {title:rec.title,badge:"MANUAL GIS VERSI 3",summary:technicalTable(rec,data).summary+"<br><small>"+escape(rec.applicability)+"</small>",table:technicalTable(rec,data).table,insights:[],sources:[rec.source+" · "+rec.section+" · "+rec.pageType+" "+rec.pages.join(", ")],actions:[{label:"Baca Manual GIS Versi 3",url:link("Manual GIS Versi 3")}]};
+    const exact=codes.map(code=>gis.find(x=>x.parameter?.code===code.toUpperCase())).filter(Boolean);
+    const named=gis.filter(x=>{
+      const p=x.parameter;
+      return p?.level&&has(q,normalize(p.level===3?p.gtn3:p.gtn2));
+    });
+    const nameLength=x=>normalize(x.parameter.level===3?x.parameter.gtn3:x.parameter.gtn2).length;
+    const longest=Math.max(0,...named.map(nameLength));
+    const byName=/\b(kod|rgb|warna)\b/.test(q)?named.filter(x=>nameLength(x)===longest):[];
+    const matches=codes.length?exact:byName;
+    const source=rec=>rec.source+" · "+rec.section+" · "+rec.pageType+" "+rec.pages.join(", ");
+    const actions=[{label:"Baca Manual GIS Versi 3",url:link("Manual GIS Versi 3")}];
+    if(codes.length||matches.length){
+      const missing=codes.filter(code=>!exact.some(x=>x.parameter.code===code.toUpperCase()));
+      const summary=missing.length?"Kod "+missing.map(x=>escape(x.toUpperCase())).join(", ")+" tiada dalam indeks Guna Tanah Semasa.":"Padanan dalam jadual perincian Guna Tanah Semasa.";
+      const rows=matches.map(({parameter:p})=>[p.code,p.gtn1,p.gtn2||"—",p.gtn3||"—",p.rgb.join(", ")]);
+      return {title:"Kod dan warna Guna Tanah Semasa",badge:"MANUAL GIS VERSI 3",summary,table:rows.length?{columns:["Kod GTN","GT1","GT2","GT3","RGB"],rows}:null,insights:[],sources:[...new Set(matches.map(source))],actions};
+    }
+    const rec=(/\b(metadata|upi|fcode|dd1000)\b/.test(q)?gis.find(x=>x.id==="GIS-META"):null)||(/\bpertanian\b/.test(q)?gis.find(x=>x.id==="GIS-AGRI"):null)||(/\b(klasifikasi|gt1|gt2|gt3|gtn1|gtn2|gtn3)\b/.test(q)?gis.find(x=>x.id==="GIS-CLASS"):null);
+    if(rec){
+      const {summary,table}=technicalTable(rec,data);
+      return {title:rec.title,badge:"MANUAL GIS VERSI 3",summary:summary+"<br><small>"+escape(rec.applicability)+"</small>",table,insights:[],sources:[source(rec)],actions};
+    }
   }
   const solar=/\b(solar|lss)\b/.test(q),tod=/\b(tod|zpt|transit)\b/.test(q),desa=/\b(kampung|pppd|ppk|ppd)\b/.test(q);
   if(!solar&&!tod&&!desa)return null;
@@ -86,7 +106,7 @@
  }
  async function answer(raw){
   const q=expand(raw),ts=tokens(q);if(!ts.length)return null;
-  const docIntent=/\b(dokumen|pdf|rujukan|guideline|document|library|perpustakaan|katalog|garis panduan|manual|dasar|policy|piawaian|standard|takrifan|definisi|maksud|tod|zpt|ksas|kpu|mp\d+|gtn[123]|gt[123]|gis|kod gtn|kod guna tanah|kod warna|rgb|klasifikasi|metadata|pt\d{3}|upi|fcode|dd1000|zon neutralisasi|anjakan|densiti|nisbah plot|tahfiz|zoning|kampung|sia|akta|ladang solar|pelancongan)\b/.test(q);
+  const docIntent=Boolean(q.match(gisCode))||/\b(dokumen|pdf|rujukan|guideline|document|library|perpustakaan|katalog|garis panduan|manual|dasar|policy|piawaian|standard|takrifan|definisi|maksud|tod|zpt|ksas|kpu|mp\d+|gtn[123]|gt[123]|gis|kod gtn|kod guna tanah|kod warna|rgb|klasifikasi|metadata|pt\d{3}|upi|fcode|dd1000|zon neutralisasi|anjakan|densiti|nisbah plot|tahfiz|zoning|kampung|sia|akta|ladang solar|pelancongan)\b/.test(q);
   if(!docIntent)return null;
   if(/\b(buka|open|cari|find|senarai|list)\b/.test(q)&&/\b(dashboard|aplikasi|geoportal|storymap)\b/.test(q)&&!/\b(dokumen|pdf|rujukan)\b/.test(q))return null;
   const [db,g]=await load();
