@@ -41,6 +41,15 @@
  const loadTechnical=()=>technicalCache||(technicalCache=fetch("data/suo-technical-knowledge.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).catch(e=>{technicalCache=null;throw e}));
  async function technicalAnswer(q,db){
   let data;try{data=await loadTechnical()}catch(e){return null}
+  const gisIntent=/\b(gis|gtn[123]|gt[123]|kod gtn|kod guna tanah|kod warna|rgb|klasifikasi|metadata|pt\d{3}|upi|fcode|dd1000)\b/.test(q);
+  if(gisIntent){
+    const gis=data.records.filter(x=>x.documentId==="C-01"&&x.reviewStatus==="source_checked");
+    const code=q.match(/\bpt\d{3}\b/);
+    const exact=code&&gis.find(x=>x.parameter?.code===code[0].toUpperCase());
+    const named=gis.filter(x=>x.parameter?.level&&has(q,normalize(x.parameter.level===3?x.parameter.gtn3:x.parameter.gtn2))).sort((a,b)=>b.title.length-a.title.length);
+    const rec=exact||(/\b(metadata|upi|fcode|dd1000)\b/.test(q)?gis.find(x=>x.id==="GIS-META"):null)||((/\b(kod|rgb|warna)\b/.test(q)&&named.length)?named[0]:null)||(/\bpertanian\b/.test(q)?gis.find(x=>x.id==="GIS-AGRI"):null)||(/\b(klasifikasi|gt1|gt2|gt3|gtn1|gtn2|gtn3)\b/.test(q)?gis.find(x=>x.id==="GIS-CLASS"):null);
+    if(rec&&!/\b(zoning|komited|guna tanah utama)\b/.test(q))return {title:rec.title,badge:"MANUAL GIS VERSI 3",summary:escape(rec.answer)+"<br><small>"+escape(rec.applicability)+"</small>",insights:[],sources:[rec.source+" · "+rec.section+" · "+rec.pageType+" "+rec.pages.join(", ")],actions:[{label:"Baca Manual GIS Versi 3",url:link("Manual GIS Versi 3")}]};
+  }
   const solar=/\b(solar|lss)\b/.test(q),tod=/\b(tod|zpt|transit)\b/.test(q),desa=/\b(kampung|pppd|ppk|ppd)\b/.test(q);
   if(!solar&&!tod&&!desa)return null;
   if(/\b(cari|buka|senarai|find|open|list)\b/.test(q)&&/\b(dokumen|pdf|rujukan)\b/.test(q))return null;
@@ -63,7 +72,7 @@
  }
  async function answer(raw){
   const q=expand(raw),ts=tokens(q);if(!ts.length)return null;
-  const docIntent=/\b(dokumen|pdf|rujukan|guideline|document|library|perpustakaan|katalog|garis panduan|manual|dasar|policy|piawaian|standard|takrifan|definisi|maksud|tod|zpt|ksas|kpu|mp\d+|gtn[123]|zon neutralisasi|anjakan|densiti|nisbah plot|tahfiz|zoning|kampung|sia|akta|ladang solar|pelancongan)\b/.test(q);
+  const docIntent=/\b(dokumen|pdf|rujukan|guideline|document|library|perpustakaan|katalog|garis panduan|manual|dasar|policy|piawaian|standard|takrifan|definisi|maksud|tod|zpt|ksas|kpu|mp\d+|gtn[123]|gt[123]|gis|kod gtn|kod guna tanah|kod warna|rgb|klasifikasi|metadata|pt\d{3}|upi|fcode|dd1000|zon neutralisasi|anjakan|densiti|nisbah plot|tahfiz|zoning|kampung|sia|akta|ladang solar|pelancongan)\b/.test(q);
   if(!docIntent)return null;
   if(/\b(buka|open|cari|find|senarai|list)\b/.test(q)&&/\b(dashboard|aplikasi|geoportal|storymap)\b/.test(q)&&!/\b(dokumen|pdf|rujukan)\b/.test(q))return null;
   const [db,g]=await load();
