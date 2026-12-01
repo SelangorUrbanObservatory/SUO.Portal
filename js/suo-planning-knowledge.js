@@ -7,8 +7,7 @@
  let cache;
  const load=()=>cache||(cache=Promise.all(["data/suo-knowledge-inventory.json","data/suo-glossary.json"].map(u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}))).catch(e=>{cache=null;throw e}));
  const link=q=>"knowledge-hub/?q="+encodeURIComponent(q);
- const manualGisPdf="https://www.planmalaysia.gov.my/portalassets/main_files/MANUAL_GIS_RANCANGAN_PEMAJUAN_VERSI_3_TAHUN_2025.pdf";
- const manualGisAction=(pdfPage,label)=>({label,url:manualGisPdf+(pdfPage?"#page="+pdfPage:"")});
+ const manualGisAction=(pdfPage,label)=>({label,url:"knowledge-hub/?"+new URLSearchParams({q:"Manual GIS Versi 3",baca:"manual-gis",...(pdfPage?{halaman:String(pdfPage)}:{})})});
  function manualGisActions(printedPages){
   const pages=[...new Set(printedPages)].map(label=>({label,match:/^3-(\d+)$/.exec(label)})).filter(page=>page.match);
   // Chapter 3 begins on PDF page 27, which is printed as 3-1.
