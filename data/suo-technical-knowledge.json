@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "1.0",
+    "version": "1.1",
     "updated": "2026-12-01",
     "scope": "Selected source-checked technical records; not a comprehensive audit"
   },
@@ -386,6 +386,1467 @@
       "scope": "Selangor",
       "pageType": "PDF master",
       "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-CLASS",
+      "title": "Klasifikasi guna tanah semasa GT1, GT2 dan GT3",
+      "answer": "Manual GIS Versi 3 menyenaraikan 12 jenis GT1, 55 kategori GT2 dan 381 aktiviti GT3. Perumahan: 4 GT2, 25 GT3; Komersial: 5 GT2, 52 GT3; Industri: 4 GT2, 58 GT3; Institusi dan Kemudahan Masyarakat: 9 GT2, 82 GT3; Tanah Lapang dan Rekreasi: 3 GT2, 13 GT3; Tanah Pembangunan: 2 GT2, 4 GT3; Pengangkutan: 4 GT2, 26 GT3; Infrastruktur dan Utiliti: 10 GT2, 62 GT3; Pertanian: 7 GT2, 34 GT3; Hutan: 2 GT2, 7 GT3; Badan Air: 3 GT2, 12 GT3; Pantai: 2 GT2, 6 GT3.",
+      "pages": [
+        "3-8"
+      ],
+      "section": "Bab 3, Jadual 3.4",
+      "keywords": [
+        "klasifikasi guna tanah",
+        "gtn1",
+        "gtn2",
+        "gtn3",
+        "gt1",
+        "gt2",
+        "gt3",
+        "kategori",
+        "aktiviti"
+      ],
+      "parameter": {
+        "gt1": 12,
+        "gt2": 55,
+        "gt3": 381,
+        "counts": [
+          [
+            "Perumahan",
+            4,
+            25
+          ],
+          [
+            "Komersial",
+            5,
+            52
+          ],
+          [
+            "Industri",
+            4,
+            58
+          ],
+          [
+            "Institusi dan Kemudahan Masyarakat",
+            9,
+            82
+          ],
+          [
+            "Tanah Lapang dan Rekreasi",
+            3,
+            13
+          ],
+          [
+            "Tanah Pembangunan",
+            2,
+            4
+          ],
+          [
+            "Pengangkutan",
+            4,
+            26
+          ],
+          [
+            "Infrastruktur dan Utiliti",
+            10,
+            62
+          ],
+          [
+            "Pertanian",
+            7,
+            34
+          ],
+          [
+            "Hutan",
+            2,
+            7
+          ],
+          [
+            "Badan Air",
+            3,
+            12
+          ],
+          [
+            "Pantai",
+            2,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-AGRI",
+      "title": "Klasifikasi pertanian guna tanah semasa",
+      "answer": "GT1 Pertanian (PT000) mempunyai 7 kategori GT2 dan 34 aktiviti GT3. Kod kategori: PT100 Tanaman Makanan; PT200 Komoditi; PT300 Tanaman Lain; PT400 Pertanian Campuran; PT500 Penternakan; PT600 Perikanan/Akuakultur; PT700 Tanah Tidak Diusahakan. RGB GT1 Pertanian dalam Jadual 3.15 ialah 112, 192, 102.",
+      "pages": [
+        "3-8",
+        "3-88",
+        "3-89",
+        "3-90",
+        "3-91"
+      ],
+      "section": "Bab 3, Jadual 3.4 dan 3.15",
+      "keywords": [
+        "pertanian",
+        "pt000",
+        "kategori pertanian",
+        "klasifikasi pertanian"
+      ],
+      "parameter": {
+        "code": "PT000",
+        "rgb": [
+          112,
+          192,
+          102
+        ],
+        "gt2": 7,
+        "gt3": 34
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-META",
+      "title": "Metadata guna tanah semasa",
+      "answer": "Medan UPI: teks 16; gtn1 dan gtn2: teks 50; gtn3: teks 150; kod_gtn: teks 7; luas_h: nombor perpuluhan 12,4 dalam hektar; fcode DD1000 bagi semasa (MS1759:2024). Medan gtn1, gtn2, gtn3 wajib diisi menurut panduan pengisian.",
+      "pages": [
+        "3-17",
+        "3-18"
+      ],
+      "section": "Bab 3, Jadual 3.5 dan 3.6",
+      "keywords": [
+        "metadata",
+        "upi",
+        "gtn1",
+        "gtn2",
+        "gtn3",
+        "kod_gtn",
+        "luas_h",
+        "fcode",
+        "dd1000"
+      ],
+      "parameter": {
+        "fcode": "DD1000",
+        "upi_length": 16,
+        "gtn1_length": 50,
+        "gtn2_length": 50,
+        "gtn3_length": 150,
+        "kod_gtn_length": 7
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT100",
+      "title": "Tanaman Makanan — PT100",
+      "answer": "GT1 Pertanian; GT2 Tanaman Makanan; kod PT100; RGB 147, 197, 114.",
+      "pages": [
+        "3-88"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT100",
+        "Tanaman Makanan"
+      ],
+      "parameter": {
+        "level": 2,
+        "code": "PT100",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanaman Makanan",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT200",
+      "title": "Komoditi — PT200",
+      "answer": "GT1 Pertanian; GT2 Komoditi; kod PT200; RGB 147, 197, 114.",
+      "pages": [
+        "3-88"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT200",
+        "Komoditi"
+      ],
+      "parameter": {
+        "level": 2,
+        "code": "PT200",
+        "gtn1": "Pertanian",
+        "gtn2": "Komoditi",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT300",
+      "title": "Tanaman Lain — PT300",
+      "answer": "GT1 Pertanian; GT2 Tanaman Lain; kod PT300; RGB 147, 197, 114.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT300",
+        "Tanaman Lain"
+      ],
+      "parameter": {
+        "level": 2,
+        "code": "PT300",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanaman Lain",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT400",
+      "title": "Pertanian Campuran — PT400",
+      "answer": "GT1 Pertanian; GT2 Pertanian Campuran; kod PT400; RGB 189, 219, 169.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT400",
+        "Pertanian Campuran"
+      ],
+      "parameter": {
+        "level": 2,
+        "code": "PT400",
+        "gtn1": "Pertanian",
+        "gtn2": "Pertanian Campuran",
+        "rgb": [
+          189,
+          219,
+          169
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT500",
+      "title": "Penternakan — PT500",
+      "answer": "GT1 Pertanian; GT2 Penternakan; kod PT500; RGB 54, 94, 59.",
+      "pages": [
+        "3-90"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT500",
+        "Penternakan"
+      ],
+      "parameter": {
+        "level": 2,
+        "code": "PT500",
+        "gtn1": "Pertanian",
+        "gtn2": "Penternakan",
+        "rgb": [
+          54,
+          94,
+          59
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT600",
+      "title": "Perikanan/Akuakultur — PT600",
+      "answer": "GT1 Pertanian; GT2 Perikanan/Akuakultur; kod PT600; RGB 102, 205, 170.",
+      "pages": [
+        "3-91"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT600",
+        "Perikanan/Akuakultur"
+      ],
+      "parameter": {
+        "level": 2,
+        "code": "PT600",
+        "gtn1": "Pertanian",
+        "gtn2": "Perikanan/Akuakultur",
+        "rgb": [
+          102,
+          205,
+          170
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT700",
+      "title": "Tanah Tidak Diusahakan — PT700",
+      "answer": "GT1 Pertanian; GT2 Tanah Tidak Diusahakan; kod PT700; RGB 201, 196, 0.",
+      "pages": [
+        "3-91"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT700",
+        "Tanah Tidak Diusahakan"
+      ],
+      "parameter": {
+        "level": 2,
+        "code": "PT700",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanah Tidak Diusahakan",
+        "rgb": [
+          201,
+          196,
+          0
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT101",
+      "title": "Buah-buahan — PT101",
+      "answer": "GT1 Pertanian; GT2 Tanaman Makanan; GT3 Buah-buahan; kod PT101; RGB 147, 197, 114.",
+      "pages": [
+        "3-88"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT101",
+        "Buah-buahan"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT101",
+        "parent": "PT100",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanaman Makanan",
+        "gtn3": "Buah-buahan",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT102",
+      "title": "Padi — PT102",
+      "answer": "GT1 Pertanian; GT2 Tanaman Makanan; GT3 Padi; kod PT102; RGB 153, 255, 153.",
+      "pages": [
+        "3-88"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT102",
+        "Padi"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT102",
+        "parent": "PT100",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanaman Makanan",
+        "gtn3": "Padi",
+        "rgb": [
+          153,
+          255,
+          153
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT103",
+      "title": "Sayur-sayuran — PT103",
+      "answer": "GT1 Pertanian; GT2 Tanaman Makanan; GT3 Sayur-sayuran; kod PT103; RGB 147, 197, 114.",
+      "pages": [
+        "3-88"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT103",
+        "Sayur-sayuran"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT103",
+        "parent": "PT100",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanaman Makanan",
+        "gtn3": "Sayur-sayuran",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT104",
+      "title": "Tanaman Makanan Lain — PT104",
+      "answer": "GT1 Pertanian; GT2 Tanaman Makanan; GT3 Tanaman Makanan Lain; kod PT104; RGB 147, 197, 114.",
+      "pages": [
+        "3-88"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT104",
+        "Tanaman Makanan Lain"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT104",
+        "parent": "PT100",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanaman Makanan",
+        "gtn3": "Tanaman Makanan Lain",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT201",
+      "title": "Getah — PT201",
+      "answer": "GT1 Pertanian; GT2 Komoditi; GT3 Getah; kod PT201; RGB 147, 197, 114.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT201",
+        "Getah"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT201",
+        "parent": "PT200",
+        "gtn1": "Pertanian",
+        "gtn2": "Komoditi",
+        "gtn3": "Getah",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT202",
+      "title": "Kelapa — PT202",
+      "answer": "GT1 Pertanian; GT2 Komoditi; GT3 Kelapa; kod PT202; RGB 147, 197, 114.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT202",
+        "Kelapa"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT202",
+        "parent": "PT200",
+        "gtn1": "Pertanian",
+        "gtn2": "Komoditi",
+        "gtn3": "Kelapa",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT203",
+      "title": "Kelapa Sawit — PT203",
+      "answer": "GT1 Pertanian; GT2 Komoditi; GT3 Kelapa Sawit; kod PT203; RGB 147, 197, 114.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT203",
+        "Kelapa Sawit"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT203",
+        "parent": "PT200",
+        "gtn1": "Pertanian",
+        "gtn2": "Komoditi",
+        "gtn3": "Kelapa Sawit",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT204",
+      "title": "Koko — PT204",
+      "answer": "GT1 Pertanian; GT2 Komoditi; GT3 Koko; kod PT204; RGB 147, 197, 114.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT204",
+        "Koko"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT204",
+        "parent": "PT200",
+        "gtn1": "Pertanian",
+        "gtn2": "Komoditi",
+        "gtn3": "Koko",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT205",
+      "title": "Komoditi Lain — PT205",
+      "answer": "GT1 Pertanian; GT2 Komoditi; GT3 Komoditi Lain; kod PT205; RGB 147, 197, 114.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT205",
+        "Komoditi Lain"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT205",
+        "parent": "PT200",
+        "gtn1": "Pertanian",
+        "gtn2": "Komoditi",
+        "gtn3": "Komoditi Lain",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT301",
+      "title": "Bunga-bungaan — PT301",
+      "answer": "GT1 Pertanian; GT2 Tanaman Lain; GT3 Bunga-bungaan; kod PT301; RGB 147, 197, 114.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT301",
+        "Bunga-bungaan"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT301",
+        "parent": "PT300",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanaman Lain",
+        "gtn3": "Bunga-bungaan",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT302",
+      "title": "Rempah Ratus/Herba — PT302",
+      "answer": "GT1 Pertanian; GT2 Tanaman Lain; GT3 Rempah Ratus/Herba; kod PT302; RGB 147, 197, 114.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT302",
+        "Rempah Ratus/Herba"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT302",
+        "parent": "PT300",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanaman Lain",
+        "gtn3": "Rempah Ratus/Herba",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT303",
+      "title": "Teh — PT303",
+      "answer": "GT1 Pertanian; GT2 Tanaman Lain; GT3 Teh; kod PT303; RGB 147, 197, 114.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT303",
+        "Teh"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT303",
+        "parent": "PT300",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanaman Lain",
+        "gtn3": "Teh",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT304",
+      "title": "Tembakau — PT304",
+      "answer": "GT1 Pertanian; GT2 Tanaman Lain; GT3 Tembakau; kod PT304; RGB 147, 197, 114.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT304",
+        "Tembakau"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT304",
+        "parent": "PT300",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanaman Lain",
+        "gtn3": "Tembakau",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT305",
+      "title": "Tanaman Lain — PT305",
+      "answer": "GT1 Pertanian; GT2 Tanaman Lain; GT3 Tanaman Lain; kod PT305; RGB 147, 197, 114.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT305",
+        "Tanaman Lain"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT305",
+        "parent": "PT300",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanaman Lain",
+        "gtn3": "Tanaman Lain",
+        "rgb": [
+          147,
+          197,
+          114
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT401",
+      "title": "Campuran Tanaman Makanan-Penternakan — PT401",
+      "answer": "GT1 Pertanian; GT2 Pertanian Campuran; GT3 Campuran Tanaman Makanan-Penternakan; kod PT401; RGB 189, 219, 169.",
+      "pages": [
+        "3-89"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT401",
+        "Campuran Tanaman Makanan-Penternakan"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT401",
+        "parent": "PT400",
+        "gtn1": "Pertanian",
+        "gtn2": "Pertanian Campuran",
+        "gtn3": "Campuran Tanaman Makanan-Penternakan",
+        "rgb": [
+          189,
+          219,
+          169
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT402",
+      "title": "Campuran Tanaman Makanan-Penternakan-Perikanan — PT402",
+      "answer": "GT1 Pertanian; GT2 Pertanian Campuran; GT3 Campuran Tanaman Makanan-Penternakan-Perikanan; kod PT402; RGB 189, 219, 169.",
+      "pages": [
+        "3-90"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT402",
+        "Campuran Tanaman Makanan-Penternakan-Perikanan"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT402",
+        "parent": "PT400",
+        "gtn1": "Pertanian",
+        "gtn2": "Pertanian Campuran",
+        "gtn3": "Campuran Tanaman Makanan-Penternakan-Perikanan",
+        "rgb": [
+          189,
+          219,
+          169
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT403",
+      "title": "Tanaman Makanan Campuran — PT403",
+      "answer": "GT1 Pertanian; GT2 Pertanian Campuran; GT3 Tanaman Makanan Campuran; kod PT403; RGB 189, 219, 169.",
+      "pages": [
+        "3-90"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT403",
+        "Tanaman Makanan Campuran"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT403",
+        "parent": "PT400",
+        "gtn1": "Pertanian",
+        "gtn2": "Pertanian Campuran",
+        "gtn3": "Tanaman Makanan Campuran",
+        "rgb": [
+          189,
+          219,
+          169
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT404",
+      "title": "Pertanian Campuran Lain — PT404",
+      "answer": "GT1 Pertanian; GT2 Pertanian Campuran; GT3 Pertanian Campuran Lain; kod PT404; RGB 189, 219, 169.",
+      "pages": [
+        "3-90"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT404",
+        "Pertanian Campuran Lain"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT404",
+        "parent": "PT400",
+        "gtn1": "Pertanian",
+        "gtn2": "Pertanian Campuran",
+        "gtn3": "Pertanian Campuran Lain",
+        "rgb": [
+          189,
+          219,
+          169
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT501",
+      "title": "Ayam — PT501",
+      "answer": "GT1 Pertanian; GT2 Penternakan; GT3 Ayam; kod PT501; RGB 54, 94, 59.",
+      "pages": [
+        "3-90"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT501",
+        "Ayam"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT501",
+        "parent": "PT500",
+        "gtn1": "Pertanian",
+        "gtn2": "Penternakan",
+        "gtn3": "Ayam",
+        "rgb": [
+          54,
+          94,
+          59
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT502",
+      "title": "Babi — PT502",
+      "answer": "GT1 Pertanian; GT2 Penternakan; GT3 Babi; kod PT502; RGB 54, 94, 59.",
+      "pages": [
+        "3-90"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT502",
+        "Babi"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT502",
+        "parent": "PT500",
+        "gtn1": "Pertanian",
+        "gtn2": "Penternakan",
+        "gtn3": "Babi",
+        "rgb": [
+          54,
+          94,
+          59
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT503",
+      "title": "Burung — PT503",
+      "answer": "GT1 Pertanian; GT2 Penternakan; GT3 Burung; kod PT503; RGB 54, 94, 59.",
+      "pages": [
+        "3-90"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT503",
+        "Burung"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT503",
+        "parent": "PT500",
+        "gtn1": "Pertanian",
+        "gtn2": "Penternakan",
+        "gtn3": "Burung",
+        "rgb": [
+          54,
+          94,
+          59
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT504",
+      "title": "Itik/Angsa — PT504",
+      "answer": "GT1 Pertanian; GT2 Penternakan; GT3 Itik/Angsa; kod PT504; RGB 54, 94, 59.",
+      "pages": [
+        "3-90"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT504",
+        "Itik/Angsa"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT504",
+        "parent": "PT500",
+        "gtn1": "Pertanian",
+        "gtn2": "Penternakan",
+        "gtn3": "Itik/Angsa",
+        "rgb": [
+          54,
+          94,
+          59
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT505",
+      "title": "Kambing/Biri-biri — PT505",
+      "answer": "GT1 Pertanian; GT2 Penternakan; GT3 Kambing/Biri-biri; kod PT505; RGB 54, 94, 59.",
+      "pages": [
+        "3-90"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT505",
+        "Kambing/Biri-biri"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT505",
+        "parent": "PT500",
+        "gtn1": "Pertanian",
+        "gtn2": "Penternakan",
+        "gtn3": "Kambing/Biri-biri",
+        "rgb": [
+          54,
+          94,
+          59
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT506",
+      "title": "Lembu/Kerbau — PT506",
+      "answer": "GT1 Pertanian; GT2 Penternakan; GT3 Lembu/Kerbau; kod PT506; RGB 54, 94, 59.",
+      "pages": [
+        "3-90"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT506",
+        "Lembu/Kerbau"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT506",
+        "parent": "PT500",
+        "gtn1": "Pertanian",
+        "gtn2": "Penternakan",
+        "gtn3": "Lembu/Kerbau",
+        "rgb": [
+          54,
+          94,
+          59
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT507",
+      "title": "Padang Ragut — PT507",
+      "answer": "GT1 Pertanian; GT2 Penternakan; GT3 Padang Ragut; kod PT507; RGB 54, 94, 59.",
+      "pages": [
+        "3-90"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT507",
+        "Padang Ragut"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT507",
+        "parent": "PT500",
+        "gtn1": "Pertanian",
+        "gtn2": "Penternakan",
+        "gtn3": "Padang Ragut",
+        "rgb": [
+          54,
+          94,
+          59
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT508",
+      "title": "Penternakan Campuran — PT508",
+      "answer": "GT1 Pertanian; GT2 Penternakan; GT3 Penternakan Campuran; kod PT508; RGB 54, 94, 59.",
+      "pages": [
+        "3-90"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT508",
+        "Penternakan Campuran"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT508",
+        "parent": "PT500",
+        "gtn1": "Pertanian",
+        "gtn2": "Penternakan",
+        "gtn3": "Penternakan Campuran",
+        "rgb": [
+          54,
+          94,
+          59
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT509",
+      "title": "Penternakan Lain — PT509",
+      "answer": "GT1 Pertanian; GT2 Penternakan; GT3 Penternakan Lain; kod PT509; RGB 54, 94, 59.",
+      "pages": [
+        "3-91"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT509",
+        "Penternakan Lain"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT509",
+        "parent": "PT500",
+        "gtn1": "Pertanian",
+        "gtn2": "Penternakan",
+        "gtn3": "Penternakan Lain",
+        "rgb": [
+          54,
+          94,
+          59
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT601",
+      "title": "Ikan — PT601",
+      "answer": "GT1 Pertanian; GT2 Perikanan/Akuakultur; GT3 Ikan; kod PT601; RGB 102, 205, 170.",
+      "pages": [
+        "3-91"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT601",
+        "Ikan"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT601",
+        "parent": "PT600",
+        "gtn1": "Pertanian",
+        "gtn2": "Perikanan/Akuakultur",
+        "gtn3": "Ikan",
+        "rgb": [
+          102,
+          205,
+          170
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT602",
+      "title": "Kolam Pancing — PT602",
+      "answer": "GT1 Pertanian; GT2 Perikanan/Akuakultur; GT3 Kolam Pancing; kod PT602; RGB 102, 205, 170.",
+      "pages": [
+        "3-91"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT602",
+        "Kolam Pancing"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT602",
+        "parent": "PT600",
+        "gtn1": "Pertanian",
+        "gtn2": "Perikanan/Akuakultur",
+        "gtn3": "Kolam Pancing",
+        "rgb": [
+          102,
+          205,
+          170
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT603",
+      "title": "Penternakan Ikan Hiasan — PT603",
+      "answer": "GT1 Pertanian; GT2 Perikanan/Akuakultur; GT3 Penternakan Ikan Hiasan; kod PT603; RGB 102, 205, 170.",
+      "pages": [
+        "3-91"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT603",
+        "Penternakan Ikan Hiasan"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT603",
+        "parent": "PT600",
+        "gtn1": "Pertanian",
+        "gtn2": "Perikanan/Akuakultur",
+        "gtn3": "Penternakan Ikan Hiasan",
+        "rgb": [
+          102,
+          205,
+          170
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT604",
+      "title": "Udang — PT604",
+      "answer": "GT1 Pertanian; GT2 Perikanan/Akuakultur; GT3 Udang; kod PT604; RGB 102, 205, 170.",
+      "pages": [
+        "3-91"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT604",
+        "Udang"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT604",
+        "parent": "PT600",
+        "gtn1": "Pertanian",
+        "gtn2": "Perikanan/Akuakultur",
+        "gtn3": "Udang",
+        "rgb": [
+          102,
+          205,
+          170
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT605",
+      "title": "Akuakultur Lain — PT605",
+      "answer": "GT1 Pertanian; GT2 Perikanan/Akuakultur; GT3 Akuakultur Lain; kod PT605; RGB 102, 205, 170.",
+      "pages": [
+        "3-91"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT605",
+        "Akuakultur Lain"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT605",
+        "parent": "PT600",
+        "gtn1": "Pertanian",
+        "gtn2": "Perikanan/Akuakultur",
+        "gtn3": "Akuakultur Lain",
+        "rgb": [
+          102,
+          205,
+          170
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT701",
+      "title": "Dibersihkan Untuk Pertanian — PT701",
+      "answer": "GT1 Pertanian; GT2 Tanah Tidak Diusahakan; GT3 Dibersihkan Untuk Pertanian; kod PT701; RGB 201, 196, 0.",
+      "pages": [
+        "3-91"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT701",
+        "Dibersihkan Untuk Pertanian"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT701",
+        "parent": "PT700",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanah Tidak Diusahakan",
+        "gtn3": "Dibersihkan Untuk Pertanian",
+        "rgb": [
+          201,
+          196,
+          0
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-PT702",
+      "title": "Semak Samun/Belukar/Tanah Terbiar Pertanian — PT702",
+      "answer": "GT1 Pertanian; GT2 Tanah Tidak Diusahakan; GT3 Semak Samun/Belukar/Tanah Terbiar Pertanian; kod PT702; RGB 201, 196, 0.",
+      "pages": [
+        "3-91"
+      ],
+      "section": "Jadual 3.15",
+      "keywords": [
+        "PT702",
+        "Semak Samun/Belukar/Tanah Terbiar Pertanian"
+      ],
+      "parameter": {
+        "level": 3,
+        "code": "PT702",
+        "parent": "PT700",
+        "gtn1": "Pertanian",
+        "gtn2": "Tanah Tidak Diusahakan",
+        "gtn3": "Semak Samun/Belukar/Tanah Terbiar Pertanian",
+        "rgb": [
+          201,
+          196,
+          0
+        ]
+      }
     }
   ]
 }
