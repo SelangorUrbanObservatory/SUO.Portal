@@ -239,6 +239,13 @@
     const effective=contextTurn?.query||(isShortFollowup(raw)&&state.lastQuery ? state.lastQuery+" "+raw : raw);
     if(contextTurn?.reset)return {title:"Konteks telah dikosongkan",badge:"SESI BARU",summary:"Sila mulakan pertanyaan baharu dengan lokasi, indikator atau tahun yang ingin disemak.",sources:[],actions:[]};
     if(contextTurn)window.SUOConversationContext.commit(contextTurn);
+    // Planning reference retrieval: checked records only; catalogue matches are not factual answers.
+    if(window.SUOPlanningKnowledge){
+      try{
+        const planning=await window.SUOPlanningKnowledge.answer(effective);
+        if(planning){state.lastQuery=effective;state.lastTopics=["planning"];state.lastApps=[];return planning;}
+      }catch(err){console.warn("Planning reference unavailable",err);}
+    }
     // Structured geography → indicator → year → cited-source engine has priority.
     if(window.SUOStructuredQuery){
       const structured=await window.SUOStructuredQuery.answer(effective);
