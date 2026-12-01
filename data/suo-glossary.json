@@ -1,10 +1,10 @@
 {
   "meta": {
-    "count": 62,
-    "version": "2.0",
-    "updated": "2026-11-25",
+    "count": 66,
+    "version": "2.1",
+    "updated": "2026-12-01",
     "legacyCount": 50,
-    "sourceCheckedCount": 12,
+    "sourceCheckedCount": 16,
     "notes": "Rekod asal dikekalkan; definisi baharu ialah ringkasan sumber yang disemak, bukan petikan verbatim. Kelulusan pemakaian rasmi SUO masih diperlukan."
   },
   "glossary": [
@@ -448,6 +448,87 @@
       "context": "Klasifikasi dan metadata rancangan pemajuan",
       "reviewStatus": "source_checked",
       "definitionType": "paraphrase",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-TOD-001",
+      "term": "Pembangunan Berorientasikan Transit (TOD)",
+      "definition": "Pembangunan berintensiti tinggi dalam jarak berjalan kaki dari stesen transit yang menyokong penggunaan pengangkutan awam melalui pembangunan bercampur dan bangunan pelbagai guna.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "TOD"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "2.0",
+        "page": "13",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-TOD-002",
+      "term": "Zon Pembangunan Transit (ZPT)",
+      "definition": "Lingkungan 400 meter dari stesen transit, dengan kesesuaian stesen tertakluk kepada PBT.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "ZPT"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "3.0",
+        "page": "14",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-TOD-003",
+      "term": "Zon Pengaruh Transit (ZPT)",
+      "definition": "Pengelasan zon TOD kepada Teras (0–400 m), Utama (400–800 m) dan Sekunder (800–1,500 m).",
+      "category": "Pengangkutan",
+      "aliases": [
+        "ZPT"
+      ],
+      "source": {
+        "document": "GP028 (2018)",
+        "section": "Jadual 4–6",
+        "page": "43, 47, 51 (senarai jadual PDF 8)",
+        "pageType": "printed",
+        "catalogQuery": "Garis Panduan Perancangan Pembangunan Berorientasikan Transit (TOD)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-DESA-001",
+      "term": "Kampung",
+      "definition": "Petempatan di kawasan luar bandar atau bandar yang dikenal pasti atau diiktiraf oleh pentadbiran negeri dan agensi khusus yang berkaitan.",
+      "category": "Petempatan Desa",
+      "aliases": [],
+      "source": {
+        "document": "Kajian Pengemaskinian Profil dan Sempadan Kampung Negeri Selangor 2025",
+        "section": "1.3",
+        "page": "11",
+        "pageType": "PDF",
+        "catalogQuery": "Kajian Pengemaskinian Profil Sempadan Kampung"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "classification": [
+        "Kampung Tradisi",
+        "Kampung Tersusun",
+        "Kampung Baru",
+        "Kampung Bagan",
+        "Kampung Orang Asli"
+      ],
       "version": "1.0"
     }
   ]
