@@ -1,0 +1,862 @@
+{
+  "meta": {
+    "version": "1.0",
+    "updated": "2026-12-01",
+    "scope": "Inventori awal; ekstraksi terpilih, bukan audit penuh; semakan sumber tidak bermaksud kelulusan pemakaian",
+    "glossaryUrl": "suo-glossary.json"
+  },
+  "documents": [
+    {
+      "id": "A1-01",
+      "category": "Dasar dan Perundangan Negara",
+      "title": "Akta Perancangan Bandar dan Desa 1976 (Akta 172) — 2021",
+      "available": true,
+      "catalogQuery": "Akta Perancangan Bandar dan Desa 1976 (Akta 172) — 2021",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A1-02",
+      "category": "Dasar dan Perundangan Negara",
+      "title": "Rancangan Malaysia Ketiga Belas (RMK13) 2026–2030",
+      "available": true,
+      "catalogQuery": "Rancangan Malaysia Ketiga Belas (RMK13) 2026–2030",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A1-03",
+      "category": "Dasar dan Perundangan Negara",
+      "title": "Rancangan Fizikal Negara Kelima (RFN5) — Ringkasan Eksekutif",
+      "available": false,
+      "catalogQuery": "Rancangan Fizikal Negara Kelima (RFN5) — Ringkasan Eksekutif",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A1-04",
+      "category": "Dasar dan Perundangan Negara",
+      "title": "Dasar Perbandaran Negara Ketiga (DPN3)",
+      "available": true,
+      "catalogQuery": "Dasar Perbandaran Negara Ketiga (DPN3)",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A1-05",
+      "category": "Dasar dan Perundangan Negara",
+      "title": "Dasar Perancangan Fizikal Desa Negara 2030",
+      "available": true,
+      "catalogQuery": "Dasar Perancangan Fizikal Desa Negara 2030",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A1-06",
+      "category": "Dasar dan Perundangan Negara",
+      "title": "Pelan Induk Perancangan Guna Tanah Kawasan Sumber Makanan Negara (KAGUMN)",
+      "available": true,
+      "catalogQuery": "Pelan Induk Perancangan Guna Tanah Kawasan Sumber Makanan Negara (KAGUMN)",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A1-07",
+      "category": "Dasar dan Perundangan Negara",
+      "title": "Pelan Induk Rangkaian Ekologi Central Forest Spine (CFS)",
+      "available": true,
+      "catalogQuery": "Pelan Induk Rangkaian Ekologi Central Forest Spine (CFS)",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A1-08",
+      "category": "Dasar dan Perundangan Negara",
+      "title": "Rancangan Fizikal Zon Persisiran Pantai Negara Kedua (RFZPPN2)",
+      "available": true,
+      "catalogQuery": "Rancangan Fizikal Zon Persisiran Pantai Negara Kedua (RFZPPN2)",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A1-09",
+      "category": "Dasar dan Perundangan Negara",
+      "title": "Ucapan Belanjawan MADANI 2027",
+      "available": true,
+      "catalogQuery": "Ucapan Belanjawan MADANI 2027",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A1-10",
+      "category": "Dasar dan Perundangan Negara",
+      "title": "Dasar Agromakanan Negara 2021–2030 (DAN 2.0)",
+      "available": true,
+      "catalogQuery": "Dasar Agromakanan Negara 2021–2030 (DAN 2.0)",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A1-11",
+      "category": "Dasar dan Perundangan Negara",
+      "title": "Dasar Pengangkutan Negara 2019–2030",
+      "available": true,
+      "catalogQuery": "Dasar Pengangkutan Negara 2019–2030",
+      "extractionStatus": "pending_review",
+      "policyRecords": [
+        "POL-001",
+        "POL-002",
+        "POL-003",
+        "POL-004",
+        "POL-005"
+      ],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A2-01",
+      "category": "Dasar dan Rancangan Negeri",
+      "title": "Rancangan Struktur Negeri Selangor 2035 (Pengubahan) — Warta",
+      "available": true,
+      "catalogQuery": "Rancangan Struktur Negeri Selangor 2035 (Pengubahan) — Warta",
+      "extractionStatus": "partial_source_checked",
+      "policyRecords": [
+        "POL-019",
+        "POL-020",
+        "POL-021",
+        "POL-022",
+        "POL-023",
+        "POL-024",
+        "POL-025",
+        "POL-026",
+        "POL-027",
+        "POL-028",
+        "POL-029",
+        "POL-030",
+        "POL-031",
+        "POL-032",
+        "POL-033"
+      ],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A2-02",
+      "category": "Dasar dan Rancangan Negeri",
+      "title": "Rancangan Selangor Pertama (RS-1) 2021–2025",
+      "available": true,
+      "catalogQuery": "Rancangan Selangor Pertama (RS-1) 2021–2025",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A2-03",
+      "category": "Dasar dan Rancangan Negeri",
+      "title": "Rancangan Selangor Kedua (RS-2) 2026–2030",
+      "available": true,
+      "catalogQuery": "Rancangan Selangor Kedua (RS-2) 2026–2030",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "A2-04",
+      "category": "Dasar dan Rancangan Negeri",
+      "title": "Kajian Pengemaskinian Profil Sempadan Kampung Negeri Selangor",
+      "available": true,
+      "catalogQuery": "Kajian Pengemaskinian Profil Sempadan Kampung Negeri Selangor",
+      "extractionStatus": "partial_source_checked",
+      "policyRecords": [],
+      "glossaryRecords": [
+        "SUO-DESA-001"
+      ]
+    },
+    {
+      "id": "A2-05",
+      "category": "Dasar dan Rancangan Negeri",
+      "title": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "available": false,
+      "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "extractionStatus": "partial_source_checked",
+      "policyRecords": [
+        "POL-TOD-001",
+        "POL-TOD-003"
+      ],
+      "glossaryRecords": [
+        "SUO-TOD-001",
+        "SUO-TOD-002"
+      ]
+    },
+    {
+      "id": "B-01",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "Manual Garis Panduan dan Piawaian Perancangan Negeri Selangor (MGPPPNS) Edisi Keempat",
+      "available": true,
+      "catalogQuery": "Manual Garis Panduan dan Piawaian Perancangan Negeri Selangor (MGPPPNS) Edisi Keempat",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "B-02",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "Garis Panduan Perancangan Pembangunan Berorientasikan Transit (TOD) — GP028 (2018)",
+      "available": true,
+      "catalogQuery": "Garis Panduan Perancangan Pembangunan Berorientasikan Transit (TOD) — GP028 (2018)",
+      "extractionStatus": "partial_source_checked",
+      "policyRecords": [
+        "POL-TOD-002"
+      ],
+      "glossaryRecords": [
+        "SUO-TOD-003"
+      ]
+    },
+    {
+      "id": "B-03",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "Panduan Perancangan dan Pengurusan KSAS (PPP KSAS)",
+      "available": true,
+      "catalogQuery": "Panduan Perancangan dan Pengurusan KSAS (PPP KSAS)",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "B-04",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "Garis Panduan Pelaksanaan Projek Pemajuan Kawasan (Pindaan 2024)",
+      "available": true,
+      "catalogQuery": "Garis Panduan Pelaksanaan Projek Pemajuan Kawasan (Pindaan 2024)",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "B-05",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "GPP Kemudahan Masyarakat 2013",
+      "available": true,
+      "catalogQuery": "GPP Kemudahan Masyarakat 2013",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "B-06",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "Panduan Pelaksanaan Bandar Pintar di Peringkat Cadangan Pemajuan 2024",
+      "available": true,
+      "catalogQuery": "Panduan Pelaksanaan Bandar Pintar di Peringkat Cadangan Pemajuan 2024",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "B-07",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "GPP Kawasan Lapang 2021",
+      "available": true,
+      "catalogQuery": "GPP Kawasan Lapang 2021",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "B-08",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "GPP Pemuliharaan dan Pembangunan KSAS 2017",
+      "available": true,
+      "catalogQuery": "GPP Pemuliharaan dan Pembangunan KSAS 2017",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "B-09",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "Panduan Pelaksanaan Penilaian Impak Sosial (PPSIA) 2023",
+      "available": true,
+      "catalogQuery": "Panduan Pelaksanaan Penilaian Impak Sosial (PPSIA) 2023",
+      "extractionStatus": "pending_review",
+      "policyRecords": [
+        "POL-010",
+        "POL-011",
+        "POL-012",
+        "POL-013"
+      ],
+      "glossaryRecords": []
+    },
+    {
+      "id": "B-10",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "Panduan Pelaksanaan Pelancongan Negeri Selangor",
+      "available": true,
+      "catalogQuery": "Panduan Pelaksanaan Pelancongan Negeri Selangor",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "B-11",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "Garis Panduan Perancangan & Pembangunan Ladang Solar Negeri Selangor",
+      "available": true,
+      "catalogQuery": "Garis Panduan Perancangan & Pembangunan Ladang Solar Negeri Selangor",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "B-12",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "Garis Panduan Pemutihan Sekolah Agama (Institusi Tahfiz) Persendirian Negeri Selangor",
+      "available": true,
+      "catalogQuery": "Garis Panduan Pemutihan Sekolah Agama (Institusi Tahfiz) Persendirian Negeri Selangor",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "B-13",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "Tatacara Pemprosesan Laporan Penilaian Impak Sosial (SIA) Negeri Selangor",
+      "available": true,
+      "catalogQuery": "Tatacara Pemprosesan Laporan Penilaian Impak Sosial (SIA) Negeri Selangor",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "B-14",
+      "category": "Garis Panduan dan Piawaian Perancangan",
+      "title": "Panduan Pelaksanaan Analisis Impak Sosial Dalam LCP Negeri Selangor",
+      "available": true,
+      "catalogQuery": "Panduan Pelaksanaan Analisis Impak Sosial Dalam LCP Negeri Selangor",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "C-01",
+      "category": "Manual dan Kerangka Pembangunan Geospatial",
+      "title": "Manual GIS Versi 3",
+      "available": true,
+      "catalogQuery": "Manual GIS Versi 3",
+      "extractionStatus": "partial_source_checked",
+      "policyRecords": [],
+      "glossaryRecords": [
+        "SUO-LU-001",
+        "SUO-LU-002",
+        "SUO-LU-003",
+        "SUO-LU-004",
+        "SUO-LU-005",
+        "SUO-LU-006",
+        "SUO-LU-007",
+        "SUO-LU-008",
+        "SUO-LU-009",
+        "SUO-LU-010",
+        "SUO-LU-011",
+        "SUO-LU-012"
+      ]
+    },
+    {
+      "id": "C-02",
+      "category": "Manual dan Kerangka Pembangunan Geospatial",
+      "title": "Urban Observatory Guide",
+      "available": true,
+      "catalogQuery": "Urban Observatory Guide",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "C-03",
+      "category": "Manual dan Kerangka Pembangunan Geospatial",
+      "title": "Kajian Pembangunan Malaysia Urban Observatory (MUO)",
+      "available": true,
+      "catalogQuery": "Kajian Pembangunan Malaysia Urban Observatory (MUO)",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "C-04",
+      "category": "Manual dan Kerangka Pembangunan Geospatial",
+      "title": "UN-Habitat Global Urban Monitoring Framework 2022",
+      "available": true,
+      "catalogQuery": "UN-Habitat Global Urban Monitoring Framework 2022",
+      "extractionStatus": "pending_review",
+      "policyRecords": [
+        "POL-014",
+        "POL-015",
+        "POL-016",
+        "POL-017",
+        "POL-018"
+      ],
+      "glossaryRecords": []
+    },
+    {
+      "id": "C-05",
+      "category": "Manual dan Kerangka Pembangunan Geospatial",
+      "title": "Pekeliling Pelaksanaan MyGDI Bil. 1/2024",
+      "available": true,
+      "catalogQuery": "Pekeliling Pelaksanaan MyGDI Bil. 1/2024",
+      "extractionStatus": "not_started",
+      "policyRecords": [],
+      "glossaryRecords": []
+    },
+    {
+      "id": "C-06",
+      "category": "Manual dan Kerangka Pembangunan Geospatial",
+      "title": "SOP Perkongsian dan Pelepasan Maklumat Geospatial MyGDI 2024",
+      "available": true,
+      "catalogQuery": "SOP Perkongsian dan Pelepasan Maklumat Geospatial MyGDI 2024",
+      "extractionStatus": "pending_review",
+      "policyRecords": [
+        "POL-006",
+        "POL-007",
+        "POL-008",
+        "POL-009"
+      ],
+      "glossaryRecords": []
+    }
+  ],
+  "policies": [
+    {
+      "id": "POL-001",
+      "theme": "Pengangkutan",
+      "reviewStatus": "pending",
+      "code": "S1.4",
+      "title": "Perancangan pengangkutan berasaskan bukti",
+      "reference": "Dasar Pengangkutan Negara 2019–2030 · hlm. 35",
+      "application": "3D GeoPortal",
+      "proposedUse": "Analisis taburan dan permintaan pengangkutan",
+      "catalogQuery": "Dasar Pengangkutan"
+    },
+    {
+      "id": "POL-002",
+      "theme": "Pengangkutan",
+      "reviewStatus": "pending",
+      "code": "S2.2",
+      "title": "Penggunaan perkhidmatan rel penumpang dan barangan",
+      "reference": "Dasar Pengangkutan Negara 2019–2030 · hlm. 43",
+      "application": "3D GeoPortal",
+      "proposedUse": "Inventori stesen dan rangkaian rel",
+      "catalogQuery": "Dasar Pengangkutan"
+    },
+    {
+      "id": "POL-003",
+      "theme": "Pengangkutan",
+      "reviewStatus": "pending",
+      "code": "S3.4",
+      "title": "Infrastruktur dan pendigitalan untuk ketersambungan",
+      "reference": "Dasar Pengangkutan Negara 2019–2030 · hlm. 55",
+      "application": "3D GeoPortal",
+      "proposedUse": "Analisis jaringan dan kebolehcapaian",
+      "catalogQuery": "Dasar Pengangkutan"
+    },
+    {
+      "id": "POL-004",
+      "theme": "Pengangkutan",
+      "reviewStatus": "pending",
+      "code": "S4.2",
+      "title": "Pengangkutan awam sebagai asas pertumbuhan spatial bandar",
+      "reference": "Dasar Pengangkutan Negara 2019–2030 · hlm. 60",
+      "application": "3D GeoPortal",
+      "proposedUse": "Analisis akses transit dan TOD",
+      "catalogQuery": "Dasar Pengangkutan"
+    },
+    {
+      "id": "POL-005",
+      "theme": "Pengangkutan",
+      "reviewStatus": "pending",
+      "code": "S4.3",
+      "title": "Mobiliti rendah karbon",
+      "reference": "Dasar Pengangkutan Negara 2019–2030 · hlm. 61",
+      "application": "3D GeoPortal",
+      "proposedUse": "Analisis akses mobiliti aktif apabila data tersedia",
+      "catalogQuery": "Dasar Pengangkutan"
+    },
+    {
+      "id": "POL-006",
+      "theme": "Geospatial",
+      "reviewStatus": "pending",
+      "code": "Seksyen 5",
+      "title": "Penyediaan data geospatial",
+      "reference": "SOP Perkongsian dan Pelepasan Maklumat Geospatial MyGDI 2024 · hlm. 9",
+      "application": "Urban Data Hub",
+      "proposedUse": "QA data dan sistem koordinat",
+      "catalogQuery": "SOP Perkongsian"
+    },
+    {
+      "id": "POL-007",
+      "theme": "Geospatial",
+      "reviewStatus": "pending",
+      "code": "Seksyen 6",
+      "title": "Penetapan data fundamental",
+      "reference": "SOP Perkongsian dan Pelepasan Maklumat Geospatial MyGDI 2024 · hlm. 13",
+      "application": "Urban Data Hub",
+      "proposedUse": "Inventori dan pengurusan dataset asas",
+      "catalogQuery": "SOP Perkongsian"
+    },
+    {
+      "id": "POL-008",
+      "theme": "Geospatial",
+      "reviewStatus": "pending",
+      "code": "Seksyen 7",
+      "title": "Perkongsian data geospatial",
+      "reference": "SOP Perkongsian dan Pelepasan Maklumat Geospatial MyGDI 2024 · hlm. 14",
+      "application": "Urban Data Hub",
+      "proposedUse": "Aliran permohonan dan perkongsian data",
+      "catalogQuery": "SOP Perkongsian"
+    },
+    {
+      "id": "POL-009",
+      "theme": "Geospatial",
+      "reviewStatus": "pending",
+      "code": "Seksyen 8",
+      "title": "Pelepasan data geospatial",
+      "reference": "SOP Perkongsian dan Pelepasan Maklumat Geospatial MyGDI 2024 · hlm. 16",
+      "application": "Urban Data Hub",
+      "proposedUse": "Semakan akses dan pelepasan data",
+      "catalogQuery": "SOP Perkongsian"
+    },
+    {
+      "id": "POL-010",
+      "theme": "Sosial",
+      "reviewStatus": "pending",
+      "code": "Bab 3.3.2",
+      "title": "Penentuan zon pengaruh",
+      "reference": "PPSIA 2023 · hlm. 3-6",
+      "application": "SIA",
+      "proposedUse": "Pemetaan ZOI primer dan sekunder",
+      "catalogQuery": "PPSIA"
+    },
+    {
+      "id": "POL-011",
+      "theme": "Sosial",
+      "reviewStatus": "pending",
+      "code": "Bab 4.2",
+      "title": "Data asas penilaian impak",
+      "reference": "PPSIA 2023 · hlm. 4-1",
+      "application": "SIA",
+      "proposedUse": "Integrasi demografi, ekonomi dan guna tanah",
+      "catalogQuery": "PPSIA"
+    },
+    {
+      "id": "POL-012",
+      "theme": "Sosial",
+      "reviewStatus": "pending",
+      "code": "Bab 5.5",
+      "title": "Jangkaan dan penilaian impak",
+      "reference": "PPSIA 2023 · hlm. 5-7",
+      "application": "SIA",
+      "proposedUse": "Analisis spatial sokongan penilaian impak",
+      "catalogQuery": "PPSIA"
+    },
+    {
+      "id": "POL-013",
+      "theme": "Sosial",
+      "reviewStatus": "pending",
+      "code": "Bab 7.5",
+      "title": "Rangka kerja pemantauan SIMP",
+      "reference": "PPSIA 2023 · hlm. 7-3",
+      "application": "SIA",
+      "proposedUse": "Pemantauan mitigasi dan indikator projek",
+      "catalogQuery": "PPSIA"
+    },
+    {
+      "id": "POL-014",
+      "theme": "Indikator",
+      "reviewStatus": "pending",
+      "code": "1.2.2",
+      "title": "Access to Public Transport",
+      "reference": "UN-Habitat Global Urban Monitoring Framework 2022 · hlm. 51",
+      "application": "3D GeoPortal",
+      "proposedUse": "Analisis akses pengangkutan awam",
+      "catalogQuery": "Global Urban Monitoring"
+    },
+    {
+      "id": "POL-015",
+      "theme": "Indikator",
+      "reviewStatus": "pending",
+      "code": "3.2.1",
+      "title": "Access to Open Public Spaces",
+      "reference": "UN-Habitat Global Urban Monitoring Framework 2022 · hlm. 129",
+      "application": "Kawasan Lapang",
+      "proposedUse": "Analisis akses kawasan lapang awam",
+      "catalogQuery": "Global Urban Monitoring"
+    },
+    {
+      "id": "POL-016",
+      "theme": "Indikator",
+      "reviewStatus": "pending",
+      "code": "3.3.2",
+      "title": "Green Area per Capita",
+      "reference": "UN-Habitat Global Urban Monitoring Framework 2022 · hlm. 140",
+      "application": "Kawasan Lapang",
+      "proposedUse": "Kawasan hijau per penduduk",
+      "catalogQuery": "Global Urban Monitoring"
+    },
+    {
+      "id": "POL-017",
+      "theme": "Indikator",
+      "reviewStatus": "pending",
+      "code": "3.4.2",
+      "title": "Efficient Land Use",
+      "reference": "UN-Habitat Global Urban Monitoring Framework 2022 · hlm. 149",
+      "application": "Guna Tanah",
+      "proposedUse": "Analisis penggunaan tanah",
+      "catalogQuery": "Global Urban Monitoring"
+    },
+    {
+      "id": "POL-018",
+      "theme": "Indikator",
+      "reviewStatus": "pending",
+      "code": "1.3.4",
+      "title": "Population Affected by Hazardous Events",
+      "reference": "UN-Habitat Global Urban Monitoring Framework 2022 · hlm. 73",
+      "application": "Flood Intelligence",
+      "proposedUse": "Analisis penduduk terdedah; bezakan daripada populasi sebenar terjejas",
+      "catalogQuery": "Global Urban Monitoring"
+    },
+    {
+      "id": "POL-019",
+      "theme": "Perbandaran",
+      "reviewStatus": "source_checked",
+      "code": "MP2",
+      "title": "Kawalan rebakan bandar menggunakan sempadan bandar yang ditetapkan",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 179 daripada 473",
+      "application": "3D GeoPortal / Guna Tanah",
+      "proposedUse": "Perbandingan guna tanah pembangunan dengan sempadan bandar",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-020",
+      "theme": "Perbandaran",
+      "reviewStatus": "source_checked",
+      "code": "MP4",
+      "title": "Penekanan pendekatan TOD dalam pembangunan baharu",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 179 daripada 473",
+      "application": "3D GeoPortal",
+      "proposedUse": "Pemetaan akses stesen dan kawasan pembangunan; ambang jarak perlu dirujuk kepada panduan TOD",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-021",
+      "theme": "Perbandaran",
+      "reviewStatus": "source_checked",
+      "code": "MP5",
+      "title": "Pembangunan bandar bersepadu berdasarkan hierarki dan fungsi perbandaran",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 179 daripada 473",
+      "application": "3D GeoPortal",
+      "proposedUse": "Inventori hierarki bandar dan kemudahan",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-022",
+      "theme": "Pertanian",
+      "reviewStatus": "source_checked",
+      "code": "MP12",
+      "title": "Pengekalan dan pemeliharaan KPU untuk jaminan sekuriti makanan negara",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 179 daripada 473",
+      "application": "Dashboard KPU",
+      "proposedUse": "Analisis keluasan KPU dan pertindihan guna tanah semasa",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-023",
+      "theme": "Pertanian",
+      "reviewStatus": "source_checked",
+      "code": "MP13",
+      "title": "Peningkatan produktiviti tanaman, penternakan dan perikanan secara komersial dan ekonomik",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 179 daripada 473",
+      "application": "Dashboard KPU",
+      "proposedUse": "Inventori kawasan pertanian mengikut kategori; produktiviti memerlukan data hasil",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-024",
+      "theme": "Pertanian",
+      "reviewStatus": "source_checked",
+      "code": "MP15",
+      "title": "Penggalakan pertanian bandar dan pinggir bandar",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 179 daripada 473",
+      "application": "Dashboard KPU",
+      "proposedUse": "Inventori lokasi pertanian bandar",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-025",
+      "theme": "KSAS",
+      "reviewStatus": "source_checked",
+      "code": "MP16",
+      "title": "Pengurusan KSAS berdasarkan tahap dan integrasi perancangan guna tanah",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 180 daripada 473",
+      "application": "Dashboard KSAS",
+      "proposedUse": "Analisis keluasan unik KSAS mengikut tahap dan sempadan pentadbiran",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-026",
+      "theme": "KSAS",
+      "reviewStatus": "source_checked",
+      "code": "MP17",
+      "title": "Pengekalan HSK sekurang-kurangnya 31% daripada keluasan Negeri Selangor dan pengurusan lestari sebagai zon perlindungan penuh",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 180 daripada 473",
+      "application": "Dashboard KSAS",
+      "proposedUse": "Nisbah keluasan unik HSK kepada keluasan negeri; semak definisi dan data pewartaan sebelum menilai sasaran",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-027",
+      "theme": "KSAS",
+      "reviewStatus": "source_checked",
+      "code": "MP18",
+      "title": "Pengekalan dan pemuliharaan CFS dan hutan komuniti",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 180 daripada 473",
+      "application": "Dashboard KSAS",
+      "proposedUse": "Inventori koridor ekologi dan hutan komuniti",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-028",
+      "theme": "KSAS",
+      "reviewStatus": "source_checked",
+      "code": "MP20",
+      "title": "Pengurusan pesisiran pantai selari dengan ICM, ICZM dan RFZPPN",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 180 daripada 473",
+      "application": "Dashboard KSAS",
+      "proposedUse": "Pemetaan zon pesisiran dan guna tanah",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-029",
+      "theme": "KSAS",
+      "reviewStatus": "source_checked",
+      "code": "MP22",
+      "title": "Pengawalan dan perlindungan punca air dan kawasan tadahan mengikut ketetapan KSAS sokongan hidup",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 180 daripada 473",
+      "application": "Dashboard KSAS",
+      "proposedUse": "Inventori kawasan tadahan dan pertindihan guna tanah",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-030",
+      "theme": "KSAS",
+      "reviewStatus": "source_checked",
+      "code": "MP16-P1",
+      "title": "Kawalan pembangunan bersepadu berdasarkan tahap KSAS 1, 2 dan 3",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 259 daripada 473",
+      "application": "Dashboard KSAS",
+      "proposedUse": "Paparan tahap KSAS dan saringan awal pertindihan",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-031",
+      "theme": "KSAS",
+      "reviewStatus": "source_checked",
+      "code": "MP16-P5",
+      "title": "Perancangan guna tanah mengikut kesesuaian tahap KSAS dan garis panduan berkaitan",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 259 daripada 473",
+      "application": "Dashboard KSAS",
+      "proposedUse": "Saringan spatial untuk semakan perancang, bukan keputusan kelulusan",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-032",
+      "theme": "KSAS",
+      "reviewStatus": "source_checked",
+      "code": "MP16-P6",
+      "title": "Tiada pembangunan berstruktur dan rentas kawasan dalam kawasan tadahan empangan yang diwartakan dalam zon perlindungan berdasarkan Enakmen LUAS 1999",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 259 daripada 473",
+      "application": "Dashboard KSAS",
+      "proposedUse": "Saringan pertindihan dengan sempadan tadahan diwartakan",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-033",
+      "theme": "KSAS",
+      "reviewStatus": "source_checked",
+      "code": "MP16-P10",
+      "title": "Kenal pasti aktiviti bersesuaian dalam Core Zone, Buffer Zone dan Tertiary Zone kawasan warisan",
+      "reference": "RS Negeri Selangor 2035 (Pengubahan) – Warta · halaman PDF 260 daripada 473",
+      "application": "Dashboard KSAS / Geopark",
+      "proposedUse": "Paparan zon warisan berdasarkan geometri sah",
+      "catalogQuery": "Rancangan Struktur"
+    },
+    {
+      "id": "POL-TOD-001",
+      "theme": "Pengangkutan",
+      "reviewStatus": "source_checked",
+      "code": "3.0",
+      "title": "Zon Pembangunan Transit (ZPT) — lingkungan 400 meter",
+      "reference": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016) · PDF hlm. 14",
+      "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor",
+      "application": "3D GeoPortal",
+      "proposedUse": "Paparan radius 400 m sebagai saringan awal; pemilihan stesen tertakluk PBT.",
+      "parameter": {
+        "distance_m": 400
+      },
+      "scope": "Selangor",
+      "applicability": "Semak pemakaian semasa dan rancangan tempatan"
+    },
+    {
+      "id": "POL-TOD-002",
+      "theme": "Pengangkutan",
+      "reviewStatus": "source_checked",
+      "code": "Jadual 4–6",
+      "title": "Tiga Zon Pengaruh Transit (ZPT)",
+      "reference": "GP028 (2018) · jadual 4–6, halaman bercetak 43, 47, 51; senarai jadual PDF hlm. 8",
+      "catalogQuery": "Garis Panduan Perancangan Pembangunan Berorientasikan Transit (TOD)",
+      "application": "3D GeoPortal",
+      "proposedUse": "Analisis zon jarak berasingan, bukan jarak berjalan kaki rangkaian.",
+      "parameter": {
+        "zones": [
+          {
+            "name": "Teras",
+            "min_m": 0,
+            "max_m": 400
+          },
+          {
+            "name": "Utama",
+            "min_m": 400,
+            "max_m": 800
+          },
+          {
+            "name": "Sekunder",
+            "min_m": 800,
+            "max_m": 1500
+          }
+        ]
+      },
+      "scope": "Persekutuan",
+      "applicability": "Semak penerimapakaian negeri dan PBT"
+    },
+    {
+      "id": "POL-TOD-003",
+      "theme": "Pengangkutan",
+      "reviewStatus": "source_checked",
+      "code": "1.0",
+      "title": "Sasaran penggunaan pengangkutan awam 60% menjelang 2035",
+      "reference": "Dasar TOD Negeri Selangor 2016 · PDF hlm. 12",
+      "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor",
+      "application": "3D GeoPortal / Mobiliti",
+      "proposedUse": "Paparan sasaran sejarah; perlu data modal split sebenar dan semakan sasaran semasa.",
+      "parameter": {
+        "target_percent": 60,
+        "target_year": 2035
+      },
+      "scope": "Selangor"
+    }
+  ]
+}
