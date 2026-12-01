@@ -42,6 +42,7 @@
  const loadTechnical=()=>technicalCache||(technicalCache=fetch("data/suo-technical-knowledge.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).catch(e=>{technicalCache=null;throw e}));
  function technicalTable(rec,data){
   const p=rec.parameter||{};
+  if(rec.documentId==="B-01"&&Array.isArray(p.rows))return {summary:escape(rec.answer),table:{columns:["Perkara","Piawaian"],rows:p.rows}};
   if(rec.id==="GIS-CLASS"&&Array.isArray(p.counts))return {summary:"Jadual 3.4 melaporkan <strong>12 jenis GT1, 55 kategori GT2 dan 381 aktiviti GT3</strong>. Jadual perincian 3.7–3.18 memberikan 378 kod GT3 unik untuk carian.",table:{caption:"Klasifikasi guna tanah semasa menurut Jadual 3.4",columns:["Jenis guna tanah (GT1)","GT2","GT3"],rows:p.counts,total:["Jumlah",p.gt2,p.gt3],numericColumns:[1,2]}};
   if(rec.id==="GIS-AGRI"){
     const rows=data.records.filter(r=>r.documentId==="C-01"&&r.parameter?.level===2&&r.parameter.gtn1==="Pertanian").map(r=>[r.parameter.code,r.parameter.gtn2,r.parameter.rgb.join(", ")]);
@@ -84,6 +85,31 @@
       return {title:rec.title,badge:"MANUAL GIS VERSI 3",summary:summary+"<br><small>"+escape(rec.applicability)+"</small>",table,insights:[],sources:[source(rec)],actions};
     }
   }
+  const rsku=/\b(rumah selangorku|rsku)\b/.test(q);
+  const documentLookup=/\b(cari|buka|senarai|find|open|list)\b/.test(q)&&/\b(dokumen|pdf|rujukan)\b/.test(q);
+  const otherJurisdiction=/\b(negeri sembilan|johor|perak|pahang|kuala lumpur|putrajaya|pulau pinang|kedah|perlis|kelantan|terengganu|sabah|sarawak|melaka|labuan)\b/.test(q);
+  if(!documentLookup&&!otherJurisdiction){
+    const match=data.records.filter(rec=>{
+      if(rec.documentId!=="B-01"||rec.reviewStatus!=="source_checked"||!rec.keywords.some(k=>has(q,normalize(k))))return false;
+      if(rec.id==="MG-PLOT")return !/\b(maksimum|maksima|maks|maximum|had|dibenarkan)\b/.test(q)&&/\b(pengiraan|hitung|formula|kira|dikira|mengira|definisi|takrifan|maksud|meaning|calculate)\b/.test(q);
+      if(rec.id==="MG-OKU")return /\boku\b/.test(q)&&(!rsku||/\b(saiz|dimensi|lebar|panjang|jarak|ukuran)\b/.test(q))&&!/\b(kadar|peratus|bilangan|berapa petak|berapa unit)\b/.test(q);
+      if(!rsku)return false;
+      if(rec.id==="MG-PR4-TERES")return /\b(blok|panjang|bilangan unit)\b/.test(q);
+      return /\b(pangsapuri|apartmen|apartment)\b/.test(q);
+    });
+    if(match.length){
+      const tableRows=match.flatMap(rec=>technicalTable(rec,data).table.rows.map(row=>match.length===1?row:[rec.title,...row]));
+      return {
+        title:match.length===1?match[0].title:"Piawaian perancangan MGPPPNS",
+        badge:"MGPPPNS EDISI KEEMPAT",
+        summary:match.map(rec=>escape(rec.answer)).join("<br>")+"<br><small>"+escape(match[0].applicability)+"</small>",
+        table:{columns:match.length===1?["Perkara","Piawaian"]:["Topik","Perkara","Piawaian"],rows:tableRows},
+        insights:[],
+        sources:[...new Set(match.map(rec=>rec.source+" · "+rec.section+" · hlm. "+rec.pages.join(", ")))],
+        actions:[{label:"Baca MGPPPNS Edisi Keempat",url:link(match[0].source)}]
+      };
+    }
+  }
   const solar=/\b(solar|lss)\b/.test(q),tod=/\b(tod|zpt|transit)\b/.test(q),desa=/\b(kampung|pppd|ppk|ppd)\b/.test(q);
   if(!solar&&!tod&&!desa)return null;
   if(/\b(cari|buka|senarai|find|open|list)\b/.test(q)&&/\b(dokumen|pdf|rujukan)\b/.test(q))return null;
@@ -106,7 +132,7 @@
  }
  async function answer(raw){
   const q=expand(raw),ts=tokens(q);if(!ts.length)return null;
-  const docIntent=Boolean(q.match(gisCode))||/\b(dokumen|pdf|rujukan|guideline|document|library|perpustakaan|katalog|garis panduan|manual|dasar|policy|piawaian|standard|takrifan|definisi|maksud|tod|zpt|ksas|kpu|mp\d+|gtn[123]|gt[123]|gis|kod gtn|kod guna tanah|kod warna|rgb|klasifikasi|metadata|pt\d{3}|upi|fcode|dd1000|zon neutralisasi|anjakan|densiti|nisbah plot|tahfiz|zoning|kampung|sia|akta|ladang solar|pelancongan)\b/.test(q);
+  const docIntent=Boolean(q.match(gisCode))||/\b(dokumen|pdf|rujukan|guideline|document|library|perpustakaan|katalog|garis panduan|manual|dasar|policy|piawaian|standard|takrifan|definisi|maksud|tod|zpt|ksas|kpu|mp\d+|gtn[123]|gt[123]|gis|kod gtn|kod guna tanah|kod warna|rgb|klasifikasi|metadata|pt\d{3}|upi|fcode|dd1000|zon neutralisasi|anjakan|densiti|nisbah plot|plot ratio|mgpppns|rumah selangorku|rsku|tlk|tlm|oku|tahfiz|zoning|kampung|sia|akta|ladang solar|pelancongan)\b/.test(q);
   if(!docIntent)return null;
   if(/\b(buka|open|cari|find|senarai|list)\b/.test(q)&&/\b(dashboard|aplikasi|geoportal|storymap)\b/.test(q)&&!/\b(dokumen|pdf|rujukan)\b/.test(q))return null;
   const [db,g]=await load();
