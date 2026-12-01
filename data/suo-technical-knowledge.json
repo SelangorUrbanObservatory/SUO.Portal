@@ -1,0 +1,391 @@
+{
+  "meta": {
+    "version": "1.0",
+    "updated": "2026-12-01",
+    "scope": "Selected source-checked technical records; not a comprehensive audit"
+  },
+  "records": [
+    {
+      "id": "SOL-01",
+      "documentId": "B-11",
+      "title": "Kecerunan tapak ladang solar LSS",
+      "answer": "Topografi melebihi 10° tidak sesuai untuk ladang solar LSS.",
+      "pages": [
+        29
+      ],
+      "section": "7.1(a)",
+      "keywords": [
+        "kecerunan",
+        "cerun",
+        "topografi"
+      ],
+      "parameter": {
+        "threshold": 10,
+        "unit": "darjah",
+        "operator": ">",
+        "meaning": "tidak sesuai"
+      },
+      "source": "Garis Panduan Perancangan & Pembangunan Ladang Solar Negeri Selangor 2024",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "id": "SOL-02",
+      "documentId": "B-11",
+      "title": "Lebar jalan keluar masuk ladang solar",
+      "answer": "Jalan keluar masuk yang sah minimum 20 kaki (6.096 meter); akses dalaman/tempatan.",
+      "pages": [
+        30
+      ],
+      "section": "7.3(a)",
+      "keywords": [
+        "jalan",
+        "akses",
+        "keluar masuk",
+        "lebar"
+      ],
+      "parameter": {
+        "minimum": 6.096,
+        "unit": "m"
+      },
+      "source": "Garis Panduan Perancangan & Pembangunan Ladang Solar Negeri Selangor 2024",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "id": "SOL-03",
+      "documentId": "B-11",
+      "title": "Anjakan pembangunan / zon neutralisasi ladang solar",
+      "answer": "Anjakan struktur dari sempadan tapak minimum 66 kaki (20 meter), terdiri daripada laluan akses dalaman 33 kaki dan ruang landskap 33 kaki, tertakluk reka bentuk akses dalaman.",
+      "pages": [
+        31
+      ],
+      "section": "7.4",
+      "keywords": [
+        "anjakan",
+        "neutralisasi",
+        "penampan",
+        "setback"
+      ],
+      "parameter": {
+        "minimum": 20,
+        "unit": "m"
+      },
+      "source": "Garis Panduan Perancangan & Pembangunan Ladang Solar Negeri Selangor 2024",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "id": "SOL-04",
+      "documentId": "B-11",
+      "title": "Ketinggian struktur panel solar",
+      "answer": "Minimum 3.3 kaki (1 meter) dari permukaan tanah.",
+      "pages": [
+        31
+      ],
+      "section": "7.5",
+      "keywords": [
+        "ketinggian",
+        "panel",
+        "struktur",
+        "tinggi"
+      ],
+      "parameter": {
+        "minimum": 1,
+        "unit": "m"
+      },
+      "source": "Garis Panduan Perancangan & Pembangunan Ladang Solar Negeri Selangor 2024",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "id": "SOL-05",
+      "documentId": "B-11",
+      "title": "Ketinggian pagar keselamatan ladang solar",
+      "answer": "Minimum 7 kaki (2 meter), sebagaimana kedua-dua unit dinyatakan dalam dokumen.",
+      "pages": [
+        32
+      ],
+      "section": "7.6(a)",
+      "keywords": [
+        "pagar",
+        "keselamatan",
+        "tinggi",
+        "ketinggian"
+      ],
+      "parameter": {
+        "minimum_ft": 7,
+        "stated_m": 2
+      },
+      "source": "Garis Panduan Perancangan & Pembangunan Ladang Solar Negeri Selangor 2024",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "id": "TOD-01",
+      "documentId": "B-02",
+      "title": "Zon Pengaruh Transit (ZPT) GP028",
+      "answer": "Teras 0–400 m; Utama 400–800 m; Sekunder 800 m–1.5 km. Ini zon GP028 persekutuan, bukan ketetapan ZPT Selangor 2016.",
+      "pages": [
+        58,
+        62,
+        66
+      ],
+      "section": "Jadual 4–6",
+      "keywords": [
+        "zon",
+        "radius",
+        "jarak",
+        "zpt",
+        "teras",
+        "utama",
+        "sekunder"
+      ],
+      "parameter": {
+        "zones_m": [
+          [
+            0,
+            400
+          ],
+          [
+            400,
+            800
+          ],
+          [
+            800,
+            1500
+          ]
+        ]
+      },
+      "source": "GP028 (2018) — Garis Panduan Perancangan Pembangunan Berorientasikan Transit",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "PDF",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "id": "TOD-02",
+      "documentId": "B-02",
+      "title": "Lebar laluan pejalan kaki di TOD",
+      "answer": "Minimum 1.8 m bagi ketiga-tiga ZPT, termasuk pengguna kerusi roda.",
+      "pages": [
+        59,
+        63,
+        67
+      ],
+      "section": "Jadual 4–6, perkara 10",
+      "keywords": [
+        "pejalan kaki",
+        "laluan",
+        "lebar",
+        "walkway"
+      ],
+      "parameter": {
+        "minimum": 1.8,
+        "unit": "m"
+      },
+      "source": "GP028 (2018) — Garis Panduan Perancangan Pembangunan Berorientasikan Transit",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "PDF",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "id": "TOD-03",
+      "documentId": "B-02",
+      "title": "Pengurangan tempat letak kenderaan di TOD",
+      "answer": "Digalakkan pengurangan TLK: Teras 50–100%, Utama 20–50%, Sekunder maksimum 20%; pembangunan kediaman dikecualikan daripada galakan ini.",
+      "pages": [
+        60,
+        64,
+        68
+      ],
+      "section": "Jadual 4–6, perkara 13",
+      "keywords": [
+        "tlk",
+        "parkir",
+        "parking",
+        "tempat letak kenderaan",
+        "pengurangan"
+      ],
+      "parameter": {
+        "teras": [
+          50,
+          100
+        ],
+        "utama": [
+          20,
+          50
+        ],
+        "sekunder_max": 20,
+        "unit": "%"
+      },
+      "source": "GP028 (2018) — Garis Panduan Perancangan Pembangunan Berorientasikan Transit",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "PDF",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "id": "TOD-04",
+      "documentId": "B-02",
+      "title": "Kawasan lapang dalam TOD",
+      "answer": "Minimum 10% keluasan tapak untuk perumahan; minimum 5% untuk komersial (kecuali kediaman kekal di zon komersial) atau industri. Tertakluk dasar, akta, undang-undang kecil dan garis panduan terkini.",
+      "pages": [
+        61,
+        65,
+        69
+      ],
+      "section": "Jadual 4–6, perkara 20",
+      "keywords": [
+        "kawasan lapang",
+        "open space",
+        "peratus"
+      ],
+      "parameter": {
+        "perumahan_min": 10,
+        "komersial_industri_min": 5,
+        "unit": "%"
+      },
+      "source": "GP028 (2018) — Garis Panduan Perancangan Pembangunan Berorientasikan Transit",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "PDF",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "id": "TOD-05",
+      "documentId": "B-02",
+      "title": "Tempat letak basikal di TOD",
+      "answer": "Sebanyak 10–30% TLK motosikal boleh dijadikan tempat letak basikal.",
+      "pages": [
+        60,
+        64,
+        68
+      ],
+      "section": "Jadual 4–6, perkara 14",
+      "keywords": [
+        "basikal",
+        "motosikal",
+        "parking basikal"
+      ],
+      "parameter": {
+        "range": [
+          10,
+          30
+        ],
+        "unit": "%"
+      },
+      "source": "GP028 (2018) — Garis Panduan Perancangan Pembangunan Berorientasikan Transit",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "PDF",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "id": "DESA-01",
+      "documentId": "A2-04",
+      "title": "Bilangan kampung dalam kajian Selangor 2025",
+      "answer": "Kajian meliputi 524 kampung induk yang diiktiraf di sembilan daerah: 373 tradisi, 16 tersusun, 42 baru, 19 bagan/nelayan dan 74 Orang Asli. Angka ini ialah liputan kajian 2025, bukan bancian semasa.",
+      "pages": [
+        15,
+        16
+      ],
+      "section": "1.5",
+      "keywords": [
+        "bilangan",
+        "jumlah",
+        "berapa",
+        "kampung",
+        "524",
+        "jenis"
+      ],
+      "parameter": {
+        "total": 524,
+        "tradisi": 373,
+        "tersusun": 16,
+        "baru": 42,
+        "bagan": 19,
+        "orang_asli": 74
+      },
+      "source": "Kajian Pengemaskinian Profil dan Sempadan Kampung Negeri Selangor 2025",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF master",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "id": "DESA-02",
+      "documentId": "A2-04",
+      "title": "Kriteria kampung Negeri Selangor",
+      "answer": "Menurut kriteria yang dipetik dalam kajian, populasi kurang 10,000 dan berkepadatan rendah; tepu bina kurang 50%. Lima jenis petempatan dikenal pasti. Kajian turut merekodkan kampung bandar yang melebihi kriteria tersebut.",
+      "pages": [
+        11,
+        14
+      ],
+      "section": "1.3, 1.4",
+      "keywords": [
+        "kriteria",
+        "penduduk",
+        "tepu bina",
+        "urbanisasi"
+      ],
+      "parameter": {
+        "population_lt": 10000,
+        "built_up_percent_lt": 50
+      },
+      "source": "Kajian Pengemaskinian Profil dan Sempadan Kampung Negeri Selangor 2025",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF master",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    },
+    {
+      "id": "DESA-03",
+      "documentId": "A2-04",
+      "title": "Hierarki petempatan kampung Selangor",
+      "answer": "PPPD 5,001–10,000 penduduk; PPK 2,501–5,000; PPD 1,001–2,500; kampung kurang 1,000 penduduk, sebagaimana jadual kajian. Ambang tepat 1,000 tidak dinyatakan dalam jadual.",
+      "pages": [
+        14
+      ],
+      "section": "1.4",
+      "keywords": [
+        "hierarki",
+        "pppd",
+        "ppk",
+        "ppd",
+        "pusat pertumbuhan"
+      ],
+      "parameter": {
+        "pppd": [
+          5001,
+          10000
+        ],
+        "ppk": [
+          2501,
+          5000
+        ],
+        "ppd": [
+          1001,
+          2500
+        ],
+        "kampung_lt": 1000
+      },
+      "source": "Kajian Pengemaskinian Profil dan Sempadan Kampung Negeri Selangor 2025",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF master",
+      "applicability": "Rujukan dokumen; semak pemakaian semasa dengan pihak berkuasa berkaitan."
+    }
+  ]
+}
