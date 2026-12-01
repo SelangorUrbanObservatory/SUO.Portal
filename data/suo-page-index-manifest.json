@@ -1,5 +1,5 @@
 {
-  "version": "1.7",
+  "version": "1.8",
   "files": [
     "suo-page-index-batch-01.json",
     "suo-page-index-B-01.json",
@@ -18,6 +18,8 @@
     "suo-page-index-A1-05.json",
     "suo-page-index-B-06.json",
     "suo-page-index-B-05.json",
-    "suo-page-index-B-09.json"
+    "suo-page-index-B-09.json",
+    "suo-page-index-B-04.json",
+    "suo-page-index-A2-04.json"
   ]
 }
