@@ -7,6 +7,13 @@
  let cache;
  const load=()=>cache||(cache=Promise.all(["data/suo-knowledge-inventory.json","data/suo-glossary.json"].map(u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}))).catch(e=>{cache=null;throw e}));
  const link=q=>"knowledge-hub/?q="+encodeURIComponent(q);
+ const manualGisPdf="https://www.planmalaysia.gov.my/portalassets/main_files/MANUAL_GIS_RANCANGAN_PEMAJUAN_VERSI_3_TAHUN_2025.pdf";
+ const manualGisAction=(pdfPage,label)=>({label,url:manualGisPdf+(pdfPage?"#page="+pdfPage:"")});
+ function manualGisActions(printedPages){
+  const pages=[...new Set(printedPages)].map(label=>({label,match:/^3-(\d+)$/.exec(label)})).filter(page=>page.match);
+  // Chapter 3 begins on PDF page 27, which is printed as 3-1.
+  return pages.length?pages.map(({label,match})=>manualGisAction(26+Number(match[1]),"Baca Manual GIS Versi 3 · hlm. "+label)):[manualGisAction(null,"Baca Manual GIS Versi 3")];
+ }
  const expand=q=>normalize(q).replace(/\btransit oriented development\b/g,"tod").replace(/\bland use\b/g,"guna tanah").replace(/\bvillage\b/g,"kampung").replace(/\bforest reserve\b/g,"hutan simpan kekal").replace(/\bsolar farm\b/g,"ladang solar").replace(/\bsocial impact assessment\b/g,"sia").replace(/\btourism\b/g,"pelancongan").replace(/\bdefinition\b/g,"takrifan").replace(/\bpublic transport\b/g,"pengangkutan awam");
  function rank(q,title,body,aliases=[]){const ts=tokens(q),head=normalize(title),hay=normalize(body);let n=0,hit=0;for(const t of ts){if(has(head,t)){n+=5;hit++}else if(has(hay,t)){n+=2;hit++}}for(const a of aliases){const k=normalize(a);if(k&&has(q,k))n+=k.includes(" ")?12:7}return {n,hit,ratio:hit/Math.max(1,ts.length)}}
  let pageCache;
@@ -70,7 +77,7 @@
         title:overview.title,badge:"MANUAL GIS VERSI 3",summary:escape(overview.answer),
         table:{columns:["Peringkat","Kod GTN","Klasifikasi","RGB"],rows:hierarchy.map(({parameter:p})=>["GT"+p.level,p.code,p.gtn3||p.gtn2||p.gtn1,p.rgb.join(", ")])},
         insights:[],sources:[overview.source+" · Jadual 3.12 · hlm. 3-68–3-69"],
-        actions:[{label:"Baca Manual GIS Versi 3",url:link("Manual GIS Versi 3")}]
+        actions:manualGisActions(hierarchy.flatMap(rec=>rec.pages))
       };
     }
     const exact=codes.map(code=>gis.find(x=>x.parameter?.code===code.toUpperCase())).filter(Boolean);
@@ -83,17 +90,16 @@
     const byName=/\b(kod|rgb|warna)\b/.test(q)?named.filter(x=>nameLength(x)===longest):[];
     const matches=codes.length?exact:byName;
     const source=rec=>rec.source+" · "+rec.section+" · "+rec.pageType+" "+rec.pages.join(", ");
-    const actions=[{label:"Baca Manual GIS Versi 3",url:link("Manual GIS Versi 3")}];
     if(codes.length||matches.length){
       const missing=codes.filter(code=>!exact.some(x=>x.parameter.code===code.toUpperCase()));
       const summary=missing.length?"Kod "+missing.map(x=>escape(x.toUpperCase())).join(", ")+" tiada dalam indeks Guna Tanah Semasa.":"Padanan dalam jadual perincian Guna Tanah Semasa.";
       const rows=matches.map(({parameter:p})=>[p.code,p.gtn1,p.gtn2||"—",p.gtn3||"—",p.rgb.join(", ")]);
-      return {title:"Kod dan warna Guna Tanah Semasa",badge:"MANUAL GIS VERSI 3",summary,table:rows.length?{columns:["Kod GTN","GT1","GT2","GT3","RGB"],rows}:null,insights:[],sources:[...new Set(matches.map(source))],actions};
+      return {title:"Kod dan warna Guna Tanah Semasa",badge:"MANUAL GIS VERSI 3",summary,table:rows.length?{columns:["Kod GTN","GT1","GT2","GT3","RGB"],rows}:null,insights:[],sources:[...new Set(matches.map(source))],actions:manualGisActions(matches.flatMap(rec=>rec.pages))};
     }
     const rec=(/\b(metadata|upi|fcode|dd1000)\b/.test(q)?gis.find(x=>x.id==="GIS-META"):null)||(/\bpertanian\b/.test(q)?gis.find(x=>x.id==="GIS-AGRI"):null)||(/\b(klasifikasi|gt1|gt2|gt3|gtn1|gtn2|gtn3)\b/.test(q)?gis.find(x=>x.id==="GIS-CLASS"):null);
     if(rec){
       const {summary,table}=technicalTable(rec,data);
-      return {title:rec.title,badge:"MANUAL GIS VERSI 3",summary:summary+"<br><small>"+escape(rec.applicability)+"</small>",table,insights:[],sources:[source(rec)],actions};
+      return {title:rec.title,badge:"MANUAL GIS VERSI 3",summary:summary+"<br><small>"+escape(rec.applicability)+"</small>",table,insights:[],sources:[source(rec)],actions:manualGisActions(rec.pages)};
     }
   }
   const rsku=/\b(rumah selangorku|rsku)\b/.test(q);
