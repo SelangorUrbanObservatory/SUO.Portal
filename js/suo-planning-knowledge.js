@@ -28,13 +28,14 @@
     const covered=terms.filter(t=>words.has(t)||has(title,t));
     if(covered.length/terms.length<.67)continue;
     const score=covered.length*4+bodyMatch.length*3+match.length+terms.filter(t=>has(title,t)).length*2;
-    hits.push({doc,page:p.page,match,score});
+    hits.push({doc,page:p.page,section:p.section||null,pageReference:d.pageReference||null,match,score});
    }
   }
   hits.sort((a,b)=>b.score-a.score||a.page-b.page);
   const best=hits[0];if(!best)return null;
-  const picked=hits.filter(x=>x.score>=best.score-3).slice(0,4);
-  return {title:"Padanan kandungan dokumen",badge:"CARIAN HALAMAN PDF",summary:"Saya menemui halaman yang mengandungi kata kunci berkaitan. Padanan ini menunjukkan lokasi rujukan, bukan pengesahan ketetapan atau jawapan berangka.",insights:picked.map(x=>({label:"Halaman PDF "+x.page,title:x.doc.title,text:"Kata kunci: "+x.match.join(", ")})),sources:picked.map(x=>x.doc.title+" · PDF hlm. "+x.page),actions:[...new Set(picked.map(x=>x.doc.title))].map(t=>({label:"Baca "+t,url:link(t)}))};
+  const seen=new Set();const picked=hits.filter(x=>{const key=x.doc.id+"|"+(x.section||x.page);if(x.score<best.score-3||seen.has(key))return false;seen.add(key);return true}).slice(0,4);
+  const loc=x=>x.section?x.section:"Halaman PDF "+x.page+(x.pageReference?" · "+x.pageReference:"");
+  return {title:"Padanan kandungan dokumen",badge:"CARIAN KANDUNGAN PDF",summary:"Saya menemui halaman atau bahagian dokumen yang mengandungi kata kunci berkaitan. Padanan ini menunjukkan lokasi rujukan, bukan pengesahan ketetapan atau jawapan berangka.",insights:picked.map(x=>({label:loc(x),title:x.doc.title,text:"Kata kunci: "+x.match.join(", ")})),sources:picked.map(x=>x.doc.title+" · "+loc(x)),actions:[...new Set(picked.map(x=>x.doc.title))].map(t=>({label:"Baca "+t,url:link(t)}))};
  }
  async function answer(raw){
   const q=expand(raw),ts=tokens(q);if(!ts.length)return null;
