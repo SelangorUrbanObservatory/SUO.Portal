@@ -62,10 +62,21 @@
   const otherClassification=/\b(zoning|zon guna tanah|komited|guna tanah utama)\b/.test(q);
   if(gisIntent&&!otherClassification){
     const gis=data.records.filter(x=>x.documentId==="C-01"&&x.reviewStatus==="source_checked");
+    const developmentOverview=(/\btanah pembangunan\b/.test(q)&&!codes.length)||codes.length===1&&codes[0]==="tp000";
+    if(developmentOverview){
+      const hierarchy=gis.filter(rec=>rec.parameter?.gtn1==="Tanah Pembangunan").sort((a,b)=>a.parameter.code.localeCompare(b.parameter.code));
+      const overview=hierarchy.find(rec=>rec.parameter.code==="TP000");
+      if(overview)return {
+        title:overview.title,badge:"MANUAL GIS VERSI 3",summary:escape(overview.answer),
+        table:{columns:["Peringkat","Kod GTN","Klasifikasi","RGB"],rows:hierarchy.map(({parameter:p})=>["GT"+p.level,p.code,p.gtn3||p.gtn2||p.gtn1,p.rgb.join(", ")])},
+        insights:[],sources:[overview.source+" · Jadual 3.12 · hlm. 3-68–3-69"],
+        actions:[{label:"Baca Manual GIS Versi 3",url:link("Manual GIS Versi 3")}]
+      };
+    }
     const exact=codes.map(code=>gis.find(x=>x.parameter?.code===code.toUpperCase())).filter(Boolean);
     const named=gis.filter(x=>{
       const p=x.parameter;
-      return p?.level&&has(q,normalize(p.level===3?p.gtn3:p.gtn2));
+      return p?.level>=2&&has(q,normalize(p.level===3?p.gtn3:p.gtn2));
     });
     const nameLength=x=>normalize(x.parameter.level===3?x.parameter.gtn3:x.parameter.gtn2).length;
     const longest=Math.max(0,...named.map(nameLength));

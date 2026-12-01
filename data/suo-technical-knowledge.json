@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "1.3",
+    "version": "1.4",
     "updated": "2026-12-01",
     "scope": "Selected source-checked technical records; not a comprehensive audit"
   },
@@ -13169,6 +13169,97 @@
       "scope": "Selangor",
       "pageType": "halaman bercetak",
       "applicability": "Rujuk rancangan tempatan yang berkuat kuasa dan semak dengan PBT bagi permohonan sebenar."
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-TP000",
+      "title": "Tanah Pembangunan",
+      "answer": "Tanah Pembangunan merangkumi tanah milik atau tanah kerajaan dalam kawasan pembangunan yang belum dibangunkan, lot pembangunan terbengkalai, dan lot untuk pembangunan masa hadapan dalam keadaan asal atau yang telah atau sedang menjalani kerja tanah.",
+      "pages": [
+        "3-68"
+      ],
+      "section": "Jadual 3.12",
+      "keywords": [
+        "TP000",
+        "Tanah Pembangunan"
+      ],
+      "parameter": {
+        "level": 1,
+        "code": "TP000",
+        "gtn1": "Tanah Pembangunan",
+        "rgb": [
+          106,
+          106,
+          0
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-TP100",
+      "title": "Tanah Untuk Pembangunan",
+      "answer": "Tanah atau lot yang berpotensi untuk pembangunan masa hadapan.",
+      "pages": [
+        "3-68"
+      ],
+      "section": "Jadual 3.12",
+      "keywords": [
+        "TP100",
+        "Tanah Untuk Pembangunan"
+      ],
+      "parameter": {
+        "level": 2,
+        "code": "TP100",
+        "parent": "TP000",
+        "gtn1": "Tanah Pembangunan",
+        "gtn2": "Tanah Untuk Pembangunan",
+        "rgb": [
+          128,
+          128,
+          0
+        ]
+      }
+    },
+    {
+      "documentId": "C-01",
+      "source": "Manual GIS Rancangan Pemajuan Versi 3 (19 Februari 2025)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan",
+      "pageType": "halaman bercetak",
+      "applicability": "Klasifikasi guna tanah semasa dalam Manual GIS Versi 3; jangan samakan kod warna guna tanah utama atau zoning.",
+      "id": "GIS-TP200",
+      "title": "Tanah Belum Dibangunkan",
+      "answer": "Tanah dalam zon pembangunan yang masih belum dibangunkan dan belum mempunyai aktiviti.",
+      "pages": [
+        "3-69"
+      ],
+      "section": "Jadual 3.12",
+      "keywords": [
+        "TP200",
+        "Tanah Belum Dibangunkan"
+      ],
+      "parameter": {
+        "level": 2,
+        "code": "TP200",
+        "parent": "TP000",
+        "gtn1": "Tanah Pembangunan",
+        "gtn2": "Tanah Belum Dibangunkan",
+        "rgb": [
+          108,
+          84,
+          30
+        ]
+      }
     }
   ]
 }
