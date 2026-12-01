@@ -1,10 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "files": [
     "suo-page-index-batch-01.json",
     "suo-page-index-B-01.json",
     "suo-page-index-B-02.json",
     "suo-page-index-A1-08.json",
-    "suo-page-index-B-10.json"
+    "suo-page-index-B-10.json",
+    "suo-page-index-A1-06.json",
+    "suo-page-index-A1-07.json"
   ]
 }
