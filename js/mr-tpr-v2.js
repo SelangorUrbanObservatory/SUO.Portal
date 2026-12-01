@@ -200,9 +200,15 @@
   const sourceHtml=sources=>sources.length?'<div class="answer-section"><div class="answer-section-title">Sumber data</div><div class="source-list">'+sources.slice(0,4).map(s=>'<div class="source">'+esc(s)+'</div>').join("")+'</div></div>':"";
   const insightHtml=insights=>insights.length?'<div class="insight-grid">'+insights.slice(0,4).map(x=>'<div class="insight"><small>'+esc(x.label)+'</small><b>'+esc(x.title)+'</b><span>'+esc(x.text)+'</span></div>').join("")+'</div>':"";
 
+  const tableHtml=t=>{
+    if(!t||!Array.isArray(t.columns)||!Array.isArray(t.rows)||!t.rows.length)return "";
+    const numeric=new Set(t.numericColumns||[]);
+    const cells=(row,tag)=>t.columns.map((_,i)=>'<'+tag+(tag==="th"?' scope="col"':'')+(numeric.has(i)?' class="num"':'')+'>'+esc(row[i]??"—")+'</'+tag+'>').join("");
+    return '<div class="answer-table-wrap" role="region" tabindex="0" aria-label="'+esc(t.caption||"Jadual jawapan")+'"><table class="answer-table">'+(t.caption?'<caption>'+esc(t.caption)+'</caption>':"")+'<thead><tr>'+cells(t.columns,"th")+'</tr></thead><tbody>'+t.rows.map(row=>'<tr>'+cells(row,"td")+'</tr>').join("")+'</tbody>'+(t.total?'<tfoot><tr>'+cells(t.total,"td")+'</tr></tfoot>':"")+'</table></div>';
+  };
   const addAnswer=ans=>{
     const el=document.createElement("div");el.className="msg bot";
-    el.innerHTML='<div class="mini"><img src="'+avatar+'" alt=""></div><div class="bubble"><div class="answer-head"><strong>'+esc(ans.title||"Mr. TPr SUO")+'</strong><span class="answer-badge">'+esc(ans.badge||"URBAN INTELLIGENCE")+'</span></div><div class="answer-summary">'+ans.summary+'</div>'+insightHtml(ans.insights||[])+sourceHtml(ans.sources||[])+actionHtml(ans.actions||[])+'</div>';
+    el.innerHTML='<div class="mini"><img src="'+avatar+'" alt=""></div><div class="bubble"><div class="answer-head"><strong>'+esc(ans.title||"Mr. TPr SUO")+'</strong><span class="answer-badge">'+esc(ans.badge||"URBAN INTELLIGENCE")+'</span></div><div class="answer-summary">'+ans.summary+'</div>'+tableHtml(ans.table)+insightHtml(ans.insights||[])+sourceHtml(ans.sources||[])+actionHtml(ans.actions||[])+'</div>';
     messages.appendChild(el);scrollEnd();
   };
 
