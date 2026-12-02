@@ -1,5 +1,5 @@
 {
-  "version": "2.4",
+  "version": "2.5",
   "files": [
     "suo-page-index-batch-01.json",
     "suo-page-index-B-01.json",
@@ -31,6 +31,16 @@
     "suo-page-index-B-08.json",
     "suo-page-index-C-02.json",
     "suo-page-index-A1-09.json",
-    "suo-page-index-C-01.json"
+    "suo-page-index-C-01.json",
+    "suo-page-index-A1-07-part-2.json",
+    "suo-page-index-A2-04-part-2.json",
+    "suo-page-index-A2-04-part-3.json",
+    "suo-page-index-A2-04-part-4.json",
+    "suo-page-index-A2-04-part-5.json",
+    "suo-page-index-A2-04-part-6.json",
+    "suo-page-index-A2-04-part-7.json",
+    "suo-page-index-A2-04-part-8.json",
+    "suo-page-index-A1-08-part-2.json",
+    "suo-page-index-A1-08-part-3.json"
   ]
 }
