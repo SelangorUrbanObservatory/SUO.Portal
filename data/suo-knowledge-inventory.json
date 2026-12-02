@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0",
-    "updated": "2026-12-01",
-    "scope": "Inventori awal; ekstraksi terpilih, bukan audit penuh; semakan sumber tidak bermaksud kelulusan pemakaian",
+    "version": "1.1",
+    "updated": "2026-12-02",
+    "scope": "Inventori dokumen, liputan indeks carian dan status ekstraksi rekod sumber. Semakan sumber tidak bermaksud kelulusan pemakaian.",
     "glossaryUrl": "suo-glossary.json"
   },
   "documents": [
@@ -14,7 +14,13 @@
       "catalogQuery": "Akta Perancangan Bandar dan Desa 1976 (Akta 172) — 2021",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 149,
+        "indexedPages": 148,
+        "verifiedNoTextPages": 1
+      }
     },
     {
       "id": "A1-02",
@@ -24,7 +30,13 @@
       "catalogQuery": "Rancangan Malaysia Ketiga Belas (RMK13) 2026–2030",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 212,
+        "indexedPages": 209,
+        "verifiedNoTextPages": 3
+      }
     },
     {
       "id": "A1-03",
@@ -34,7 +46,10 @@
       "catalogQuery": "Rancangan Fizikal Negara Kelima (RFN5) — Ringkasan Eksekutif",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "not_indexed"
+      }
     },
     {
       "id": "A1-04",
@@ -44,7 +59,13 @@
       "catalogQuery": "Dasar Perbandaran Negara Ketiga (DPN3)",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 206,
+        "indexedPages": 206,
+        "verifiedNoTextPages": 0
+      }
     },
     {
       "id": "A1-05",
@@ -54,7 +75,13 @@
       "catalogQuery": "Dasar Perancangan Fizikal Desa Negara 2030",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 335,
+        "indexedPages": 330,
+        "verifiedNoTextPages": 5
+      }
     },
     {
       "id": "A1-06",
@@ -64,7 +91,13 @@
       "catalogQuery": "Pelan Induk Perancangan Guna Tanah Kawasan Sumber Makanan Negara (KAGUMN)",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 450,
+        "indexedPages": 443,
+        "verifiedNoTextPages": 7
+      }
     },
     {
       "id": "A1-07",
@@ -74,7 +107,13 @@
       "catalogQuery": "Pelan Induk Rangkaian Ekologi Central Forest Spine (CFS)",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 788,
+        "indexedPages": 780,
+        "verifiedNoTextPages": 8
+      }
     },
     {
       "id": "A1-08",
@@ -84,7 +123,13 @@
       "catalogQuery": "Rancangan Fizikal Zon Persisiran Pantai Negara Kedua (RFZPPN2)",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 1090,
+        "indexedPages": 1063,
+        "verifiedNoTextPages": 27
+      }
     },
     {
       "id": "A1-09",
@@ -94,7 +139,13 @@
       "catalogQuery": "Ucapan Belanjawan MADANI 2027",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 31,
+        "indexedPages": 31,
+        "verifiedNoTextPages": 0
+      }
     },
     {
       "id": "A1-10",
@@ -104,7 +155,13 @@
       "catalogQuery": "Dasar Agromakanan Negara 2021–2030 (DAN 2.0)",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 256,
+        "indexedPages": 256,
+        "verifiedNoTextPages": 0
+      }
     },
     {
       "id": "A1-11",
@@ -120,7 +177,13 @@
         "POL-004",
         "POL-005"
       ],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 74,
+        "indexedPages": 72,
+        "verifiedNoTextPages": 2
+      }
     },
     {
       "id": "A2-01",
@@ -146,7 +209,13 @@
         "POL-032",
         "POL-033"
       ],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 473,
+        "indexedPages": 460,
+        "verifiedNoTextPages": 13
+      }
     },
     {
       "id": "A2-02",
@@ -156,7 +225,13 @@
       "catalogQuery": "Rancangan Selangor Pertama (RS-1) 2021–2025",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 216,
+        "indexedPages": 208,
+        "verifiedNoTextPages": 8
+      }
     },
     {
       "id": "A2-03",
@@ -166,7 +241,13 @@
       "catalogQuery": "Rancangan Selangor Kedua (RS-2) 2026–2030",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 261,
+        "indexedPages": 255,
+        "verifiedNoTextPages": 6
+      }
     },
     {
       "id": "A2-04",
@@ -178,7 +259,14 @@
       "policyRecords": [],
       "glossaryRecords": [
         "SUO-DESA-001"
-      ]
+      ],
+      "technicalRecordCount": 3,
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 4052,
+        "indexedPages": 4045,
+        "verifiedNoTextPages": 7
+      }
     },
     {
       "id": "A2-05",
@@ -194,7 +282,10 @@
       "glossaryRecords": [
         "SUO-TOD-001",
         "SUO-TOD-002"
-      ]
+      ],
+      "searchIndex": {
+        "status": "not_indexed"
+      }
     },
     {
       "id": "B-01",
@@ -204,7 +295,14 @@
       "catalogQuery": "Manual Garis Panduan dan Piawaian Perancangan Negeri Selangor (MGPPPNS) Edisi Keempat",
       "extractionStatus": "partial_source_checked",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "technicalRecordCount": 8,
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 252,
+        "indexedPages": 237,
+        "verifiedNoTextPages": 15
+      }
     },
     {
       "id": "B-02",
@@ -218,7 +316,14 @@
       ],
       "glossaryRecords": [
         "SUO-TOD-003"
-      ]
+      ],
+      "technicalRecordCount": 5,
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 102,
+        "indexedPages": 101,
+        "verifiedNoTextPages": 1
+      }
     },
     {
       "id": "B-03",
@@ -228,7 +333,13 @@
       "catalogQuery": "Panduan Perancangan dan Pengurusan KSAS (PPP KSAS)",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 52,
+        "indexedPages": 52,
+        "verifiedNoTextPages": 0
+      }
     },
     {
       "id": "B-04",
@@ -238,7 +349,13 @@
       "catalogQuery": "Garis Panduan Pelaksanaan Projek Pemajuan Kawasan (Pindaan 2024)",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 19,
+        "indexedPages": 19,
+        "verifiedNoTextPages": 0
+      }
     },
     {
       "id": "B-05",
@@ -248,7 +365,13 @@
       "catalogQuery": "GPP Kemudahan Masyarakat 2013",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 87,
+        "indexedPages": 84,
+        "verifiedNoTextPages": 3
+      }
     },
     {
       "id": "B-06",
@@ -258,7 +381,13 @@
       "catalogQuery": "Panduan Pelaksanaan Bandar Pintar di Peringkat Cadangan Pemajuan 2024",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 94,
+        "indexedPages": 94,
+        "verifiedNoTextPages": 0
+      }
     },
     {
       "id": "B-07",
@@ -268,7 +397,13 @@
       "catalogQuery": "GPP Kawasan Lapang 2021",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 44,
+        "indexedPages": 44,
+        "verifiedNoTextPages": 0
+      }
     },
     {
       "id": "B-08",
@@ -278,7 +413,13 @@
       "catalogQuery": "GPP Pemuliharaan dan Pembangunan KSAS 2017",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 233,
+        "indexedPages": 233,
+        "verifiedNoTextPages": 0
+      }
     },
     {
       "id": "B-09",
@@ -293,7 +434,13 @@
         "POL-012",
         "POL-013"
       ],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 228,
+        "indexedPages": 226,
+        "verifiedNoTextPages": 2
+      }
     },
     {
       "id": "B-10",
@@ -303,7 +450,13 @@
       "catalogQuery": "Panduan Pelaksanaan Pelancongan Negeri Selangor",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 409,
+        "indexedPages": 405,
+        "verifiedNoTextPages": 4
+      }
     },
     {
       "id": "B-11",
@@ -313,7 +466,14 @@
       "catalogQuery": "Garis Panduan Perancangan & Pembangunan Ladang Solar Negeri Selangor",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "technicalRecordCount": 5,
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 41,
+        "indexedPages": 41,
+        "verifiedNoTextPages": 0
+      }
     },
     {
       "id": "B-12",
@@ -323,7 +483,13 @@
       "catalogQuery": "Garis Panduan Pemutihan Sekolah Agama (Institusi Tahfiz) Persendirian Negeri Selangor",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 35,
+        "indexedPages": 33,
+        "verifiedNoTextPages": 2
+      }
     },
     {
       "id": "B-13",
@@ -333,7 +499,13 @@
       "catalogQuery": "Tatacara Pemprosesan Laporan Penilaian Impak Sosial (SIA) Negeri Selangor",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 43,
+        "indexedPages": 43,
+        "verifiedNoTextPages": 0
+      }
     },
     {
       "id": "B-14",
@@ -343,7 +515,13 @@
       "catalogQuery": "Panduan Pelaksanaan Analisis Impak Sosial Dalam LCP Negeri Selangor",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 23,
+        "indexedPages": 23,
+        "verifiedNoTextPages": 0
+      }
     },
     {
       "id": "C-01",
@@ -366,7 +544,12 @@
         "SUO-LU-010",
         "SUO-LU-011",
         "SUO-LU-012"
-      ]
+      ],
+      "technicalRecordCount": 391,
+      "searchIndex": {
+        "status": "section_indexed",
+        "indexedSections": 129
+      }
     },
     {
       "id": "C-02",
@@ -376,7 +559,13 @@
       "catalogQuery": "Urban Observatory Guide",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 62,
+        "indexedPages": 60,
+        "verifiedNoTextPages": 2
+      }
     },
     {
       "id": "C-03",
@@ -386,7 +575,13 @@
       "catalogQuery": "Kajian Pembangunan Malaysia Urban Observatory (MUO)",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 421,
+        "indexedPages": 418,
+        "verifiedNoTextPages": 3
+      }
     },
     {
       "id": "C-04",
@@ -402,7 +597,13 @@
         "POL-017",
         "POL-018"
       ],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 220,
+        "indexedPages": 217,
+        "verifiedNoTextPages": 3
+      }
     },
     {
       "id": "C-05",
@@ -412,7 +613,13 @@
       "catalogQuery": "Pekeliling Pelaksanaan MyGDI Bil. 1/2024",
       "extractionStatus": "not_started",
       "policyRecords": [],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 76,
+        "indexedPages": 76,
+        "verifiedNoTextPages": 0
+      }
     },
     {
       "id": "C-06",
@@ -427,7 +634,13 @@
         "POL-008",
         "POL-009"
       ],
-      "glossaryRecords": []
+      "glossaryRecords": [],
+      "searchIndex": {
+        "status": "page_index_complete",
+        "totalPdfPages": 37,
+        "indexedPages": 37,
+        "verifiedNoTextPages": 0
+      }
     }
   ],
   "policies": [
