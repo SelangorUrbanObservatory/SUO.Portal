@@ -284,8 +284,15 @@
         "SUO-TOD-002"
       ],
       "searchIndex": {
-        "status": "not_indexed"
-      }
+        "status": "page_index_complete",
+        "totalPdfPages": 32,
+        "indexedPages": 24,
+        "verifiedNoTextPages": 8
+      },
+      "searchAliases": [
+        "TOD",
+        "Transit Oriented Development"
+      ]
     },
     {
       "id": "B-01",

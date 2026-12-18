@@ -17,14 +17,14 @@
  function rank(q,title,body,aliases=[]){const ts=tokens(q),head=normalize(title),hay=normalize(body);let n=0,hit=0;for(const t of ts){if(has(head,t)){n+=5;hit++}else if(has(hay,t)){n+=2;hit++}}for(const a of aliases){const k=normalize(a);if(k&&has(q,k))n+=k.includes(" ")?12:7}return {n,hit,ratio:hit/Math.max(1,ts.length)}}
  let pageCache;
  const loadPages=()=>pageCache||(pageCache=fetch("data/suo-page-index-manifest.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(async m=>(await Promise.allSettled(m.files.map(u=>fetch("data/"+u).then(r=>{if(!r.ok)throw Error(r.status);return r.json()})))).flatMap(r=>r.status==="fulfilled"?r.value.documents:[])).catch(e=>{pageCache=null;throw e}));
- async function pageAnswer(q,db){
+ async function pageAnswer(q,db,onlyDocumentId=null){
   const terms=tokens(q).filter(t=>!["cari","find","buka","open","senarai","list","dokumen","document","pdf","rujukan","garis","panduan","manual","dasar","policy","piawaian","standard","minimum","berapa","maksud","definisi","takrifan","syarat","keperluan","requirement","requirements","what","which","page","halaman","suo"].includes(t));
   if(!terms.length)return null;
   let indexed;try{indexed=await loadPages()}catch(e){return null}
   const hits=[];
   for(const d of indexed){
-   const doc=db.documents.find(x=>x.id===d.id&&x.available);if(!doc)continue;
-   const title=normalize(doc.title);
+   const doc=db.documents.find(x=>x.id===d.id&&x.available);if(!doc||(onlyDocumentId&&doc.id!==onlyDocumentId))continue;
+   const title=normalize([doc.title,...(doc.searchAliases||[])].join(' '));
    const specific=terms.filter(t=>!has(title,t));
    for(const p of d.pages){
     const words=new Set(p.terms);
@@ -156,12 +156,14 @@
   const numeric=/\b(berapa|jumlah|bilangan|how many|how much|keluasan|luas|area|penduduk|population|densiti|density)\b/.test(q);
   const locality=/\b(petaling|klang|gombak|sepang|hulu langat|kuala langat|kuala selangor|hulu selangor|sabak bernam|mbsa|mbpj|mbsj|mbdk|mpaj|mpkj|mpks|mphs|mpkl|mpsp|mdsb)\b/.test(q);
   if(numeric&&locality&&!catalogue)return null;
-  const technical=await technicalAnswer(q,db);if(technical)return technical;
+  const stateTod=/\b(tod|zpt|transit)\b/.test(q)&&/\b(selangor|2016)\b/.test(q)&&!/\b(gp028|2018|persekutuan|negara)\b/.test(q);
+  if(stateTod&&!/\b(cari|buka|senarai|find|open|list)\b/.test(q)){const statePage=await pageAnswer(q,db,'A2-05');if(statePage)return statePage;}
+  const technical=stateTod?null:await technicalAnswer(q,db);if(technical)return technical;
   const candidates=[];
   for(const x of g.glossary.filter(x=>x.reviewStatus==="source_checked"&&x.source)){const t=x.term,body=x.definition+" "+(x.classification||[]).join(" ");const r=rank(q,t,body,x.aliases||[]);if(r.n>=5&&r.hit&&r.ratio>=.5)candidates.push({title:t,text:body,source:[x.source.document,x.source.section,"hlm. "+x.source.page+" ("+x.source.pageType+")"].filter(Boolean).join(" · "),query:x.source.catalogQuery,score:r.n,kind:"Takrifan"})}
   for(const x of db.policies.filter(x=>x.reviewStatus==="source_checked")){const body=x.title+" "+(x.applicability||"");const r=rank(q,x.code+" "+x.title,body,[x.code]);if(r.n>=5&&r.hit&&r.ratio>=.5)candidates.push({title:x.title,text:x.applicability||"Rujukan dasar; semak pemakaian semasa.",source:x.reference,query:x.catalogQuery,score:r.n,kind:"Dasar / piawaian"})}
   const docTokens=ts.filter(t=>!["dokumen","pdf","rujukan","library","perpustakaan","katalog","cari","senarai","buka","find","list","open","document","guideline","dasar","garis","panduan","manual","policy","standard","piawaian"].includes(t));
-  const ranked=db.documents.map(x=>({x,...rank(docTokens.join(" "),x.title,x.category)})).filter(r=>r.hit&&r.ratio>=.5).sort((a,b)=>b.n-a.n);
+  const ranked=db.documents.map(x=>({x,...rank(docTokens.join(" "),[x.title,...(x.searchAliases||[])].join(" "),x.category)})).filter(r=>r.hit&&r.ratio>=.5).sort((a,b)=>b.n-a.n);
   const matches=ranked.slice(0,4).map(r=>r.x);
   const allList=catalogue&&!docTokens.length;
   const facts=candidates.sort((a,b)=>b.score-a.score).slice(0,4);
