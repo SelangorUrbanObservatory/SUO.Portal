@@ -1,10 +1,10 @@
 {
   "meta": {
-    "count": 90,
-    "version": "2.2",
+    "count": 125,
+    "version": "2.3",
     "updated": "2026-12-18",
     "legacyCount": 50,
-    "sourceCheckedCount": 40,
+    "sourceCheckedCount": 75,
     "notes": "Rekod asal dikekalkan; definisi baharu ialah ringkasan sumber yang disemak, bukan petikan verbatim. Kelulusan pemakaian rasmi SUO masih diperlukan."
   },
   "glossary": [
@@ -1168,6 +1168,1005 @@
         "Selangor",
         "2016"
       ]
+    },
+    {
+      "id": "SUO-EX-A1-01-KM",
+      "documentId": "A1-01",
+      "term": "Kebenaran merancang",
+      "definition": "Menurut cetakan Akta 172 ini, seksyen 19(1) melarang pemajuan tanpa KM, dengan pengecualian dalam peruntukan akta termasuk pihak berkuasa tempatan; seksyen 20 mensyaratkan pemajuan mematuhi KM dan syaratnya. Semak keseluruhan pengecualian, pindaan dan pemakaian semasa.",
+      "category": "Perundangan",
+      "aliases": [
+        "kebenaran merancang",
+        "pemajuan tanpa kebenaran",
+        "seksyen 19",
+        "seksyen 20"
+      ],
+      "keywords": [
+        "akta 172",
+        "akta perancangan bandar dan desa"
+      ],
+      "source": {
+        "document": "Akta Perancangan Bandar dan Desa 1976 (Akta 172) — 2021",
+        "section": "Seksyen 19(1), 20",
+        "page": "46, 49",
+        "pageType": "PDF",
+        "catalogQuery": "Akta Perancangan Bandar dan Desa 1976 (Akta 172) — 2021"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A1-01-LCP",
+      "documentId": "A1-01",
+      "term": "Laporan Cadangan Pemajuan",
+      "definition": "Seksyen 21A(1) meletakkan LCP sebagai tambahan kepada dokumen dan pelan permohonan KM, termasuk konsep dan justifikasi, lokasi dan tapak, hak milik dan sekatan, serta perihal fizikal alam sekitar dan tinjauan tumbuhan. Senarai ini bukan senarai lengkap peruntukan.",
+      "category": "Perundangan",
+      "aliases": [
+        "laporan cadangan pemajuan",
+        "lcp",
+        "seksyen 21a",
+        "kandungan lcp"
+      ],
+      "keywords": [
+        "akta 172",
+        "akta perancangan bandar dan desa"
+      ],
+      "source": {
+        "document": "Akta Perancangan Bandar dan Desa 1976 (Akta 172) — 2021",
+        "section": "Seksyen 21A(1)",
+        "page": "52",
+        "pageType": "PDF",
+        "catalogQuery": "Akta Perancangan Bandar dan Desa 1976 (Akta 172) — 2021"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A1-02-FRAME",
+      "documentId": "A1-02",
+      "term": "Kerangka RMK13",
+      "definition": "RMK13 bertema Melakar Semula Pembangunan, dengan tiga dimensi pembangunan: negara berpendapatan tinggi dan mampan, kehidupan berkualiti dan terangkum, serta alam sekitar lestari. Empat tonggak melibatkan ekonomi, mobiliti sosial, reformasi perkhidmatan awam serta kesejahteraan dan kelestarian.",
+      "category": "Perancangan",
+      "aliases": [
+        "kerangka rmk13",
+        "tonggak rmk13",
+        "dimensi rmk13"
+      ],
+      "keywords": [
+        "rmk13",
+        "rmk 13",
+        "rancangan malaysia ketiga belas"
+      ],
+      "source": {
+        "document": "Rancangan Malaysia Ketiga Belas (RMK13) 2026–2030",
+        "section": "Kotak 1-3",
+        "page": "44",
+        "pageType": "PDF",
+        "catalogQuery": "Rancangan Malaysia Ketiga Belas (RMK13) 2026–2030"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A1-05-GRID",
+      "documentId": "A1-05",
+      "term": "CHARMs",
+      "definition": "Grid Desa ialah pendekatan spatial bagi mengurus kedudukan kampung dan maklumat fizikal desa. CHARMs menyediakan kriteria kemampanan desa untuk membantu pertimbangan pembangunan, kemudahan awam dan pemantauan dasar.",
+      "category": "Desa",
+      "aliases": [
+        "sistem grid desa",
+        "charms",
+        "ciri ciri desa malaysia",
+        "kemampanan desa"
+      ],
+      "keywords": [
+        "dpf desa",
+        "dasar perancangan fizikal desa",
+        "charms",
+        "sistem grid desa"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Fizikal Desa Negara 2030",
+        "section": "Pengenalan",
+        "page": "9",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Fizikal Desa Negara 2030"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A1-05-VILL",
+      "documentId": "A1-05",
+      "term": "Klasifikasi kampung",
+      "definition": "DPF Desa Negara mengkelaskan kampung Malaysia kepada lapan jenis berdasarkan antara lain demografi, kepadatan, urbanisasi, kemudahan, ekonomi, corak petempatan, lokasi dan fungsi. Jangan samakan klasifikasi nasional ini dengan lima kategori kajian profil kampung Selangor.",
+      "category": "Desa",
+      "aliases": [
+        "kategori kampung",
+        "jenis kampung",
+        "klasifikasi kampung",
+        "lapan jenis"
+      ],
+      "keywords": [
+        "dpf desa",
+        "dasar perancangan fizikal desa",
+        "charms",
+        "sistem grid desa"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Fizikal Desa Negara 2030",
+        "section": "Bab 3",
+        "page": "36, 37",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Fizikal Desa Negara 2030"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A1-06-LAND",
+      "documentId": "A1-06",
+      "term": "KAGUMN",
+      "definition": "KAGUMN menumpukan perancangan guna tanah untuk mengekalkan sumber pengeluaran makanan, memelihara dan mempertingkat kawasan berkenaan serta penggunaan teknologi dan tanah secara optimum. Sasaran hala tuju ialah sekuriti makanan dan kadar sara diri menjelang 2040; penerimagunaan negeri/PBT dipersetujui MPFN Ke-44 pada 25 April 2024 menurut dokumen.",
+      "category": "Pertanian",
+      "aliases": [
+        "kagumn",
+        "kawasan sumber makanan",
+        "sekuriti makanan",
+        "kadar sara diri 2040"
+      ],
+      "keywords": [
+        "kagumn",
+        "pelan induk sumber makanan"
+      ],
+      "source": {
+        "document": "Pelan Induk Perancangan Guna Tanah Kawasan Sumber Makanan Negara (KAGUMN)",
+        "section": "Prakata",
+        "page": "4",
+        "pageType": "PDF",
+        "catalogQuery": "Pelan Induk Perancangan Guna Tanah Kawasan Sumber Makanan Negara (KAGUMN)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A1-07-ECO",
+      "documentId": "A1-07",
+      "term": "Central Forest Spine",
+      "definition": "Pelan CFS 2021 memfokuskan pemuliharaan kesinambungan kawasan hutan Semenanjung dan biodiversiti. Kerangkanya menyenaraikan lima objektif, 14 strategi dan 38 tindakan, termasuk kawalan pembangunan, pemuliharaan, sosioekonomi mampan, tadbir urus dan pengukuhan undang-undang.",
+      "category": "Alam Sekitar",
+      "aliases": [
+        "cfs 2021",
+        "rangkaian ekologi",
+        "strategi cfs",
+        "pemuliharaan biodiversiti"
+      ],
+      "keywords": [
+        "cfs",
+        "central forest spine",
+        "pelan induk rangkaian ekologi"
+      ],
+      "source": {
+        "document": "Pelan Induk Rangkaian Ekologi Central Forest Spine (CFS)",
+        "section": "A4.2",
+        "page": "70",
+        "pageType": "PDF",
+        "catalogQuery": "Pelan Induk Rangkaian Ekologi Central Forest Spine (CFS)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A1-07-HIST",
+      "documentId": "A1-07",
+      "term": "Rangkaian ekologi CFS",
+      "definition": "Pelan CFS 2010 mengenal pasti 17 rangkaian utama dan 20 rangkaian sekunder untuk tempoh 2010–2025. Angka tersebut ialah rekod pelan terdahulu, bukan jumlah rangkaian terkini CFS 2021.",
+      "category": "Alam Sekitar",
+      "aliases": [
+        "primary linkage",
+        "secondary linkage",
+        "rangkaian utama",
+        "rangkaian sekunder",
+        "cfs 2010"
+      ],
+      "keywords": [
+        "cfs",
+        "central forest spine",
+        "pelan induk rangkaian ekologi"
+      ],
+      "source": {
+        "document": "Pelan Induk Rangkaian Ekologi Central Forest Spine (CFS)",
+        "section": "A1, Pelan CFS 2010",
+        "page": "29",
+        "pageType": "PDF",
+        "catalogQuery": "Pelan Induk Rangkaian Ekologi Central Forest Spine (CFS)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A1-08-COAST",
+      "documentId": "A1-08",
+      "term": "KSAS Persisiran Pantai",
+      "definition": "RFZPPN-2 membezakan tiga tahap KSASPP: kawasan penting yang telah diwartakan, kawasan penting belum diwartakan dan kawasan penggunaan mampan. Kerangka tersebut dicadangkan disepadukan dalam rancangan pemajuan. Klasifikasi ini khusus persisiran pantai.",
+      "category": "Alam Sekitar",
+      "aliases": [
+        "ksaspp",
+        "ksas persisiran pantai",
+        "tahap ksaspp",
+        "pesisir pantai"
+      ],
+      "keywords": [
+        "rfzppn2",
+        "rfzppn 2",
+        "rfzppn",
+        "ksaspp"
+      ],
+      "source": {
+        "document": "Rancangan Fizikal Zon Persisiran Pantai Negara Kedua (RFZPPN2)",
+        "section": "Tindakan AE 1.2",
+        "page": "207",
+        "pageType": "PDF",
+        "catalogQuery": "Rancangan Fizikal Zon Persisiran Pantai Negara Kedua (RFZPPN2)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A1-08-RISK",
+      "documentId": "A1-08",
+      "term": "RFZPPN-2",
+      "definition": "RFZPPN-2 menyelaras pengurusan guna tanah dan sumber persisiran pantai di Semenanjung serta WP Labuan, termasuk risiko hakisan, tsunami dan kenaikan aras laut, kesiapsiagaan komuniti serta pemuliharaan habitat marin.",
+      "category": "Alam Sekitar",
+      "aliases": [
+        "rfzppn",
+        "zon persisiran pantai",
+        "risiko hakisan",
+        "kenaikan aras laut"
+      ],
+      "keywords": [
+        "rfzppn2",
+        "rfzppn 2",
+        "rfzppn",
+        "ksaspp"
+      ],
+      "source": {
+        "document": "Rancangan Fizikal Zon Persisiran Pantai Negara Kedua (RFZPPN2)",
+        "section": "Perutusan / Bab 3",
+        "page": "6, 77",
+        "pageType": "PDF",
+        "catalogQuery": "Rancangan Fizikal Zon Persisiran Pantai Negara Kedua (RFZPPN2)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A1-10-FOOD",
+      "documentId": "A1-10",
+      "term": "DAN 2.0",
+      "definition": "DAN 2.0 menekankan lima teras: pertanian pintar, pasaran, modal insan, kemampanan sistem makanan dan ekosistem perniagaan/tadbir urus. Empat subsektor utama ialah padi dan beras, buah dan sayur, ternakan serta perikanan dan akuakultur; peningkatan SSL merupakan antara matlamat.",
+      "category": "Pertanian",
+      "aliases": [
+        "dan 2 0",
+        "teras agromakanan",
+        "subsektor agromakanan",
+        "ssl",
+        "tahap sara diri"
+      ],
+      "keywords": [
+        "dan 2 0",
+        "dasar agromakanan negara",
+        "dan2"
+      ],
+      "source": {
+        "document": "Dasar Agromakanan Negara 2021–2030 (DAN 2.0)",
+        "section": "Ringkasan",
+        "page": "7",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Agromakanan Negara 2021–2030 (DAN 2.0)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A1-11-MOB",
+      "documentId": "A1-11",
+      "term": "Mobiliti inklusif",
+      "definition": "Dasar mempunyai lima teras dan 23 strategi. Enam objektifnya merangkumi produktiviti, pergerakan barangan, mobiliti inklusif, perkongsian mod awam, sistem pintar dan selamat serta penggunaan sumber mampan.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "dasar pengangkutan negara",
+        "objektif pengangkutan",
+        "evidence based planning",
+        "mobiliti inklusif",
+        "perkongsian mod"
+      ],
+      "keywords": [
+        "dasar pengangkutan negara",
+        "dpn pengangkutan"
+      ],
+      "source": {
+        "document": "Dasar Pengangkutan Negara 2019–2030",
+        "section": "Objektif",
+        "page": "9, 12",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Pengangkutan Negara 2019–2030"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A2-02-THEME",
+      "documentId": "A2-02",
+      "term": "RS-1",
+      "definition": "RS-1 menggariskan empat tema: ekonomi, keterangkuman dan kesejahteraan sosial, kelestarian serta tadbir urus pintar dan berkesan. Aspirasi pelan ialah Selangor pintar, berdaya huni dan makmur menjelang 2025; ia ialah pelan bagi tempoh 2021–2025.",
+      "category": "Perancangan",
+      "aliases": [
+        "rs 1",
+        "rs1",
+        "tema strategik",
+        "empat tema"
+      ],
+      "keywords": [
+        "rs 1",
+        "rs1",
+        "rancangan selangor pertama"
+      ],
+      "source": {
+        "document": "Rancangan Selangor Pertama (RS-1) 2021–2025",
+        "section": "Executive Summary",
+        "page": "6, 17",
+        "pageType": "PDF",
+        "catalogQuery": "Rancangan Selangor Pertama (RS-1) 2021–2025"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A2-03-MISSION",
+      "documentId": "A2-03",
+      "term": "RS-2",
+      "definition": "RS-2 menyusun pembangunan melalui enam misi: ekonomi, daerah, kesejahteraan, modal insan, kelestarian dan tadbir urus. Kerangka sumber menyenaraikan 25 bidang keutamaan dan 98 inisiatif untuk aspirasi negeri model ASEAN bagi pertumbuhan saksama dan kualiti hidup menjelang 2030.",
+      "category": "Perancangan",
+      "aliases": [
+        "rs 2",
+        "rs2",
+        "enam misi",
+        "98 inisiatif",
+        "25 bidang keutamaan",
+        "misi rs2"
+      ],
+      "keywords": [
+        "rs 2",
+        "rs2",
+        "rancangan selangor kedua",
+        "siap"
+      ],
+      "source": {
+        "document": "Rancangan Selangor Kedua (RS-2) 2026–2030",
+        "section": "Ringkasan Eksekutif",
+        "page": "17, 18, 19",
+        "pageType": "PDF",
+        "catalogQuery": "Rancangan Selangor Kedua (RS-2) 2026–2030"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-A2-03-SIAP",
+      "documentId": "A2-03",
+      "term": "SIAP",
+      "definition": "SIAP digunakan sebagai kerangka pemantauan prestasi, pencapaian berperingkat dan penyelesaian masalah secara kolaboratif semasa pelaksanaan inisiatif RS-2.",
+      "category": "Tadbir Urus",
+      "aliases": [
+        "siap",
+        "selangor implementation and performance",
+        "pemantauan prestasi"
+      ],
+      "keywords": [
+        "rs 2",
+        "rs2",
+        "rancangan selangor kedua",
+        "siap"
+      ],
+      "source": {
+        "document": "Rancangan Selangor Kedua (RS-2) 2026–2030",
+        "section": "Perutusan / Ringkasan Eksekutif",
+        "page": "8",
+        "pageType": "PDF",
+        "catalogQuery": "Rancangan Selangor Kedua (RS-2) 2026–2030"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-03-LEVEL",
+      "documentId": "B-03",
+      "term": "Tahap KSAS",
+      "definition": "PPP KSAS membezakan kesensitifan tinggi, sederhana dan rendah berdasarkan biodiversiti, sokongan hidup, warisan serta risiko bencana. Tahap 1 memerlukan perlindungan penuh, tahap 2 perlindungan dengan pembangunan terhad dan terkawal; tahap 3 memerlukan pengurusan mengikut kesensitifan dan panduan aktiviti.",
+      "category": "Alam Sekitar",
+      "aliases": [
+        "tahap ksas",
+        "ksas tahap 1",
+        "ksas tahap 2",
+        "ksas tahap 3",
+        "kesensitifan"
+      ],
+      "keywords": [
+        "ppp ksas",
+        "panduan perancangan dan pengurusan ksas"
+      ],
+      "source": {
+        "document": "Panduan Perancangan dan Pengurusan KSAS (PPP KSAS)",
+        "section": "4.1",
+        "page": "29",
+        "pageType": "PDF",
+        "catalogQuery": "Panduan Perancangan dan Pengurusan KSAS (PPP KSAS)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-03-HILL",
+      "documentId": "B-03",
+      "term": "KSAS cerun",
+      "definition": "Jadual PPP KSAS mengklasifikasi tanah tinggi mengikut ambang ketinggian dan cerun in situ mengikut kelas. Ini kategori penapisan KSAS dokumen dan bukan kelulusan pembangunan.",
+      "category": "Alam Sekitar",
+      "aliases": [
+        "cerun ksas",
+        "kontur ksas",
+        "tanah tinggi",
+        "ketinggian ksas",
+        "sudut kecerunan"
+      ],
+      "keywords": [
+        "ppp ksas",
+        "panduan perancangan dan pengurusan ksas"
+      ],
+      "source": {
+        "document": "Panduan Perancangan dan Pengurusan KSAS (PPP KSAS)",
+        "section": "Jadual 4",
+        "page": "30",
+        "pageType": "PDF",
+        "catalogQuery": "Panduan Perancangan dan Pengurusan KSAS (PPP KSAS)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-04-PPK",
+      "documentId": "B-04",
+      "term": "Projek Pemajuan Kawasan",
+      "definition": "PPK bertujuan menyediakan petempatan terancang, termasuk penduduk desa terdedah kepada ancaman dan kumpulan miskin. Panduan membezakan peserta rumah PPK berdaftar eKasih dan lot tapak rumah bagi B40, dengan laluan perakuan tertentu untuk kes lain yang dinyatakan. Semak kelayakan terkini dan keseluruhan kriteria.",
+      "category": "Desa",
+      "aliases": [
+        "projek pemajuan kawasan",
+        "ppk",
+        "kelayakan peserta",
+        "miskin tegar",
+        "ekasih",
+        "lot tapak rumah"
+      ],
+      "keywords": [
+        "ppk",
+        "projek pemajuan kawasan"
+      ],
+      "source": {
+        "document": "Garis Panduan Pelaksanaan Projek Pemajuan Kawasan (Pindaan 2024)",
+        "section": "3.0; 6.3.4",
+        "page": "4, 10",
+        "pageType": "PDF",
+        "catalogQuery": "Garis Panduan Pelaksanaan Projek Pemajuan Kawasan (Pindaan 2024)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-05-NEIGH",
+      "documentId": "B-05",
+      "term": "Unit kejiranan",
+      "definition": "GPP 2013 menggunakan contoh satu unit kejiranan sekitar 5,000 penduduk dengan kemudahan seperti sekolah rendah, balai raya, perpustakaan desa dan polis komuniti; satu sekolah menengah bagi dua unit kejiranan. Ini rujukan edisi terdahulu, perlu semakan edisi dan piawaian negeri semasa.",
+      "category": "Kemudahan Masyarakat",
+      "aliases": [
+        "unit kejiranan",
+        "sekolah rendah",
+        "sekolah menengah",
+        "balai raya",
+        "perpustakaan desa"
+      ],
+      "keywords": [
+        "gpp kemudahan masyarakat",
+        "kemudahan masyarakat 2013"
+      ],
+      "source": {
+        "document": "GPP Kemudahan Masyarakat 2013",
+        "section": "Konsep unit kejiranan",
+        "page": "14",
+        "pageType": "PDF",
+        "catalogQuery": "GPP Kemudahan Masyarakat 2013"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-06-SMART",
+      "documentId": "B-06",
+      "term": "Elemen bandar pintar",
+      "definition": "Panduan menterjemah RKBPM 2019–2025 dan MS ISO 37122:2019 kepada pelaksanaan perancangan, susun atur, reka bentuk dan infrastruktur pembangunan baharu. Elemen pintar menambah nilai kepada garis panduan diterima pakai PBT, bukan menggantikan piawaian sedia ada.",
+      "category": "Bandar Pintar",
+      "aliases": [
+        "bandar pintar",
+        "smart city",
+        "rkbpm",
+        "iso 37122",
+        "cadangan pemajuan",
+        "elemen pintar"
+      ],
+      "keywords": [
+        "panduan bandar pintar",
+        "bandar pintar 2024",
+        "rkbpm"
+      ],
+      "source": {
+        "document": "Panduan Pelaksanaan Bandar Pintar di Peringkat Cadangan Pemajuan 2024",
+        "section": "Objektif dan skop",
+        "page": "8",
+        "pageType": "PDF",
+        "catalogQuery": "Panduan Pelaksanaan Bandar Pintar di Peringkat Cadangan Pemajuan 2024"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-07-OPEN",
+      "documentId": "B-07",
+      "term": "Kawasan lapang berfungsi",
+      "definition": "GPP 2021 menyatakan 10% kawasan lapang bagi perumahan bukan strata/strata bertanah: 7% berfungsi dan 3% boleh diambil kira daripada kemudahan/utiliti/infrastruktur. Untuk strata bertingkat, 5% secara efektif pada aras tanah/top basement slab dan 5% boleh di roof top/podium.",
+      "category": "Kawasan Lapang",
+      "aliases": [
+        "kawasan lapang perumahan",
+        "10 peratus kawasan lapang",
+        "kawasan lapang strata",
+        "kawasan lapang berfungsi",
+        "roof top",
+        "podium"
+      ],
+      "keywords": [
+        "gpp kawasan lapang",
+        "kawasan lapang 2021"
+      ],
+      "source": {
+        "document": "GPP Kawasan Lapang 2021",
+        "section": "9.2.1",
+        "page": "22",
+        "pageType": "PDF",
+        "catalogQuery": "GPP Kawasan Lapang 2021"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-08-BUFFER",
+      "documentId": "B-08",
+      "term": "Zon penampan KSAS",
+      "definition": "Edisi GPP 2017 menyenaraikan zon penampan 500 m sekitar KSAS tahap 1 bagi tahap 2 dan 500 m sekitar tahap 2 bagi tahap 3. Jadual menghendaki penyesuaian zon bagi pemajuan sedia ada/komited dan kawalan mengikut keadaan sebenar. Rujuk PPP KSAS serta RSN Selangor terkini sebelum penggunaan.",
+      "category": "Alam Sekitar",
+      "aliases": [
+        "zon penampan ksas",
+        "500 meter ksas",
+        "ksas tahap 2",
+        "ksas tahap 3"
+      ],
+      "keywords": [
+        "gpp ksas 2017",
+        "pemuliharaan dan pembangunan ksas"
+      ],
+      "source": {
+        "document": "GPP Pemuliharaan dan Pembangunan KSAS 2017",
+        "section": "Jadual tahap KSAS",
+        "page": "28",
+        "pageType": "PDF",
+        "catalogQuery": "GPP Pemuliharaan dan Pembangunan KSAS 2017"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-09-SIA",
+      "documentId": "B-09",
+      "term": "Penilaian Impak Sosial",
+      "definition": "SIA ialah proses menilai, memantau dan mengurus kesan sosial positif dan negatif serta perubahan sosial akibat dasar, pelan, program atau projek. Ia memaklumkan keputusan dan membantu menambah baik perancangan projek.",
+      "category": "Impak Sosial",
+      "aliases": [
+        "penilaian impak sosial",
+        "sia",
+        "social impact assessment",
+        "definisi sia"
+      ],
+      "keywords": [
+        "ppsia 2023",
+        "ppsia",
+        "panduan pelaksanaan penilaian impak sosial"
+      ],
+      "source": {
+        "document": "Panduan Pelaksanaan Penilaian Impak Sosial (PPSIA) 2023",
+        "section": "Ringkasan Eksekutif",
+        "page": "16",
+        "pageType": "PDF",
+        "catalogQuery": "Panduan Pelaksanaan Penilaian Impak Sosial (PPSIA) 2023"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-09-CATS",
+      "documentId": "B-09",
+      "term": "Kategori SIA",
+      "definition": "PPSIA 2023 membezakan projek kategori A yang memerlukan pertimbangan MPFN dan penilaian PLANMalaysia, dengan kategori B yang dinilai PLANMalaysia Negeri. Jika projek berada dalam kedua-dua kategori, panduan menyatakan kategori A terpakai. Rujuk jenis/skala projek dan tatacara negeri.",
+      "category": "Impak Sosial",
+      "aliases": [
+        "sia kategori a",
+        "sia kategori b",
+        "kategori sia",
+        "mpfn",
+        "pertindihan kategori"
+      ],
+      "keywords": [
+        "ppsia 2023",
+        "ppsia",
+        "panduan pelaksanaan penilaian impak sosial"
+      ],
+      "source": {
+        "document": "Panduan Pelaksanaan Penilaian Impak Sosial (PPSIA) 2023",
+        "section": "Soalan lazim 14",
+        "page": "187",
+        "pageType": "PDF",
+        "catalogQuery": "Panduan Pelaksanaan Penilaian Impak Sosial (PPSIA) 2023"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-10-TOUR",
+      "documentId": "B-10",
+      "term": "Pelancongan alam semula jadi",
+      "definition": "PPPNS menghurai pelancongan alam semula jadi sebagai pengalaman berasaskan flora, fauna, landskap, ekosistem dan warisan semula jadi dengan pendekatan mampan. Dokumen mengelaskan tujuh subkategori, termasuk ekopelancongan yang mengutamakan konservasi, pendidikan dan komuniti.",
+      "category": "Pelancongan",
+      "aliases": [
+        "pelancongan alam semula jadi",
+        "ekopelancongan",
+        "pelancongan eko",
+        "kategori pelancongan"
+      ],
+      "keywords": [
+        "pppns",
+        "panduan pelancongan selangor"
+      ],
+      "source": {
+        "document": "Panduan Pelaksanaan Pelancongan Negeri Selangor",
+        "section": "3.1.1–3.1.2",
+        "page": "92",
+        "pageType": "PDF",
+        "catalogQuery": "Panduan Pelaksanaan Pelancongan Negeri Selangor"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-11-SITE",
+      "documentId": "B-11",
+      "term": "Ladang solar LSS",
+      "definition": "Panduan memberi rujukan perancangan tapak, reka bentuk dan mekanisme pelaksanaan ladang solar. Tapak dengan kecerunan melebihi 10° dinyatakan tidak sesuai; aspek hidrologi, MSMA, liputan tanaman dan peminimuman kerja tanah juga ditekankan.",
+      "category": "Tenaga",
+      "aliases": [
+        "ladang solar",
+        "large scale solar",
+        "pemilihan tapak solar",
+        "kecerunan solar",
+        "msma"
+      ],
+      "keywords": [
+        "gpp solar selangor",
+        "ladang solar",
+        "solar selangor"
+      ],
+      "source": {
+        "document": "Garis Panduan Perancangan & Pembangunan Ladang Solar Negeri Selangor",
+        "section": "1.0, 7.1",
+        "page": "5, 29",
+        "pageType": "PDF",
+        "catalogQuery": "Garis Panduan Perancangan & Pembangunan Ladang Solar Negeri Selangor"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-12-TAHFIZ",
+      "documentId": "B-12",
+      "term": "Pemutihan institusi tahfiz",
+      "definition": "Panduan menerangkan mekanisme bagi tahfiz sedia ada yang beroperasi tanpa kelulusan PBT untuk memenuhi keperluan teknikal minimum. Skop 7.1 menyatakan institusi persendirian dibina dan beroperasi sehingga 31 Disember 2023 serta berdaftar JAIS dan PITAS. Syarat/skop semasa perlu disahkan.",
+      "category": "Kemudahan Masyarakat",
+      "aliases": [
+        "pemutihan tahfiz",
+        "31 disember 2023",
+        "jais",
+        "pitas",
+        "institusi tahfiz"
+      ],
+      "keywords": [
+        "pemutihan tahfiz",
+        "pemutihan sekolah agama",
+        "institusi tahfiz"
+      ],
+      "source": {
+        "document": "Garis Panduan Pemutihan Sekolah Agama (Institusi Tahfiz) Persendirian Negeri Selangor",
+        "section": "6.0, 7.1",
+        "page": "17",
+        "pageType": "PDF",
+        "catalogQuery": "Garis Panduan Pemutihan Sekolah Agama (Institusi Tahfiz) Persendirian Negeri Selangor"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-13-SIASTATE",
+      "documentId": "B-13",
+      "term": "Impak sosial ketara",
+      "definition": "Edisi 3 (2024) memfokus kategori B sebagai dokumen sokongan KM untuk projek berimpak sosial ketara yang ditentukan PBN/PBT; kategori A berkait nasihat MPFN. Jika Laporan SIA khusus tidak diperlukan, dokumen menerangkan AIS dalam LCP menurut perenggan 21A(1)(ea).",
+      "category": "Impak Sosial",
+      "aliases": [
+        "sia selangor",
+        "sia kategori b",
+        "sia kategori a",
+        "ais dalam lcp",
+        "impak sosial ketara"
+      ],
+      "keywords": [
+        "sia selangor",
+        "tatacara sia",
+        "sia kategori b selangor"
+      ],
+      "source": {
+        "document": "Tatacara Pemprosesan Laporan Penilaian Impak Sosial (SIA) Negeri Selangor",
+        "section": "2.1–2.2",
+        "page": "12, 13",
+        "pageType": "PDF",
+        "catalogQuery": "Tatacara Pemprosesan Laporan Penilaian Impak Sosial (SIA) Negeri Selangor"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-13-SCREEN",
+      "documentId": "B-13",
+      "term": "Saringan SIA",
+      "definition": "Tatacara meminta penilaian keserasian dengan dasar/pelan berkuat kuasa. Untuk saringan kategori, dokumen menyatakan surat rasmi, pelan konsep atau susun atur dengan komponen/kuantiti/keluasan dan salinan geran; surat pengesahan atau arahan penyediaan SIA dilampirkan bersama permohonan yang berkaitan.",
+      "category": "Impak Sosial",
+      "aliases": [
+        "saringan sia",
+        "dokumen saringan",
+        "kesesuaian tapak",
+        "pelan konsep",
+        "geran tapak"
+      ],
+      "keywords": [
+        "sia selangor",
+        "tatacara sia",
+        "sia kategori b selangor"
+      ],
+      "source": {
+        "document": "Tatacara Pemprosesan Laporan Penilaian Impak Sosial (SIA) Negeri Selangor",
+        "section": "Peringkat 2, hlm. tercetak 14",
+        "page": "20",
+        "pageType": "PDF",
+        "catalogQuery": "Tatacara Pemprosesan Laporan Penilaian Impak Sosial (SIA) Negeri Selangor"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-B-14-AIS",
+      "documentId": "B-14",
+      "term": "Analisis Impak Sosial",
+      "definition": "AIS dalam LCP menilai reka bentuk, dasar, piawaian dan zon guna tanah; kesan komponen projek terhadap komuniti; pihak terkesan dan pandangan mereka; mitigasi dan manfaat; serta pengurusan dan pemantauan langkah melalui agensi berkaitan.",
+      "category": "Impak Sosial",
+      "aliases": [
+        "ais",
+        "analisis impak sosial",
+        "ais dalam lcp",
+        "mitigasi impak",
+        "pihak berkepentingan"
+      ],
+      "keywords": [
+        "ais dalam lcp",
+        "analisis impak sosial dalam lcp",
+        "ais lcp",
+        "ais selangor"
+      ],
+      "source": {
+        "document": "Panduan Pelaksanaan Analisis Impak Sosial Dalam LCP Negeri Selangor",
+        "section": "Proses AIS",
+        "page": "4",
+        "pageType": "PDF",
+        "catalogQuery": "Panduan Pelaksanaan Analisis Impak Sosial Dalam LCP Negeri Selangor"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-C-02-OBS",
+      "documentId": "C-02",
+      "term": "Urban observatory",
+      "definition": "Observatori merupakan rangkaian pihak berkepentingan yang menghasilkan, menganalisis dan menyebarkan data indikator keutamaan bagi menyokong pemantauan dan dasar berasaskan bukti. Seni bina panduan membezakan data, rangkaian rakan kerjasama, antara muka pengesahan/penyebaran, sistem teras dan sokongan keputusan.",
+      "category": "Teknologi dan Geospatial",
+      "aliases": [
+        "urban observatory",
+        "observatori bandar",
+        "fungsi observatori",
+        "urban monitoring",
+        "indikator bandar"
+      ],
+      "keywords": [
+        "urban observatory guide",
+        "setting up an urban observatory"
+      ],
+      "source": {
+        "document": "Urban Observatory Guide",
+        "section": "1.1",
+        "page": "11, 12",
+        "pageType": "PDF",
+        "catalogQuery": "Urban Observatory Guide"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-C-03-MUO",
+      "documentId": "C-03",
+      "term": "Malaysia Urban Observatory",
+      "definition": "Kajian MUO menyifatkannya sebagai pusat nasional data, rujukan dan pemantauan kesejahteraan serta kemampanan bandar. Lima fungsi: pusat data; pemantauan dan penilaian; perkhidmatan teknikal; hab analisis; dan hab pengetahuan. Output yang dicadang merangkumi sokongan keputusan, ramalan, simulasi dan aplikasi.",
+      "category": "Teknologi dan Geospatial",
+      "aliases": [
+        "muo",
+        "fungsi muo",
+        "malaysia urban observatory",
+        "hub analisis data",
+        "hub pengetahuan"
+      ],
+      "keywords": [
+        "muo",
+        "malaysia urban observatory"
+      ],
+      "source": {
+        "document": "Kajian Pembangunan Malaysia Urban Observatory (MUO)",
+        "section": "4.1 dan 4.3",
+        "page": "89, 91",
+        "pageType": "PDF",
+        "catalogQuery": "Kajian Pembangunan Malaysia Urban Observatory (MUO)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-C-04-UMF",
+      "documentId": "C-04",
+      "term": "Global Urban Monitoring Framework",
+      "definition": "UMF membina matriks pemantauan dengan lima domain: masyarakat, ekonomi, alam sekitar, budaya serta tadbir urus/pelaksanaan. Objektif bandar yang merentasi domain ialah selamat dan aman, inklusif, berdaya tahan dan mampan. Jadual 3 menghubung indikator dengan sumber serta status spatial.",
+      "category": "Teknologi dan Geospatial",
+      "aliases": [
+        "umf",
+        "global urban monitoring framework",
+        "lima domain",
+        "domain umf",
+        "indikator umf",
+        "sdg 11"
+      ],
+      "keywords": [
+        "umf",
+        "global urban monitoring framework"
+      ],
+      "source": {
+        "document": "UN-Habitat Global Urban Monitoring Framework 2022",
+        "section": "Architecture; Table 3",
+        "page": "22, 32, 33, 34",
+        "pageType": "PDF",
+        "catalogQuery": "UN-Habitat Global Urban Monitoring Framework 2022"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-C-05-CUST",
+      "documentId": "C-05",
+      "term": "Custodianship",
+      "definition": "Custodianship memastikan akauntabiliti pengurusan dan penyenggaraan geospatial; agensi ialah pemegang amanah, bukan pemilik mutlak. Lima prinsip: amanah, standard, pengurusan data, integriti dan capaian. Pekeliling merujuk antaranya MS 1759:2015, MS 2647:2023 dan MS ISO 19119:2006.",
+      "category": "Geospatial",
+      "aliases": [
+        "custodian",
+        "custodianship",
+        "pemegang amanah data",
+        "prinsip custodian",
+        "mygdi",
+        "metadata"
+      ],
+      "keywords": [
+        "mygdi 2024",
+        "pekeliling mygdi",
+        "custodianship",
+        "custodian"
+      ],
+      "source": {
+        "document": "Pekeliling Pelaksanaan MyGDI Bil. 1/2024",
+        "section": "6.0–6.3",
+        "page": "21, 22, 23",
+        "pageType": "PDF",
+        "catalogQuery": "Pekeliling Pelaksanaan MyGDI Bil. 1/2024"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
+    },
+    {
+      "id": "SUO-EX-C-06-SOP",
+      "documentId": "C-06",
+      "term": "Data fundamental",
+      "definition": "SOP 2024 membahagikan proses kepada penyediaan data, penetapan data fundamental, perkongsian dan pelepasan maklumat geospatial. Pemakaian hendaklah merujuk syarat capaian, klasifikasi dan pekeliling berkenaan.",
+      "category": "Geospatial",
+      "aliases": [
+        "sop mygdi",
+        "perkongsian geospatial",
+        "pelepasan geospatial",
+        "data fundamental",
+        "penyediaan data"
+      ],
+      "keywords": [
+        "sop mygdi",
+        "sop perkongsian geospatial",
+        "data fundamental"
+      ],
+      "source": {
+        "document": "SOP Perkongsian dan Pelepasan Maklumat Geospatial MyGDI 2024",
+        "section": "4.2",
+        "page": "10",
+        "pageType": "PDF",
+        "catalogQuery": "SOP Perkongsian dan Pelepasan Maklumat Geospatial MyGDI 2024"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase_context",
+      "version": "1.0"
     }
   ]
 }

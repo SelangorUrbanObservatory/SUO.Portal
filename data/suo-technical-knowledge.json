@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.5",
+    "version": "1.6",
     "updated": "2026-12-18",
-    "scope": "Selected source-checked technical records; not a comprehensive audit"
+    "scope": "Selected source-checked technical and planning records, with review queue separate; not a comprehensive audit."
   },
   "records": [
     {
@@ -13887,6 +13887,1511 @@
       "scope": "Selangor",
       "pageType": "PDF",
       "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "EX-A1-01-KM",
+      "documentId": "A1-01",
+      "title": "Kebenaran merancang (KM)",
+      "answer": "Menurut cetakan Akta 172 ini, seksyen 19(1) melarang pemajuan tanpa KM, dengan pengecualian dalam peruntukan akta termasuk pihak berkuasa tempatan; seksyen 20 mensyaratkan pemajuan mematuhi KM dan syaratnya. Semak keseluruhan pengecualian, pindaan dan pemakaian semasa.",
+      "pages": [
+        46,
+        49
+      ],
+      "section": "Seksyen 19(1), 20",
+      "keywords": [
+        "kebenaran merancang",
+        "pemajuan tanpa kebenaran",
+        "seksyen 19",
+        "seksyen 20"
+      ],
+      "sourceAliases": [
+        "akta 172",
+        "akta perancangan bandar dan desa"
+      ],
+      "theme": "Perundangan",
+      "parameter": {
+        "rows": [
+          [
+            "Prinsip",
+            "KM atau lanjutan mengikut peruntukan Akta"
+          ],
+          [
+            "Selepas kelulusan",
+            "Pematuhan KM dan syaratnya"
+          ]
+        ]
+      },
+      "source": "Akta Perancangan Bandar dan Desa 1976 (Akta 172) — 2021",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-01-LCP",
+      "documentId": "A1-01",
+      "title": "Laporan Cadangan Pemajuan (LCP)",
+      "answer": "Seksyen 21A(1) meletakkan LCP sebagai tambahan kepada dokumen dan pelan permohonan KM, termasuk konsep dan justifikasi, lokasi dan tapak, hak milik dan sekatan, serta perihal fizikal alam sekitar dan tinjauan tumbuhan. Senarai ini bukan senarai lengkap peruntukan.",
+      "pages": [
+        52
+      ],
+      "section": "Seksyen 21A(1)",
+      "keywords": [
+        "laporan cadangan pemajuan",
+        "lcp",
+        "seksyen 21a",
+        "kandungan lcp"
+      ],
+      "sourceAliases": [
+        "akta 172",
+        "akta perancangan bandar dan desa"
+      ],
+      "theme": "Perundangan",
+      "parameter": {
+        "rows": [
+          [
+            "Dokumen",
+            "LCP sebagai tambahan kepada pelan dan permohonan KM"
+          ],
+          [
+            "Contoh input spatial",
+            "Lokasi, tapak, topografi, saliran, kontur, geologi dan tumbuhan"
+          ]
+        ]
+      },
+      "source": "Akta Perancangan Bandar dan Desa 1976 (Akta 172) — 2021",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-02-FRAME",
+      "documentId": "A1-02",
+      "title": "Kerangka RMK13 2026–2030",
+      "answer": "RMK13 bertema Melakar Semula Pembangunan, dengan tiga dimensi pembangunan: negara berpendapatan tinggi dan mampan, kehidupan berkualiti dan terangkum, serta alam sekitar lestari. Empat tonggak melibatkan ekonomi, mobiliti sosial, reformasi perkhidmatan awam serta kesejahteraan dan kelestarian.",
+      "pages": [
+        44
+      ],
+      "section": "Kotak 1-3",
+      "keywords": [
+        "kerangka rmk13",
+        "tonggak rmk13",
+        "dimensi rmk13"
+      ],
+      "sourceAliases": [
+        "rmk13",
+        "rmk 13",
+        "rancangan malaysia ketiga belas"
+      ],
+      "theme": "Perancangan",
+      "parameter": {
+        "rows": [
+          [
+            "Dimensi",
+            "3"
+          ],
+          [
+            "Tonggak",
+            "4"
+          ]
+        ]
+      },
+      "source": "Rancangan Malaysia Ketiga Belas (RMK13) 2026–2030",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-02-MACRO",
+      "documentId": "A1-02",
+      "title": "Sasaran ekonomi RMK13",
+      "answer": "Dokumen RMK13 menyasarkan pertumbuhan KDNK tahunan 4.5–5.5% dan PNK per kapita RM77,200 pada 2030. Ini sasaran perancangan, bukan statistik pencapaian semasa.",
+      "pages": [
+        30
+      ],
+      "section": "Sasaran ekonomi makro",
+      "keywords": [
+        "sasaran kdnk",
+        "pertumbuhan kdnk",
+        "pnk per kapita"
+      ],
+      "sourceAliases": [
+        "rmk13",
+        "rmk 13",
+        "rancangan malaysia ketiga belas"
+      ],
+      "theme": "Ekonomi",
+      "parameter": {
+        "rows": [
+          [
+            "KDNK",
+            "4.5–5.5% setahun"
+          ],
+          [
+            "PNK per kapita (2030)",
+            "RM77,200"
+          ]
+        ]
+      },
+      "source": "Rancangan Malaysia Ketiga Belas (RMK13) 2026–2030",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-05-GRID",
+      "documentId": "A1-05",
+      "title": "Sistem Grid Desa dan CHARMs",
+      "answer": "Grid Desa ialah pendekatan spatial bagi mengurus kedudukan kampung dan maklumat fizikal desa. CHARMs menyediakan kriteria kemampanan desa untuk membantu pertimbangan pembangunan, kemudahan awam dan pemantauan dasar.",
+      "pages": [
+        9
+      ],
+      "section": "Pengenalan",
+      "keywords": [
+        "sistem grid desa",
+        "charms",
+        "ciri ciri desa malaysia",
+        "kemampanan desa"
+      ],
+      "sourceAliases": [
+        "dpf desa",
+        "dasar perancangan fizikal desa",
+        "charms",
+        "sistem grid desa"
+      ],
+      "theme": "Desa",
+      "parameter": {
+        "rows": [
+          [
+            "Grid Desa",
+            "Kedudukan spatial dan pengurusan maklumat fizikal"
+          ],
+          [
+            "CHARMs",
+            "Kriteria kemampanan desa"
+          ]
+        ]
+      },
+      "source": "Dasar Perancangan Fizikal Desa Negara 2030",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-05-VILL",
+      "documentId": "A1-05",
+      "title": "Klasifikasi petempatan kampung",
+      "answer": "DPF Desa Negara mengkelaskan kampung Malaysia kepada lapan jenis berdasarkan antara lain demografi, kepadatan, urbanisasi, kemudahan, ekonomi, corak petempatan, lokasi dan fungsi. Jangan samakan klasifikasi nasional ini dengan lima kategori kajian profil kampung Selangor.",
+      "pages": [
+        36,
+        37
+      ],
+      "section": "Bab 3",
+      "keywords": [
+        "kategori kampung",
+        "jenis kampung",
+        "klasifikasi kampung",
+        "lapan jenis"
+      ],
+      "sourceAliases": [
+        "dpf desa",
+        "dasar perancangan fizikal desa",
+        "charms",
+        "sistem grid desa"
+      ],
+      "theme": "Desa",
+      "parameter": {
+        "rows": [
+          [
+            "Bilangan jenis",
+            "8"
+          ],
+          [
+            "Asas pengelasan",
+            "Demografi, kemudahan, ekonomi dan ciri spatial"
+          ]
+        ]
+      },
+      "source": "Dasar Perancangan Fizikal Desa Negara 2030",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-06-LAND",
+      "documentId": "A1-06",
+      "title": "Pelan Induk KAGUMN dan sekuriti makanan",
+      "answer": "KAGUMN menumpukan perancangan guna tanah untuk mengekalkan sumber pengeluaran makanan, memelihara dan mempertingkat kawasan berkenaan serta penggunaan teknologi dan tanah secara optimum. Sasaran hala tuju ialah sekuriti makanan dan kadar sara diri menjelang 2040; penerimagunaan negeri/PBT dipersetujui MPFN Ke-44 pada 25 April 2024 menurut dokumen.",
+      "pages": [
+        4
+      ],
+      "section": "Prakata",
+      "keywords": [
+        "kagumn",
+        "kawasan sumber makanan",
+        "sekuriti makanan",
+        "kadar sara diri 2040"
+      ],
+      "sourceAliases": [
+        "kagumn",
+        "pelan induk sumber makanan"
+      ],
+      "theme": "Pertanian",
+      "parameter": {
+        "rows": [
+          [
+            "Horizon",
+            "2040"
+          ],
+          [
+            "Mesyuarat MPFN Ke-44",
+            "25 April 2024"
+          ]
+        ]
+      },
+      "source": "Pelan Induk Perancangan Guna Tanah Kawasan Sumber Makanan Negara (KAGUMN)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-07-ECO",
+      "documentId": "A1-07",
+      "title": "Kerangka rangkaian ekologi CFS 2021",
+      "answer": "Pelan CFS 2021 memfokuskan pemuliharaan kesinambungan kawasan hutan Semenanjung dan biodiversiti. Kerangkanya menyenaraikan lima objektif, 14 strategi dan 38 tindakan, termasuk kawalan pembangunan, pemuliharaan, sosioekonomi mampan, tadbir urus dan pengukuhan undang-undang.",
+      "pages": [
+        70
+      ],
+      "section": "A4.2",
+      "keywords": [
+        "cfs 2021",
+        "rangkaian ekologi",
+        "strategi cfs",
+        "pemuliharaan biodiversiti"
+      ],
+      "sourceAliases": [
+        "cfs",
+        "central forest spine",
+        "pelan induk rangkaian ekologi"
+      ],
+      "theme": "Alam Sekitar",
+      "parameter": {
+        "rows": [
+          [
+            "Objektif",
+            "5"
+          ],
+          [
+            "Strategi",
+            "14"
+          ],
+          [
+            "Tindakan",
+            "38"
+          ]
+        ]
+      },
+      "source": "Pelan Induk Rangkaian Ekologi Central Forest Spine (CFS)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-07-HIST",
+      "documentId": "A1-07",
+      "title": "Rangkaian utama dan sekunder CFS 2010 (sejarah)",
+      "answer": "Pelan CFS 2010 mengenal pasti 17 rangkaian utama dan 20 rangkaian sekunder untuk tempoh 2010–2025. Angka tersebut ialah rekod pelan terdahulu, bukan jumlah rangkaian terkini CFS 2021.",
+      "pages": [
+        29
+      ],
+      "section": "A1, Pelan CFS 2010",
+      "keywords": [
+        "primary linkage",
+        "secondary linkage",
+        "rangkaian utama",
+        "rangkaian sekunder",
+        "cfs 2010"
+      ],
+      "sourceAliases": [
+        "cfs",
+        "central forest spine",
+        "pelan induk rangkaian ekologi"
+      ],
+      "theme": "Alam Sekitar",
+      "parameter": {
+        "rows": [
+          [
+            "Rangkaian utama 2010",
+            "17"
+          ],
+          [
+            "Rangkaian sekunder 2010",
+            "20"
+          ]
+        ]
+      },
+      "source": "Pelan Induk Rangkaian Ekologi Central Forest Spine (CFS)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-08-COAST",
+      "documentId": "A1-08",
+      "title": "Kerangka KSAS Persisiran Pantai (KSASPP)",
+      "answer": "RFZPPN-2 membezakan tiga tahap KSASPP: kawasan penting yang telah diwartakan, kawasan penting belum diwartakan dan kawasan penggunaan mampan. Kerangka tersebut dicadangkan disepadukan dalam rancangan pemajuan. Klasifikasi ini khusus persisiran pantai.",
+      "pages": [
+        207
+      ],
+      "section": "Tindakan AE 1.2",
+      "keywords": [
+        "ksaspp",
+        "ksas persisiran pantai",
+        "tahap ksaspp",
+        "pesisir pantai"
+      ],
+      "sourceAliases": [
+        "rfzppn2",
+        "rfzppn 2",
+        "rfzppn",
+        "ksaspp"
+      ],
+      "theme": "Alam Sekitar",
+      "parameter": {
+        "rows": [
+          [
+            "Tahap 1",
+            "Kawasan penting diwartakan"
+          ],
+          [
+            "Tahap 2",
+            "Kawasan penting belum diwartakan"
+          ],
+          [
+            "Tahap 3",
+            "Penggunaan mampan"
+          ]
+        ]
+      },
+      "source": "Rancangan Fizikal Zon Persisiran Pantai Negara Kedua (RFZPPN2)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-08-RISK",
+      "documentId": "A1-08",
+      "title": "Skop RFZPPN-2",
+      "answer": "RFZPPN-2 menyelaras pengurusan guna tanah dan sumber persisiran pantai di Semenanjung serta WP Labuan, termasuk risiko hakisan, tsunami dan kenaikan aras laut, kesiapsiagaan komuniti serta pemuliharaan habitat marin.",
+      "pages": [
+        6,
+        77
+      ],
+      "section": "Perutusan / Bab 3",
+      "keywords": [
+        "rfzppn",
+        "zon persisiran pantai",
+        "risiko hakisan",
+        "kenaikan aras laut"
+      ],
+      "sourceAliases": [
+        "rfzppn2",
+        "rfzppn 2",
+        "rfzppn",
+        "ksaspp"
+      ],
+      "theme": "Alam Sekitar",
+      "parameter": {},
+      "source": "Rancangan Fizikal Zon Persisiran Pantai Negara Kedua (RFZPPN2)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-09-GREEN",
+      "documentId": "A1-09",
+      "title": "Pengumuman kawasan hijau dan mobiliti Warisan KL",
+      "answer": "Ucapan Belanjawan 2027 yang dimuatkan menyebut rancangan DBKL RM400 juta bagi kawasan hijau baharu 120 ekar dan pemulihan taman/kemudahan/perumahan; 22 km laluan pejalan kaki berbumbung. Ini pengumuman khusus Kuala Lumpur, bukan peruntukan Selangor atau pencapaian fizikal.",
+      "pages": [
+        25
+      ],
+      "section": "Ucapan, hlm. 25",
+      "keywords": [
+        "warisan kl",
+        "kawasan hijau dbkl",
+        "laluan pejalan kaki berbumbung"
+      ],
+      "sourceAliases": [
+        "belanjawan madani 2027",
+        "belanjawan 2027"
+      ],
+      "theme": "Perancangan",
+      "parameter": {
+        "rows": [
+          [
+            "Rancangan DBKL",
+            "RM400 juta"
+          ],
+          [
+            "Kawasan hijau baharu",
+            "120 ekar"
+          ],
+          [
+            "Laluan berbumbung",
+            "22 km"
+          ]
+        ]
+      },
+      "source": "Ucapan Belanjawan MADANI 2027",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-09-RURAL",
+      "documentId": "A1-09",
+      "title": "Pengumuman prasarana asas desa 2027",
+      "answer": "Salinan ucapan menyatakan peruntukan projek jalan desa RM2.3 bilion dan keseluruhan prasarana asas desa RM3.3 bilion. Ini angka pengumuman dalam ucapan, bukan jumlah khusus untuk Selangor.",
+      "pages": [
+        26
+      ],
+      "section": "Perenggan 47–48",
+      "keywords": [
+        "prasarana asas desa",
+        "jalan desa",
+        "belanjawan desa"
+      ],
+      "sourceAliases": [
+        "belanjawan madani 2027",
+        "belanjawan 2027"
+      ],
+      "theme": "Desa",
+      "parameter": {
+        "rows": [
+          [
+            "Jalan desa",
+            "RM2.3 bilion"
+          ],
+          [
+            "Keseluruhan prasarana asas desa",
+            "RM3.3 bilion"
+          ]
+        ]
+      },
+      "source": "Ucapan Belanjawan MADANI 2027",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-10-FOOD",
+      "documentId": "A1-10",
+      "title": "Teras Dasar Agromakanan Negara 2.0",
+      "answer": "DAN 2.0 menekankan lima teras: pertanian pintar, pasaran, modal insan, kemampanan sistem makanan dan ekosistem perniagaan/tadbir urus. Empat subsektor utama ialah padi dan beras, buah dan sayur, ternakan serta perikanan dan akuakultur; peningkatan SSL merupakan antara matlamat.",
+      "pages": [
+        7
+      ],
+      "section": "Ringkasan",
+      "keywords": [
+        "dan 2 0",
+        "teras agromakanan",
+        "subsektor agromakanan",
+        "ssl",
+        "tahap sara diri"
+      ],
+      "sourceAliases": [
+        "dan 2 0",
+        "dasar agromakanan negara",
+        "dan2"
+      ],
+      "theme": "Pertanian",
+      "parameter": {
+        "rows": [
+          [
+            "Teras",
+            "5"
+          ],
+          [
+            "Subsektor utama",
+            "4"
+          ]
+        ]
+      },
+      "source": "Dasar Agromakanan Negara 2021–2030 (DAN 2.0)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A1-11-MOB",
+      "documentId": "A1-11",
+      "title": "Objektif Dasar Pengangkutan Negara 2019–2030",
+      "answer": "Dasar mempunyai lima teras dan 23 strategi. Enam objektifnya merangkumi produktiviti, pergerakan barangan, mobiliti inklusif, perkongsian mod awam, sistem pintar dan selamat serta penggunaan sumber mampan.",
+      "pages": [
+        9,
+        12
+      ],
+      "section": "Objektif",
+      "keywords": [
+        "dasar pengangkutan negara",
+        "objektif pengangkutan",
+        "evidence based planning",
+        "mobiliti inklusif",
+        "perkongsian mod"
+      ],
+      "sourceAliases": [
+        "dasar pengangkutan negara",
+        "dpn pengangkutan"
+      ],
+      "theme": "Pengangkutan",
+      "parameter": {
+        "rows": [
+          [
+            "Teras",
+            "5"
+          ],
+          [
+            "Strategi",
+            "23"
+          ],
+          [
+            "Objektif",
+            "6"
+          ]
+        ]
+      },
+      "source": "Dasar Pengangkutan Negara 2019–2030",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A2-02-THEME",
+      "documentId": "A2-02",
+      "title": "Empat tema Rancangan Selangor Pertama",
+      "answer": "RS-1 menggariskan empat tema: ekonomi, keterangkuman dan kesejahteraan sosial, kelestarian serta tadbir urus pintar dan berkesan. Aspirasi pelan ialah Selangor pintar, berdaya huni dan makmur menjelang 2025; ia ialah pelan bagi tempoh 2021–2025.",
+      "pages": [
+        6,
+        17
+      ],
+      "section": "Executive Summary",
+      "keywords": [
+        "rs 1",
+        "rs1",
+        "tema strategik",
+        "empat tema"
+      ],
+      "sourceAliases": [
+        "rs 1",
+        "rs1",
+        "rancangan selangor pertama"
+      ],
+      "theme": "Perancangan",
+      "parameter": {
+        "rows": [
+          [
+            "Tema strategik",
+            "4"
+          ],
+          [
+            "Horizon",
+            "2025"
+          ]
+        ]
+      },
+      "source": "Rancangan Selangor Pertama (RS-1) 2021–2025",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A2-03-MISSION",
+      "documentId": "A2-03",
+      "title": "Kerangka RS-2 2026–2030",
+      "answer": "RS-2 menyusun pembangunan melalui enam misi: ekonomi, daerah, kesejahteraan, modal insan, kelestarian dan tadbir urus. Kerangka sumber menyenaraikan 25 bidang keutamaan dan 98 inisiatif untuk aspirasi negeri model ASEAN bagi pertumbuhan saksama dan kualiti hidup menjelang 2030.",
+      "pages": [
+        17,
+        18,
+        19
+      ],
+      "section": "Ringkasan Eksekutif",
+      "keywords": [
+        "rs 2",
+        "rs2",
+        "enam misi",
+        "98 inisiatif",
+        "25 bidang keutamaan",
+        "misi rs2"
+      ],
+      "sourceAliases": [
+        "rs 2",
+        "rs2",
+        "rancangan selangor kedua",
+        "siap"
+      ],
+      "theme": "Perancangan",
+      "parameter": {
+        "rows": [
+          [
+            "Misi",
+            "6"
+          ],
+          [
+            "Bidang keutamaan",
+            "25"
+          ],
+          [
+            "Inisiatif",
+            "98"
+          ]
+        ]
+      },
+      "source": "Rancangan Selangor Kedua (RS-2) 2026–2030",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-A2-03-SIAP",
+      "documentId": "A2-03",
+      "title": "Selangor Implementation and Performance (SIAP)",
+      "answer": "SIAP digunakan sebagai kerangka pemantauan prestasi, pencapaian berperingkat dan penyelesaian masalah secara kolaboratif semasa pelaksanaan inisiatif RS-2.",
+      "pages": [
+        8
+      ],
+      "section": "Perutusan / Ringkasan Eksekutif",
+      "keywords": [
+        "siap",
+        "selangor implementation and performance",
+        "pemantauan prestasi"
+      ],
+      "sourceAliases": [
+        "rs 2",
+        "rs2",
+        "rancangan selangor kedua",
+        "siap"
+      ],
+      "theme": "Tadbir Urus",
+      "parameter": {},
+      "source": "Rancangan Selangor Kedua (RS-2) 2026–2030",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-03-LEVEL",
+      "documentId": "B-03",
+      "title": "Tahap KSAS menurut PPP KSAS",
+      "answer": "PPP KSAS membezakan kesensitifan tinggi, sederhana dan rendah berdasarkan biodiversiti, sokongan hidup, warisan serta risiko bencana. Tahap 1 memerlukan perlindungan penuh, tahap 2 perlindungan dengan pembangunan terhad dan terkawal; tahap 3 memerlukan pengurusan mengikut kesensitifan dan panduan aktiviti.",
+      "pages": [
+        29
+      ],
+      "section": "4.1",
+      "keywords": [
+        "tahap ksas",
+        "ksas tahap 1",
+        "ksas tahap 2",
+        "ksas tahap 3",
+        "kesensitifan"
+      ],
+      "sourceAliases": [
+        "ppp ksas",
+        "panduan perancangan dan pengurusan ksas"
+      ],
+      "theme": "Alam Sekitar",
+      "parameter": {
+        "rows": [
+          [
+            "Tahap 1",
+            "Tinggi"
+          ],
+          [
+            "Tahap 2",
+            "Sederhana"
+          ],
+          [
+            "Tahap 3",
+            "Rendah"
+          ]
+        ]
+      },
+      "source": "Panduan Perancangan dan Pengurusan KSAS (PPP KSAS)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-03-HILL",
+      "documentId": "B-03",
+      "title": "Ambang bukit, tanah tinggi dan cerun KSAS (PPP KSAS)",
+      "answer": "Jadual PPP KSAS mengklasifikasi tanah tinggi mengikut ambang ketinggian dan cerun in situ mengikut kelas. Ini kategori penapisan KSAS dokumen dan bukan kelulusan pembangunan.",
+      "pages": [
+        30
+      ],
+      "section": "Jadual 4",
+      "keywords": [
+        "cerun ksas",
+        "kontur ksas",
+        "tanah tinggi",
+        "ketinggian ksas",
+        "sudut kecerunan"
+      ],
+      "sourceAliases": [
+        "ppp ksas",
+        "panduan perancangan dan pengurusan ksas"
+      ],
+      "theme": "Alam Sekitar",
+      "parameter": {
+        "rows": [
+          [
+            "Tahap 1",
+            "≥1,000 m; cerun ≥35°"
+          ],
+          [
+            "Tahap 2",
+            "300–<1,000 m; cerun 25–<35°"
+          ],
+          [
+            "Tahap 3",
+            "150–<300 m; cerun 15–<25°"
+          ]
+        ]
+      },
+      "source": "Panduan Perancangan dan Pengurusan KSAS (PPP KSAS)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-04-PPK",
+      "documentId": "B-04",
+      "title": "Projek Pemajuan Kawasan (PPK) 2024",
+      "answer": "PPK bertujuan menyediakan petempatan terancang, termasuk penduduk desa terdedah kepada ancaman dan kumpulan miskin. Panduan membezakan peserta rumah PPK berdaftar eKasih dan lot tapak rumah bagi B40, dengan laluan perakuan tertentu untuk kes lain yang dinyatakan. Semak kelayakan terkini dan keseluruhan kriteria.",
+      "pages": [
+        4,
+        10
+      ],
+      "section": "3.0; 6.3.4",
+      "keywords": [
+        "projek pemajuan kawasan",
+        "ppk",
+        "kelayakan peserta",
+        "miskin tegar",
+        "ekasih",
+        "lot tapak rumah"
+      ],
+      "sourceAliases": [
+        "ppk",
+        "projek pemajuan kawasan"
+      ],
+      "theme": "Desa",
+      "parameter": {
+        "rows": [
+          [
+            "Rumah PPK",
+            "Miskin atau miskin tegar berdaftar eKasih (rujuk peruntukan pengecualian)"
+          ],
+          [
+            "Lot tapak rumah",
+            "B40"
+          ]
+        ]
+      },
+      "source": "Garis Panduan Pelaksanaan Projek Pemajuan Kawasan (Pindaan 2024)",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-05-NEIGH",
+      "documentId": "B-05",
+      "title": "Perancangan kemudahan mengikut unit kejiranan (GPP 2013)",
+      "answer": "GPP 2013 menggunakan contoh satu unit kejiranan sekitar 5,000 penduduk dengan kemudahan seperti sekolah rendah, balai raya, perpustakaan desa dan polis komuniti; satu sekolah menengah bagi dua unit kejiranan. Ini rujukan edisi terdahulu, perlu semakan edisi dan piawaian negeri semasa.",
+      "pages": [
+        14
+      ],
+      "section": "Konsep unit kejiranan",
+      "keywords": [
+        "unit kejiranan",
+        "sekolah rendah",
+        "sekolah menengah",
+        "balai raya",
+        "perpustakaan desa"
+      ],
+      "sourceAliases": [
+        "gpp kemudahan masyarakat",
+        "kemudahan masyarakat 2013"
+      ],
+      "theme": "Kemudahan Masyarakat",
+      "parameter": {
+        "rows": [
+          [
+            "Unit kejiranan",
+            "Anggaran 5,000 penduduk"
+          ],
+          [
+            "Sekolah menengah",
+            "1 bagi 2 unit kejiranan"
+          ]
+        ]
+      },
+      "source": "GPP Kemudahan Masyarakat 2013",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-06-SMART",
+      "documentId": "B-06",
+      "title": "Panduan pelaksanaan bandar pintar 2024",
+      "answer": "Panduan menterjemah RKBPM 2019–2025 dan MS ISO 37122:2019 kepada pelaksanaan perancangan, susun atur, reka bentuk dan infrastruktur pembangunan baharu. Elemen pintar menambah nilai kepada garis panduan diterima pakai PBT, bukan menggantikan piawaian sedia ada.",
+      "pages": [
+        8
+      ],
+      "section": "Objektif dan skop",
+      "keywords": [
+        "bandar pintar",
+        "smart city",
+        "rkbpm",
+        "iso 37122",
+        "cadangan pemajuan",
+        "elemen pintar"
+      ],
+      "sourceAliases": [
+        "panduan bandar pintar",
+        "bandar pintar 2024",
+        "rkbpm"
+      ],
+      "theme": "Bandar Pintar",
+      "parameter": {},
+      "source": "Panduan Pelaksanaan Bandar Pintar di Peringkat Cadangan Pemajuan 2024",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-07-OPEN",
+      "documentId": "B-07",
+      "title": "Keperluan kawasan lapang untuk pemajuan perumahan (GPP 2021)",
+      "answer": "GPP 2021 menyatakan 10% kawasan lapang bagi perumahan bukan strata/strata bertanah: 7% berfungsi dan 3% boleh diambil kira daripada kemudahan/utiliti/infrastruktur. Untuk strata bertingkat, 5% secara efektif pada aras tanah/top basement slab dan 5% boleh di roof top/podium.",
+      "pages": [
+        22
+      ],
+      "section": "9.2.1",
+      "keywords": [
+        "kawasan lapang perumahan",
+        "10 peratus kawasan lapang",
+        "kawasan lapang strata",
+        "kawasan lapang berfungsi",
+        "roof top",
+        "podium"
+      ],
+      "sourceAliases": [
+        "gpp kawasan lapang",
+        "kawasan lapang 2021"
+      ],
+      "theme": "Kawasan Lapang",
+      "parameter": {
+        "rows": [
+          [
+            "Bukan strata/strata bertanah",
+            "7% berfungsi + 3% mengikut komponen yang dibenarkan"
+          ],
+          [
+            "Strata bertingkat",
+            "5% aras tanah/top basement slab + 5% roof top/podium"
+          ]
+        ]
+      },
+      "source": "GPP Kawasan Lapang 2021",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-07-PLOT",
+      "documentId": "B-07",
+      "title": "Kawasan lapang bagi plot dalam pelan induk diluluskan",
+      "answer": "GPP 2021 menyatakan keperluan 5% daripada keseluruhan plot pemajuan dalam pelan induk atau susun atur yang telah diluluskan, dalam konteks rajah contoh 10% kawasan lapang pelan induk.",
+      "pages": [
+        21
+      ],
+      "section": "Rajah 3",
+      "keywords": [
+        "plot pemajuan",
+        "pelan induk diluluskan",
+        "5 peratus kawasan lapang"
+      ],
+      "sourceAliases": [
+        "gpp kawasan lapang",
+        "kawasan lapang 2021"
+      ],
+      "theme": "Kawasan Lapang",
+      "parameter": {
+        "rows": [
+          [
+            "Plot dalam pelan induk diluluskan",
+            "5% daripada plot pemajuan"
+          ]
+        ]
+      },
+      "source": "GPP Kawasan Lapang 2021",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-08-BUFFER",
+      "documentId": "B-08",
+      "title": "Zon penampan dan kawalan tahap KSAS (GPP 2017)",
+      "answer": "Edisi GPP 2017 menyenaraikan zon penampan 500 m sekitar KSAS tahap 1 bagi tahap 2 dan 500 m sekitar tahap 2 bagi tahap 3. Jadual menghendaki penyesuaian zon bagi pemajuan sedia ada/komited dan kawalan mengikut keadaan sebenar. Rujuk PPP KSAS serta RSN Selangor terkini sebelum penggunaan.",
+      "pages": [
+        28
+      ],
+      "section": "Jadual tahap KSAS",
+      "keywords": [
+        "zon penampan ksas",
+        "500 meter ksas",
+        "ksas tahap 2",
+        "ksas tahap 3"
+      ],
+      "sourceAliases": [
+        "gpp ksas 2017",
+        "pemuliharaan dan pembangunan ksas"
+      ],
+      "theme": "Alam Sekitar",
+      "parameter": {
+        "rows": [
+          [
+            "Penampan tahap 1",
+            "500 m (tahap 2)"
+          ],
+          [
+            "Penampan tahap 2",
+            "500 m (tahap 3)"
+          ]
+        ]
+      },
+      "source": "GPP Pemuliharaan dan Pembangunan KSAS 2017",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-09-SIA",
+      "documentId": "B-09",
+      "title": "Penilaian Impak Sosial (SIA)",
+      "answer": "SIA ialah proses menilai, memantau dan mengurus kesan sosial positif dan negatif serta perubahan sosial akibat dasar, pelan, program atau projek. Ia memaklumkan keputusan dan membantu menambah baik perancangan projek.",
+      "pages": [
+        16
+      ],
+      "section": "Ringkasan Eksekutif",
+      "keywords": [
+        "penilaian impak sosial",
+        "sia",
+        "social impact assessment",
+        "definisi sia"
+      ],
+      "sourceAliases": [
+        "ppsia 2023",
+        "ppsia",
+        "panduan pelaksanaan penilaian impak sosial"
+      ],
+      "theme": "Impak Sosial",
+      "parameter": {},
+      "source": "Panduan Pelaksanaan Penilaian Impak Sosial (PPSIA) 2023",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-09-CATS",
+      "documentId": "B-09",
+      "title": "Kategori SIA A dan B menurut PPSIA 2023",
+      "answer": "PPSIA 2023 membezakan projek kategori A yang memerlukan pertimbangan MPFN dan penilaian PLANMalaysia, dengan kategori B yang dinilai PLANMalaysia Negeri. Jika projek berada dalam kedua-dua kategori, panduan menyatakan kategori A terpakai. Rujuk jenis/skala projek dan tatacara negeri.",
+      "pages": [
+        187
+      ],
+      "section": "Soalan lazim 14",
+      "keywords": [
+        "sia kategori a",
+        "sia kategori b",
+        "kategori sia",
+        "mpfn",
+        "pertindihan kategori"
+      ],
+      "sourceAliases": [
+        "ppsia 2023",
+        "ppsia",
+        "panduan pelaksanaan penilaian impak sosial"
+      ],
+      "theme": "Impak Sosial",
+      "parameter": {
+        "rows": [
+          [
+            "A",
+            "Projek dibentang ke MPFN; penilaian PLANMalaysia"
+          ],
+          [
+            "B",
+            "Tidak dibentang ke MPFN; penilaian PLANMalaysia Negeri"
+          ],
+          [
+            "Pertindihan",
+            "Kategori A"
+          ]
+        ]
+      },
+      "source": "Panduan Pelaksanaan Penilaian Impak Sosial (PPSIA) 2023",
+      "reviewStatus": "source_checked",
+      "scope": "Persekutuan / Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-10-TOUR",
+      "documentId": "B-10",
+      "title": "Pelancongan alam semula jadi (PPPNS)",
+      "answer": "PPPNS menghurai pelancongan alam semula jadi sebagai pengalaman berasaskan flora, fauna, landskap, ekosistem dan warisan semula jadi dengan pendekatan mampan. Dokumen mengelaskan tujuh subkategori, termasuk ekopelancongan yang mengutamakan konservasi, pendidikan dan komuniti.",
+      "pages": [
+        92
+      ],
+      "section": "3.1.1–3.1.2",
+      "keywords": [
+        "pelancongan alam semula jadi",
+        "ekopelancongan",
+        "pelancongan eko",
+        "kategori pelancongan"
+      ],
+      "sourceAliases": [
+        "pppns",
+        "panduan pelancongan selangor"
+      ],
+      "theme": "Pelancongan",
+      "parameter": {
+        "rows": [
+          [
+            "Subkategori alam semula jadi",
+            "7"
+          ]
+        ]
+      },
+      "source": "Panduan Pelaksanaan Pelancongan Negeri Selangor",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-11-SITE",
+      "documentId": "B-11",
+      "title": "Skop panduan ladang solar Selangor 2024",
+      "answer": "Panduan memberi rujukan perancangan tapak, reka bentuk dan mekanisme pelaksanaan ladang solar. Tapak dengan kecerunan melebihi 10° dinyatakan tidak sesuai; aspek hidrologi, MSMA, liputan tanaman dan peminimuman kerja tanah juga ditekankan.",
+      "pages": [
+        5,
+        29
+      ],
+      "section": "1.0, 7.1",
+      "keywords": [
+        "ladang solar",
+        "large scale solar",
+        "pemilihan tapak solar",
+        "kecerunan solar",
+        "msma"
+      ],
+      "sourceAliases": [
+        "gpp solar selangor",
+        "ladang solar",
+        "solar selangor"
+      ],
+      "theme": "Tenaga",
+      "parameter": {
+        "rows": [
+          [
+            "Kecerunan tidak sesuai",
+            ">10 darjah"
+          ],
+          [
+            "Saliran",
+            "Pertimbangkan hidrologi dan MSMA"
+          ]
+        ]
+      },
+      "source": "Garis Panduan Perancangan & Pembangunan Ladang Solar Negeri Selangor",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-12-TAHFIZ",
+      "documentId": "B-12",
+      "title": "Skop pemutihan institusi tahfiz persendirian",
+      "answer": "Panduan menerangkan mekanisme bagi tahfiz sedia ada yang beroperasi tanpa kelulusan PBT untuk memenuhi keperluan teknikal minimum. Skop 7.1 menyatakan institusi persendirian dibina dan beroperasi sehingga 31 Disember 2023 serta berdaftar JAIS dan PITAS. Syarat/skop semasa perlu disahkan.",
+      "pages": [
+        17
+      ],
+      "section": "6.0, 7.1",
+      "keywords": [
+        "pemutihan tahfiz",
+        "31 disember 2023",
+        "jais",
+        "pitas",
+        "institusi tahfiz"
+      ],
+      "sourceAliases": [
+        "pemutihan tahfiz",
+        "pemutihan sekolah agama",
+        "institusi tahfiz"
+      ],
+      "theme": "Kemudahan Masyarakat",
+      "parameter": {
+        "rows": [
+          [
+            "Tarikh skop asal",
+            "Sehingga 31 Disember 2023"
+          ],
+          [
+            "Pendaftaran",
+            "JAIS dan PITAS"
+          ]
+        ]
+      },
+      "source": "Garis Panduan Pemutihan Sekolah Agama (Institusi Tahfiz) Persendirian Negeri Selangor",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-13-SIASTATE",
+      "documentId": "B-13",
+      "title": "Tatacara SIA Selangor: kategori A, B dan AIS dalam LCP",
+      "answer": "Edisi 3 (2024) memfokus kategori B sebagai dokumen sokongan KM untuk projek berimpak sosial ketara yang ditentukan PBN/PBT; kategori A berkait nasihat MPFN. Jika Laporan SIA khusus tidak diperlukan, dokumen menerangkan AIS dalam LCP menurut perenggan 21A(1)(ea).",
+      "pages": [
+        12,
+        13
+      ],
+      "section": "2.1–2.2",
+      "keywords": [
+        "sia selangor",
+        "sia kategori b",
+        "sia kategori a",
+        "ais dalam lcp",
+        "impak sosial ketara"
+      ],
+      "sourceAliases": [
+        "sia selangor",
+        "tatacara sia",
+        "sia kategori b selangor"
+      ],
+      "theme": "Impak Sosial",
+      "parameter": {},
+      "source": "Tatacara Pemprosesan Laporan Penilaian Impak Sosial (SIA) Negeri Selangor",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-13-SCREEN",
+      "documentId": "B-13",
+      "title": "Saringan kategori SIA Selangor",
+      "answer": "Tatacara meminta penilaian keserasian dengan dasar/pelan berkuat kuasa. Untuk saringan kategori, dokumen menyatakan surat rasmi, pelan konsep atau susun atur dengan komponen/kuantiti/keluasan dan salinan geran; surat pengesahan atau arahan penyediaan SIA dilampirkan bersama permohonan yang berkaitan.",
+      "pages": [
+        20
+      ],
+      "section": "Peringkat 2, hlm. tercetak 14",
+      "keywords": [
+        "saringan sia",
+        "dokumen saringan",
+        "kesesuaian tapak",
+        "pelan konsep",
+        "geran tapak"
+      ],
+      "sourceAliases": [
+        "sia selangor",
+        "tatacara sia",
+        "sia kategori b selangor"
+      ],
+      "theme": "Impak Sosial",
+      "parameter": {
+        "rows": [
+          [
+            "Dokumen 1",
+            "Surat rasmi"
+          ],
+          [
+            "Dokumen 2",
+            "Pelan konsep/susun atur, komponen dan keluasan"
+          ],
+          [
+            "Dokumen 3",
+            "Salinan geran"
+          ]
+        ]
+      },
+      "source": "Tatacara Pemprosesan Laporan Penilaian Impak Sosial (SIA) Negeri Selangor",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-B-14-AIS",
+      "documentId": "B-14",
+      "title": "Analisis Impak Sosial (AIS) dalam LCP",
+      "answer": "AIS dalam LCP menilai reka bentuk, dasar, piawaian dan zon guna tanah; kesan komponen projek terhadap komuniti; pihak terkesan dan pandangan mereka; mitigasi dan manfaat; serta pengurusan dan pemantauan langkah melalui agensi berkaitan.",
+      "pages": [
+        4
+      ],
+      "section": "Proses AIS",
+      "keywords": [
+        "ais",
+        "analisis impak sosial",
+        "ais dalam lcp",
+        "mitigasi impak",
+        "pihak berkepentingan"
+      ],
+      "sourceAliases": [
+        "ais dalam lcp",
+        "analisis impak sosial dalam lcp",
+        "ais lcp",
+        "ais selangor"
+      ],
+      "theme": "Impak Sosial",
+      "parameter": {},
+      "source": "Panduan Pelaksanaan Analisis Impak Sosial Dalam LCP Negeri Selangor",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-C-02-OBS",
+      "documentId": "C-02",
+      "title": "Urban observatory menurut UN-Habitat",
+      "answer": "Observatori merupakan rangkaian pihak berkepentingan yang menghasilkan, menganalisis dan menyebarkan data indikator keutamaan bagi menyokong pemantauan dan dasar berasaskan bukti. Seni bina panduan membezakan data, rangkaian rakan kerjasama, antara muka pengesahan/penyebaran, sistem teras dan sokongan keputusan.",
+      "pages": [
+        11,
+        12
+      ],
+      "section": "1.1",
+      "keywords": [
+        "urban observatory",
+        "observatori bandar",
+        "fungsi observatori",
+        "urban monitoring",
+        "indikator bandar"
+      ],
+      "sourceAliases": [
+        "urban observatory guide",
+        "setting up an urban observatory"
+      ],
+      "theme": "Teknologi dan Geospatial",
+      "parameter": {},
+      "source": "Urban Observatory Guide",
+      "reviewStatus": "source_checked",
+      "scope": "Antarabangsa",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-C-03-MUO",
+      "documentId": "C-03",
+      "title": "Lima fungsi Malaysia Urban Observatory (MUO)",
+      "answer": "Kajian MUO menyifatkannya sebagai pusat nasional data, rujukan dan pemantauan kesejahteraan serta kemampanan bandar. Lima fungsi: pusat data; pemantauan dan penilaian; perkhidmatan teknikal; hab analisis; dan hab pengetahuan. Output yang dicadang merangkumi sokongan keputusan, ramalan, simulasi dan aplikasi.",
+      "pages": [
+        89,
+        91
+      ],
+      "section": "4.1 dan 4.3",
+      "keywords": [
+        "muo",
+        "fungsi muo",
+        "malaysia urban observatory",
+        "hub analisis data",
+        "hub pengetahuan"
+      ],
+      "sourceAliases": [
+        "muo",
+        "malaysia urban observatory"
+      ],
+      "theme": "Teknologi dan Geospatial",
+      "parameter": {
+        "rows": [
+          [
+            "Fungsi utama",
+            "5"
+          ]
+        ]
+      },
+      "source": "Kajian Pembangunan Malaysia Urban Observatory (MUO)",
+      "reviewStatus": "source_checked",
+      "scope": "Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-C-04-UMF",
+      "documentId": "C-04",
+      "title": "Domain dan objektif Global Urban Monitoring Framework",
+      "answer": "UMF membina matriks pemantauan dengan lima domain: masyarakat, ekonomi, alam sekitar, budaya serta tadbir urus/pelaksanaan. Objektif bandar yang merentasi domain ialah selamat dan aman, inklusif, berdaya tahan dan mampan. Jadual 3 menghubung indikator dengan sumber serta status spatial.",
+      "pages": [
+        22,
+        32,
+        33,
+        34
+      ],
+      "section": "Architecture; Table 3",
+      "keywords": [
+        "umf",
+        "global urban monitoring framework",
+        "lima domain",
+        "domain umf",
+        "indikator umf",
+        "sdg 11"
+      ],
+      "sourceAliases": [
+        "umf",
+        "global urban monitoring framework"
+      ],
+      "theme": "Teknologi dan Geospatial",
+      "parameter": {
+        "rows": [
+          [
+            "Domain",
+            "5"
+          ],
+          [
+            "Objektif bandar",
+            "4"
+          ],
+          [
+            "Contoh indikator spatial",
+            "Akses pengangkutan awam, SDG 11.2.1 / UMF-10"
+          ]
+        ]
+      },
+      "source": "UN-Habitat Global Urban Monitoring Framework 2022",
+      "reviewStatus": "source_checked",
+      "scope": "Antarabangsa",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-C-05-CUST",
+      "documentId": "C-05",
+      "title": "Custodianship MyGDI",
+      "answer": "Custodianship memastikan akauntabiliti pengurusan dan penyenggaraan geospatial; agensi ialah pemegang amanah, bukan pemilik mutlak. Lima prinsip: amanah, standard, pengurusan data, integriti dan capaian. Pekeliling merujuk antaranya MS 1759:2015, MS 2647:2023 dan MS ISO 19119:2006.",
+      "pages": [
+        21,
+        22,
+        23
+      ],
+      "section": "6.0–6.3",
+      "keywords": [
+        "custodian",
+        "custodianship",
+        "pemegang amanah data",
+        "prinsip custodian",
+        "mygdi",
+        "metadata"
+      ],
+      "sourceAliases": [
+        "mygdi 2024",
+        "pekeliling mygdi",
+        "custodianship",
+        "custodian"
+      ],
+      "theme": "Geospatial",
+      "parameter": {
+        "rows": [
+          [
+            "Prinsip",
+            "5"
+          ],
+          [
+            "Standard kod fitur",
+            "MS 1759:2015"
+          ],
+          [
+            "Metadata",
+            "MS 2647:2023"
+          ],
+          [
+            "Perkhidmatan geospatial",
+            "MS ISO 19119:2006"
+          ]
+        ]
+      },
+      "source": "Pekeliling Pelaksanaan MyGDI Bil. 1/2024",
+      "reviewStatus": "source_checked",
+      "scope": "Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
+    },
+    {
+      "id": "EX-C-06-SOP",
+      "documentId": "C-06",
+      "title": "Empat SOP perkongsian dan pelepasan MyGDI",
+      "answer": "SOP 2024 membahagikan proses kepada penyediaan data, penetapan data fundamental, perkongsian dan pelepasan maklumat geospatial. Pemakaian hendaklah merujuk syarat capaian, klasifikasi dan pekeliling berkenaan.",
+      "pages": [
+        10
+      ],
+      "section": "4.2",
+      "keywords": [
+        "sop mygdi",
+        "perkongsian geospatial",
+        "pelepasan geospatial",
+        "data fundamental",
+        "penyediaan data"
+      ],
+      "sourceAliases": [
+        "sop mygdi",
+        "sop perkongsian geospatial",
+        "data fundamental"
+      ],
+      "theme": "Geospatial",
+      "parameter": {
+        "rows": [
+          [
+            "SOP",
+            "4"
+          ]
+        ]
+      },
+      "source": "SOP Perkongsian dan Pelepasan Maklumat Geospatial MyGDI 2024",
+      "reviewStatus": "source_checked",
+      "scope": "Malaysia",
+      "pageType": "PDF",
+      "applicability": "Ringkasan salinan dokumen dalam katalog SUO; semak versi, tahun, konteks, peruntukan dan pemakaian semasa dengan penerbit/PBT. Bukan keputusan kelulusan atau ukuran pencapaian semasa."
     }
   ]
 }

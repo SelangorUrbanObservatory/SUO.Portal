@@ -89,6 +89,7 @@
   return {title:rec.title,badge:"DASAR TOD SELANGOR 2016",summary:summary+"<br><small>"+escape(rec.applicability)+"</small>",table,insights:[],sources:[rec.source+" · "+rec.section+" · PDF hlm. "+rec.pages.join(", ")],actions:[...rec.pages.map(page=>todAction(page)),todTechAction,todIndexAction]};
  }
  function technicalTable(rec,data){
+  if(rec.id?.startsWith("EX-"))return {summary:escape(rec.answer),table:Array.isArray(rec.parameter?.rows)?{columns:["Perkara","Rujukan dokumen"],rows:rec.parameter.rows}:null};
   if(rec.documentId==="A2-05"&&Array.isArray(rec.parameter?.rows))return {summary:escape(rec.answer),table:{columns:["Perkara","Ketetapan / konteks 2016"],rows:rec.parameter.rows}};
   const p=rec.parameter||{};
   if(rec.documentId==="B-01"&&Array.isArray(p.rows))return {summary:escape(rec.answer),table:{columns:["Perkara","Piawaian"],rows:p.rows}};
@@ -189,9 +190,37 @@
   const actions=[...new Set(picked.map(x=>x.documentId))].map(id=>db.documents.find(d=>d.id===id&&d.available)).filter(Boolean).map(d=>({label:"Baca "+d.title,url:link(d.title)}));
   return {title:picked[0].title,badge:"REKOD TEKNIKAL DISEMAK",summary:technicalTable(picked[0],data).summary+"<br><small>"+escape(picked[0].applicability)+"</small>",table:technicalTable(picked[0],data).table,insights:picked.slice(1).map(x=>({label:x.scope,title:x.title,text:x.answer})),sources:picked.map(source),actions};
  }
+ async function bulkStructuredAnswer(q,db,explicitOnly=false){
+  let data;try{data=await loadTechnical()}catch(e){return null}
+  const recs=data.records.filter(r=>r.id?.startsWith("EX-")&&r.reviewStatus==="source_checked");
+  const aliasLength=r=>Math.max(0,...(r.sourceAliases||[]).map(normalize).filter(a=>a&&has(q,a)).map(a=>a.length));
+  const maxAlias=Math.max(0,...recs.map(aliasLength));
+  if(explicitOnly&&!maxAlias)return null;
+  if(maxAlias===3&&/\bppk\b/.test(q)&&/\b(kampung|hierarki|pppd|ppd|desa)\b/.test(q))return null;
+  if(/\bsiap\b/.test(q)&&!/\b(rs 2|rs2|rancangan selangor|selangor implementation|prestasi|pemantauan)\b/.test(q))return null;
+  const ranked=recs.filter(r=>!maxAlias||aliasLength(r)===maxAlias).map(r=>{
+   const keywords=(r.keywords||[]).map(normalize);
+   const exact=keywords.filter(k=>k&&has(q,k));
+   const title=normalize(r.title),body=normalize(r.answer);
+   const sources=(r.sourceAliases||[]).map(normalize).filter(a=>has(q,a)).join(" ");
+   const subject=tokens(q).filter(t=>!has(sources,t)&&!["maksud","definisi","takrifan","dokumen","rujukan","dasar","panduan","gpp","tahun","syarat","senarai","apa","berapa","minimum","maksimum","kadar","jenis","fungsi","objektif"].includes(t));
+   const titleHits=subject.filter(t=>has(title,t)).length,keyHits=subject.filter(t=>keywords.some(k=>has(k,t))).length,bodyHits=subject.filter(t=>has(body,t)).length;
+   const score=exact.reduce((n,k)=>n+(k.includes(" ")?14:5),0)+titleHits*5+keyHits*4+bodyHits*2;
+   const relevant=subject.length===0?maxAlias>0:exact.some(k=>!has(sources,k))||keyHits>0||titleHits>0||bodyHits/subject.length>=.67;
+   const strong=exact.some(k=>k.includes(" "))||titleHits+keyHits>=3||exact.some(k=>["muo","umf","charms","kagumn","rkbpm","cfs","ksaspp","ppsia","mygdi","custodianship"].includes(k));
+   return {r,score,relevant,strong};
+  }).filter(x=>x.relevant&&(maxAlias||x.strong)).sort((a,b)=>b.score-a.score);
+  if(!ranked.length)return null;
+  const first=ranked[0],r=first.r;
+  const related=!maxAlias?ranked.slice(1).filter(x=>x.r.documentId!==r.documentId&&x.score>=first.score-3).slice(0,2).map(x=>x.r):[];
+  const chosen=[r,...related],{summary,table}=technicalTable(r,data);
+  const source=x=>x.source+" · "+x.section+" · PDF hlm. "+x.pages.join(", ");
+  const actions=chosen.flatMap(x=>x.pages.map(page=>({label:"Baca "+x.source+" · PDF hlm. "+page,url:"knowledge-hub/?"+new URLSearchParams({q:db.documents.find(d=>d.id===x.documentId)?.catalogQuery||x.source,baca:"pdf",halaman:String(page)})})));
+  return {title:r.title,badge:"REKOD BERSTRUKTUR · SUMBER DISEMAK",summary:summary+"<br><small>"+escape(r.applicability)+(related.length?" Sumber lain yang sepadan dipaparkan berasingan.":"")+"</small>",table,insights:related.map(x=>({label:x.source,title:x.title,text:x.answer+" · PDF hlm. "+x.pages.join(", ")})),sources:chosen.map(source),actions};
+ }
  async function answer(raw){
   const q=expand(raw),ts=tokens(q);if(!ts.length)return null;
-  const docIntent=Boolean(q.match(gisCode))||/\b(dokumen|pdf|rujukan|guideline|document|library|perpustakaan|katalog|garis panduan|manual|dasar|policy|piawaian|standard|takrifan|definisi|maksud|tod|zpt|ksas|kpu|mp\d+|gtn[123]|gt[123]|gis|kod gtn|kod guna tanah|kod warna|rgb|klasifikasi|metadata|pt\d{3}|upi|fcode|dd1000|zon neutralisasi|anjakan|densiti|nisbah plot|plot ratio|mgpppns|rumah selangorku|rsku|tlk|tlm|oku|tahfiz|zoning|kampung|sia|akta|ladang solar|pelancongan|ptod|soho|cpted|feeder bus|bas perantara|bangunan hijau|green building|modal split|ruang niaga mampu milik|pangsapuri perkhidmatan|ventilasi|pencahayaan semula jadi|kiosk)\b/.test(q);
+  const docIntent=Boolean(q.match(gisCode))||/\b(dokumen|pdf|rujukan|guideline|document|library|perpustakaan|katalog|garis panduan|manual|dasar|policy|piawaian|standard|takrifan|definisi|maksud|tod|zpt|ksas|kpu|mp\d+|gtn[123]|gt[123]|gis|kod gtn|kod guna tanah|kod warna|rgb|klasifikasi|metadata|pt\d{3}|upi|fcode|dd1000|zon neutralisasi|anjakan|densiti|nisbah plot|plot ratio|mgpppns|rumah selangorku|rsku|tlk|tlm|oku|tahfiz|zoning|kampung|sia|akta|ladang solar|pelancongan|ptod|soho|cpted|feeder bus|bas perantara|bangunan hijau|green building|modal split|ruang niaga mampu milik|pangsapuri perkhidmatan|ventilasi|pencahayaan semula jadi|kiosk|rmk\s*13|rs\s*[12]|charms|grid desa|kagumn|cfs|central forest spine|rfzppn\s*2?|ksaspp|belanjawan|agromakanan|ppp ksas|ppk|bandar pintar|rkbpm|kawasan lapang|ppsia|ais|observatori bandar|urban observatory|muo|umf|mygdi|custodian|custodianship|kebenaran merancang|lcp|kemudahan masyarakat|siap|global urban monitoring framework|rancangan selangor|sekuriti makanan)\b/.test(q);
   if(!docIntent)return null;
   if(/\b(buka|open|cari|find|senarai|list)\b/.test(q)&&/\b(dashboard|aplikasi|geoportal|storymap)\b/.test(q)&&!/\b(dokumen|pdf|rujukan)\b/.test(q))return null;
   const [db,g]=await load();
@@ -202,7 +231,9 @@
   const stateTod=stateTOD(q),docLookup=/\b(cari|buka|senarai|find|open|list)\b/.test(q)&&catalogue;
   if(!nationalTOD(q)&&!docLookup){const def=todDefinition(q,g);if(def)return def;}
   if(stateTod&&!docLookup){const structured=await stateTodTechnical(q,db);if(structured)return structured;const statePage=await pageAnswer(q,db,'A2-05');if(statePage)return statePage;}
+  if(!stateTod&&!nationalTOD(q)&&!docLookup&&!/\b(ladang solar|solar|lss)\b/.test(q)){const explicitBulk=await bulkStructuredAnswer(q,db,true);if(explicitBulk)return explicitBulk;}
   const technical=stateTod?null:await technicalAnswer(q,db);if(technical)return technical;
+  if(!stateTod&&!nationalTOD(q)&&!docLookup){const bulk=await bulkStructuredAnswer(q,db);if(bulk)return bulk;}
   const candidates=[];
   for(const x of g.glossary.filter(x=>x.reviewStatus==="source_checked"&&x.source)){const t=x.term,body=x.definition+" "+(x.classification||[]).join(" ");const r=rank(q,t,body,x.aliases||[]);if(r.n>=5&&r.hit&&r.ratio>=.5)candidates.push({title:t,text:body,source:[x.source.document,x.source.section,"hlm. "+x.source.page+" ("+x.source.pageType+")"].filter(Boolean).join(" · "),query:x.source.catalogQuery,score:r.n,kind:"Takrifan"})}
   for(const x of db.policies.filter(x=>x.reviewStatus==="source_checked")){const body=x.title+" "+(x.applicability||"");const r=rank(q,x.code+" "+x.title,body,[x.code]);if(r.n>=5&&r.hit&&r.ratio>=.5)candidates.push({title:x.title,text:x.applicability||"Rujukan dasar; semak pemakaian semasa.",source:x.reference,query:x.catalogQuery,score:r.n,kind:"Dasar / piawaian"})}
