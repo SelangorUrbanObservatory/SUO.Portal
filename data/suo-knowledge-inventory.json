@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.1",
-    "updated": "2026-12-02",
+    "updated": "2026-12-18",
     "scope": "Inventori dokumen, liputan indeks carian dan status ekstraksi rekod sumber. Semakan sumber tidak bermaksud kelulusan pemakaian.",
     "glossaryUrl": "suo-glossary.json"
   },
@@ -272,7 +272,7 @@
       "id": "A2-05",
       "category": "Dasar dan Rancangan Negeri",
       "title": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
-      "available": false,
+      "available": true,
       "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
       "extractionStatus": "partial_source_checked",
       "policyRecords": [
