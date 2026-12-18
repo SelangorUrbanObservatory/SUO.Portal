@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.4",
-    "updated": "2026-12-01",
+    "version": "1.5",
+    "updated": "2026-12-18",
     "scope": "Selected source-checked technical records; not a comprehensive audit"
   },
   "records": [
@@ -13260,6 +13260,633 @@
           30
         ]
       }
+    },
+    {
+      "id": "TOD-SG-APP",
+      "documentId": "A2-05",
+      "title": "Skop dan pemakaian Dasar TOD Selangor",
+      "answer": "Dokumen diluluskan MMKN Ke-7/2016 pada 24 Februari 2016 dan disahkan MMKN Ke-8/2016 pada 2 Mac 2016. Ia memandu pertimbangan KM untuk TOD sekitar stesen rel MRT, LRT dan KTM. PBT perlu mengubah Rancangan Tempatan sebelum menerima pakai dasar; rujuk juga piawaian dan dasar negeri yang berkuat kuasa.",
+      "pages": [
+        3,
+        9
+      ],
+      "section": "Pendahuluan",
+      "keywords": [
+        "pemakaian dasar",
+        "kelulusan mmkn",
+        "rancangan tempatan",
+        "kebenaran merancang",
+        "stesen rel",
+        "mrt",
+        "lrt",
+        "ktm"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Kelulusan MMKN",
+            "24 Februari 2016"
+          ],
+          [
+            "Pengesahan MMKN",
+            "2 Mac 2016"
+          ],
+          [
+            "Stesen sasaran",
+            "MRT, LRT dan KTM"
+          ],
+          [
+            "Prasyarat penerimagunaan",
+            "Pengubahan Rancangan Tempatan"
+          ]
+        ]
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "TOD-SG-INTRO",
+      "documentId": "A2-05",
+      "title": "Objektif dan sasaran modal split",
+      "answer": "Dasar menyasarkan penggunaan pengangkutan awam sebanyak 60% menjelang 2035. TOD bertujuan menggalakkan perjalanan dengan transit, mengurangkan keperluan perjalanan keluar melalui kegunaan bercampur serta memberi akses kediaman dan transit kepada golongan sederhana dan rendah. Sasaran ini ialah sasaran yang dilaporkan pada 2016, bukan pencapaian semasa.",
+      "pages": [
+        12,
+        16,
+        17
+      ],
+      "section": "1.0 dan 4.0",
+      "keywords": [
+        "objektif",
+        "sasaran",
+        "modal split",
+        "mode share",
+        "60 peratus",
+        "2035",
+        "kepentingan",
+        "faedah",
+        "manfaat"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Sasaran penggunaan pengangkutan awam",
+            "60% menjelang 2035 (sasaran dokumen 2016)"
+          ],
+          [
+            "Manfaat dijangka",
+            "Kurang kebergantungan pada kereta, kesesakan, perbelanjaan perjalanan dan pencemaran; lebih akses perumahan dan transit"
+          ]
+        ],
+        "targetPercent": 60,
+        "targetYear": 2035
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "TOD-SG-DEF",
+      "documentId": "A2-05",
+      "title": "Definisi dan konsep TOD Selangor",
+      "answer": "TOD ialah pembangunan intensif dalam jarak berjalan kaki dari stesen, dengan kombinasi fungsi dan ruang bagi kediaman, pekerjaan, membeli-belah serta interaksi. Ciri asasnya termasuk keselamatan, keutamaan berjalan kaki dan berbasikal, intensiti tinggi berhampiran transit dan ruang awam.",
+      "pages": [
+        13,
+        19
+      ],
+      "section": "2.0 dan 5.0",
+      "keywords": [
+        "definisi tod",
+        "maksud tod",
+        "konsep tod",
+        "ciri tod",
+        "pembangunan intensiti tinggi",
+        "bangunan pelbagai guna",
+        "ruang rehat awam"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Guna tanah",
+            "Campuran aktiviti dan fungsi bangunan"
+          ],
+          [
+            "Mobiliti",
+            "Keutamaan pejalan kaki dan basikal"
+          ],
+          [
+            "Persekitaran",
+            "Selamat, selesa dan menyediakan ruang awam"
+          ]
+        ]
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "TOD-SG-ZPT",
+      "documentId": "A2-05",
+      "title": "Zon Pembangunan Transit (ZPT) Selangor",
+      "answer": "ZPT dalam dasar Selangor 2016 ialah lingkungan 400 m di sekeliling stesen transit, dengan anggaran keluasan sekitar 125 ekar. Pemilihan stesen yang sesuai tertakluk kepada PBT. Ini radius dasar, bukan ukuran jarak berjalan kaki melalui rangkaian sebenar atau tiga zon GP028 (2018).",
+      "pages": [
+        14
+      ],
+      "section": "3.0",
+      "keywords": [
+        "zpt",
+        "radius",
+        "jarak",
+        "radius 400",
+        "400 meter",
+        "125 ekar",
+        "walkable",
+        "lingkungan",
+        "zon pembangunan transit",
+        "kawasan tadahan"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Radius",
+            "400 m"
+          ],
+          [
+            "Anggaran kawasan",
+            "Kira-kira 125 ekar (anggaran dokumen)"
+          ],
+          [
+            "Penentuan stesen",
+            "Tertakluk kepada PBT"
+          ]
+        ],
+        "radius_m": 400,
+        "areaApprox_acre": 125
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "TOD-SG-P1",
+      "documentId": "A2-05",
+      "title": "PTOD 1 — Pembangunan bercampur dan aktiviti pelbagai",
+      "answer": "Pembangunan ZPT menggabungkan perumahan, perniagaan, institusi dan kemudahan masyarakat. Bagi pembangunan perumahan, dokumen menetapkan 10% ruang perniagaan daripada unit kediaman dibina. Penyediaan rumah mampu milik tertakluk kepada dasar LPHS.",
+      "pages": [
+        22
+      ],
+      "section": "6.0 / PTOD 1",
+      "keywords": [
+        "ptod 1",
+        "prinsip 1",
+        "pembangunan bercampur",
+        "mixed use",
+        "guna tanah bercampur",
+        "ruang perniagaan",
+        "10 peratus",
+        "aktiviti pelbagai",
+        "lphs"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Komponen guna tanah",
+            "Perumahan, perniagaan, institusi dan kemudahan masyarakat"
+          ],
+          [
+            "Ruang perniagaan dalam pembangunan perumahan",
+            "10% daripada unit kediaman dibina, sebagaimana dinyatakan dalam dokumen"
+          ],
+          [
+            "Rumah mampu milik",
+            "Tertakluk kepada dasar LPHS"
+          ]
+        ],
+        "businessSpacePercent": 10,
+        "denominator": "unit kediaman dibina (seperti dinyatakan sumber)"
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "TOD-SG-P2",
+      "documentId": "A2-05",
+      "title": "PTOD 2 — Nisbah plot dan densiti",
+      "answer": "Had nisbah plot yang dinyatakan ialah 1:8; pemberiannya bergantung pada kesesuaian dan kapasiti kemudahan awam serta infrastruktur dalam 400 m ZPT, dan keputusan PBT. Densiti perumahan berbilang tingkat kos tinggi ialah 100 unit/ekar; rumah mampu milik maksimum 120 unit/ekar, tertakluk dasar Rumah Selangorku.",
+      "pages": [
+        23
+      ],
+      "section": "6.0 / PTOD 2",
+      "keywords": [
+        "ptod 2",
+        "prinsip 2",
+        "nisbah plot",
+        "plot ratio",
+        "densiti",
+        "density",
+        "kepadatan",
+        "intensiti",
+        "unit ekar",
+        "1 8",
+        "100 unit",
+        "120 unit",
+        "rumah selangorku"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Nisbah plot maksimum",
+            "1:8 (tertakluk pertimbangan PBT dan kapasiti infrastruktur)"
+          ],
+          [
+            "Perumahan berbilang tingkat kos tinggi",
+            "100 unit/ekar"
+          ],
+          [
+            "Rumah mampu milik",
+            "Maksimum 120 unit/ekar, tertakluk dasar Rumah Selangorku"
+          ]
+        ],
+        "plotRatioMax": "1:8",
+        "highCostMultiStoreyUnitsPerAcre": 100,
+        "affordableMaxUnitsPerAcre": 120
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "TOD-SG-P3",
+      "documentId": "A2-05",
+      "title": "PTOD 3 — Unit mampu milik zon perniagaan (pangsapuri perkhidmatan dan SOHO)",
+      "answer": "Dasar 2016 menyatakan kuota ruang lantai kasar, julat harga dan saiz unit mampu milik bagi pangsapuri perkhidmatan serta SOHO. Ia menyasarkan golongan berpendapatan sederhana RM3,000–RM12,000. Angka harga ini ialah angka sejarah dalam dokumen, bukan harga atau syarat kelayakan semasa.",
+      "pages": [
+        24
+      ],
+      "section": "6.0 / PTOD 3",
+      "keywords": [
+        "ptod 3",
+        "prinsip 3",
+        "soho",
+        "pangsapuri perkhidmatan",
+        "unit mampu milik",
+        "zon perniagaan",
+        "zon komersial",
+        "harga soho",
+        "harga pangsapuri",
+        "ruang lantai",
+        "pendapatan",
+        "small office home office"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Pangsapuri perkhidmatan mampu milik — kuota",
+            "30% daripada keluasan ruang lantai kasar pangsapuri perkhidmatan dibina"
+          ],
+          [
+            "SOHO mampu milik — kuota",
+            "20% daripada keluasan ruang lantai kasar SOHO dibina"
+          ],
+          [
+            "Harga pangsapuri perkhidmatan mampu milik (2016)",
+            "RM200,000–RM300,000 seunit"
+          ],
+          [
+            "Harga SOHO mampu milik (2016)",
+            "RM150,000 seunit"
+          ],
+          [
+            "Saiz pangsapuri perkhidmatan",
+            "700–850 kaki persegi"
+          ],
+          [
+            "Saiz SOHO",
+            "500 kaki persegi"
+          ],
+          [
+            "Julat pendapatan dinyatakan",
+            "RM3,000–RM12,000"
+          ]
+        ],
+        "servicedApartment": {
+          "gfaPercent": 30,
+          "priceRM": [
+            200000,
+            300000
+          ],
+          "floorArea_sqft": [
+            700,
+            850
+          ]
+        },
+        "soho": {
+          "gfaPercent": 20,
+          "priceRM": 150000,
+          "floorArea_sqft": 500
+        },
+        "incomeRM": [
+          3000,
+          12000
+        ],
+        "valuesYear": 2016
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "TOD-SG-P4",
+      "documentId": "A2-05",
+      "title": "PTOD 4 — Ruang niaga mampu milik",
+      "answer": "Pembangunan komersial di ZPT menambah 20% daripada keseluruhan ruang lantai kasar sebagai ruang kedai mampu milik, dalam bentuk lot kecil atau kiosk untuk disewa. Harga sewa ditetapkan pihak berkuasa negeri.",
+      "pages": [
+        25
+      ],
+      "section": "6.0 / PTOD 4",
+      "keywords": [
+        "ptod 4",
+        "prinsip 4",
+        "ruang niaga",
+        "kedai mampu milik",
+        "ruang niaga mampu milik",
+        "kiosk",
+        "peniaga kecil",
+        "sewa",
+        "20 peratus"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Tambahan ruang niaga mampu milik",
+            "20% daripada keseluruhan ruang lantai kasar"
+          ],
+          [
+            "Bentuk",
+            "Lot kecil atau kiosk untuk sewaan"
+          ],
+          [
+            "Kadar sewa",
+            "Ditetapkan Pihak Berkuasa Negeri"
+          ]
+        ],
+        "additionalGfaPercent": 20
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "TOD-SG-P5",
+      "documentId": "A2-05",
+      "title": "PTOD 5 — Laluan pejalan kaki dan basikal",
+      "answer": "Pembangunan perlu dihubungkan ke stesen melalui laluan pejalan kaki berbumbung atau tertutup serta laluan basikal yang bersambung. Reka bentuk perlu menerapkan CPTED, di samping menyediakan parkir basikal dengan tempat mengunci basikal. Tiada ukuran lebar laluan dinyatakan dalam PTOD 5 ini.",
+      "pages": [
+        26
+      ],
+      "section": "6.0 / PTOD 5",
+      "keywords": [
+        "ptod 5",
+        "prinsip 5",
+        "pejalan kaki",
+        "walkway",
+        "basikal",
+        "cycling",
+        "cpted",
+        "crime prevention through environmental design",
+        "berbumbung",
+        "tertutup",
+        "tempat letak basikal",
+        "kunci basikal"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Pejalan kaki",
+            "Laluan berbumbung atau tertutup yang bersambung ke stesen"
+          ],
+          [
+            "Basikal",
+            "Laluan bersambung ke stesen; tempat parkir dengan kemudahan mengunci"
+          ],
+          [
+            "Keselamatan",
+            "Penggunaan prinsip CPTED"
+          ]
+        ]
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "TOD-SG-P6",
+      "documentId": "A2-05",
+      "title": "PTOD 6 — Kemudahan masyarakat",
+      "answer": "Keperluan kemudahan masyarakat dinilai berdasarkan penduduk tambahan dan kemudahan sedia ada di ZPT dan sekitarnya. Dokumen membenarkan pendekatan pengambilan balik tanah, penyediaan vertikal bersepadu dalam bangunan atau sumbangan bagi menaik taraf kemudahan sedia ada.",
+      "pages": [
+        27
+      ],
+      "section": "6.0 / PTOD 6",
+      "keywords": [
+        "ptod 6",
+        "prinsip 6",
+        "kemudahan masyarakat",
+        "community facilities",
+        "kemudahan sedia ada",
+        "vertikal",
+        "sumbangan",
+        "pengambilan balik tanah",
+        "menaik taraf"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Asas penilaian",
+            "Kemudahan sedia ada dan keperluan penduduk yang dijana"
+          ],
+          [
+            "Kaedah 1",
+            "Pengambilan balik tanah"
+          ],
+          [
+            "Kaedah 2",
+            "Kemudahan vertikal bersepadu dalam bangunan"
+          ],
+          [
+            "Kaedah 3",
+            "Sumbangan untuk menaik taraf kemudahan sedia ada"
+          ]
+        ]
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "TOD-SG-P7",
+      "documentId": "A2-05",
+      "title": "PTOD 7 — Tempat letak kenderaan, motosikal dan OKU",
+      "answer": "Dasar 2016 membezakan kadar TLK/TLM bagi pembangunan perumahan berbilang tingkat yang disenaraikan dan bagi komersial. TLK OKU tambahan 2% daripada keseluruhan TLK bagi kedua-dua jenis, berhampiran lif dan ramp. Nilai komersial 1 TLM/1,810 kaki persegi dikekalkan seperti yang dicetak dalam sumber.",
+      "pages": [
+        28
+      ],
+      "section": "6.0 / PTOD 7",
+      "keywords": [
+        "ptod 7",
+        "prinsip 7",
+        "tlk",
+        "tlm",
+        "oku",
+        "parkir",
+        "parking",
+        "tempat letak kenderaan",
+        "tempat letak motosikal",
+        "tlk oku",
+        "pengurangan parkir",
+        "ramp"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Perumahan berbilang tingkat (kos tinggi, Rumah Selangorku, pangsapuri perkhidmatan atau SOHO) — TLK",
+            "1 petak/unit"
+          ],
+          [
+            "Perumahan — TLM",
+            "10% daripada jumlah TLK"
+          ],
+          [
+            "Komersial/perdagangan — TLK",
+            "1 petak/1,000 kaki persegi ruang lantai kasar"
+          ],
+          [
+            "Komersial/perdagangan — TLM",
+            "1 petak/1,810 kaki persegi ruang lantai kasar"
+          ],
+          [
+            "TLK OKU (kedua-dua jenis)",
+            "Tambahan 2% daripada jumlah TLK; berhampiran lif dan ramp"
+          ]
+        ],
+        "residential": {
+          "carSpacesPerUnit": 1,
+          "motorcyclePercentOfCarSpaces": 10
+        },
+        "commercial": {
+          "carSpacePerGfa_sqft": 1000,
+          "motorcycleSpacePerGfa_sqft": 1810
+        },
+        "additionalOkuPercentOfCarSpaces": 2
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "TOD-SG-P8",
+      "documentId": "A2-05",
+      "title": "PTOD 8 — Perkhidmatan bas perantara",
+      "answer": "Pemaju dan pihak berkuasa berkaitan perlu memastikan perkhidmatan bas perantara menghubungkan kawasan tumpuan awam, termasuk institusi pendidikan, kesihatan dan keselamatan.",
+      "pages": [
+        29
+      ],
+      "section": "6.0 / PTOD 8",
+      "keywords": [
+        "ptod 8",
+        "prinsip 8",
+        "bas perantara",
+        "feeder bus",
+        "bas pengantara",
+        "bas transit",
+        "sambungan transit",
+        "first last mile"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Perkhidmatan",
+            "Bas perantara (feeder bus)"
+          ],
+          [
+            "Destinasi",
+            "Kawasan tumpuan awam seperti institusi pendidikan, kesihatan dan keselamatan"
+          ]
+        ]
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
+    },
+    {
+      "id": "TOD-SG-P9",
+      "documentId": "A2-05",
+      "title": "PTOD 9 — Bangunan hijau",
+      "answer": "Reka bentuk bangunan digalakkan menggunakan konsep bangunan hijau, termasuk penggunaan solar, bahan cekap tenaga dan penarafan hijau. Dokumen menekankan ventilasi dan pencahayaan semula jadi serta elemen mesra alam pada landskap kejur.",
+      "pages": [
+        30
+      ],
+      "section": "6.0 / PTOD 9",
+      "keywords": [
+        "ptod 9",
+        "prinsip 9",
+        "bangunan hijau",
+        "green building",
+        "solar",
+        "energy efficient",
+        "efisien tenaga",
+        "ventilasi",
+        "natural lighting",
+        "cahaya semulajadi",
+        "penarafan hijau",
+        "lanskap"
+      ],
+      "parameter": {
+        "rows": [
+          [
+            "Tenaga",
+            "Solar, bahan cekap tenaga dan penarafan bangunan hijau"
+          ],
+          [
+            "Reka bentuk",
+            "Ventilasi dan pencahayaan semula jadi"
+          ],
+          [
+            "Bahan binaan/landskap",
+            "Elemen mesra alam pada perabot jalan dan laluan pejalan kaki"
+          ]
+        ]
+      },
+      "source": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+      "reviewStatus": "source_checked",
+      "scope": "Selangor",
+      "pageType": "PDF",
+      "applicability": "Rujukan kandungan dokumen 2016; semak Rancangan Tempatan yang berkuat kuasa, dasar negeri/PBT dan piawaian terkini sebelum pemakaian atau keputusan kelulusan."
     }
   ]
 }

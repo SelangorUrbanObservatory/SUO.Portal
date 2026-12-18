@@ -41,12 +41,55 @@
   const best=hits[0];if(!best)return null;
   const seen=new Set();const picked=hits.filter(x=>{const key=x.doc.id+"|"+(x.section||x.page);if(x.score<best.score-3||seen.has(key))return false;seen.add(key);return true}).slice(0,4);
   const loc=x=>x.section?x.section:"Halaman PDF "+x.page+(x.pageReference?" · "+x.pageReference:"");
-  return {title:"Padanan kandungan dokumen",badge:"CARIAN KANDUNGAN PDF",summary:"Saya menemui halaman atau bahagian dokumen yang mengandungi kata kunci berkaitan. Padanan ini menunjukkan lokasi rujukan, bukan pengesahan ketetapan atau jawapan berangka.",insights:picked.map(x=>({label:loc(x),title:x.doc.title,text:"Kata kunci: "+x.match.join(", ")})),sources:picked.map(x=>x.doc.title+" · "+loc(x)),actions:[...new Set(picked.map(x=>x.doc.title))].map(t=>({label:"Baca "+t,url:link(t)}))};
+  return {title:"Padanan kandungan dokumen",badge:"CARIAN KANDUNGAN PDF",summary:"Saya menemui halaman atau bahagian dokumen yang mengandungi kata kunci berkaitan. Padanan ini menunjukkan lokasi rujukan, bukan pengesahan ketetapan atau jawapan berangka.",insights:picked.map(x=>({label:loc(x),title:x.doc.title,text:"Kata kunci: "+x.match.join(", ")})),sources:picked.map(x=>x.doc.title+" · "+loc(x)),actions:[...picked.filter(x=>x.doc.id==="A2-05").map(x=>todAction(x.page)),...new Set(picked.filter(x=>x.doc.id!=="A2-05").map(x=>x.doc.title))].map(x=>typeof x==="string"?({label:"Baca "+x,url:link(x)}):x).concat(picked.some(x=>x.doc.id==="A2-05")?[todIndexAction]:[])};
  }
  const gisCode=/\b(?:trm|tpk|tpi|tis|tlr|tp|ipg|ifu|pt|htn|ba|pn)\d{3,4}\b/g;
  let technicalCache;
  const loadTechnical=()=>technicalCache||(technicalCache=fetch("data/suo-technical-knowledge.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).catch(e=>{technicalCache=null;throw e}));
+ const todAction=(page,label)=>({label:label||"Baca Dasar TOD Selangor · PDF hlm. "+page,url:"knowledge-hub/?"+new URLSearchParams({q:"Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",baca:"tod-selangor",halaman:String(page)})});
+ const todIndexAction={label:"Teroka semua kata kunci TOD",url:"knowledge-hub/intelligence/?mode=index&doc=A2-05"};
+ const todTechAction={label:"Rekod teknikal TOD Selangor",url:"knowledge-hub/intelligence/?mode=technical&q=TOD%20Selangor"};
+ const nationalTOD=q=>/\b(gp028|2018|persekutuan|nasional|negara)\b/.test(q);
+ const todContext=q=>/\b(tod|zpt|transit|ptod)\b/.test(q);
+ const stateTOD=q=>!nationalTOD(q)&&(/\bptod\b/.test(q)||/\bsoho\b/.test(q)&&/\b(harga|saiz|kuota|unit|milik|pendapatan|price|size)\b/.test(q)||todContext(q)&&(/\b(selangor|2016)\b/.test(q)||/\b(nisbah plot|plot ratio|densiti|density|kepadatan|soho|ruang niaga mampu milik|kedai mampu milik|prinsip|feeder bus|bas perantara|bangunan hijau|green building|modal split|cpted)\b/.test(q)));
+ const isStateGlossary=x=>x.documentId==="A2-05"||["SUO-TOD-001","SUO-TOD-002"].includes(x.id);
+ function todDefinition(q,g){
+  if(!/\b(apa itu|maksud|definisi|takrifan|what is|meaning|definition)\b/.test(q))return null;
+  const ts=tokens(q).filter(t=>!["maksud","definisi","takrifan","meaning","definition","2016","negeri","selangor","tod","transit","itu"].includes(t));
+  const stateGloss=g.glossary.filter(x=>isStateGlossary(x)&&x.reviewStatus==="source_checked");
+  const match=stateGloss.map(x=>{const aliases=[x.term,...(x.aliases||[])].map(normalize);
+  const exact=aliases.some(a=>a&&has(q,a));const covered=ts.filter(t=>aliases.some(a=>has(a,t))).length;
+  return {x,score:exact?20+covered:covered&&covered===ts.length?10+covered:0}}).filter(x=>x.score).sort((a,b)=>b.score-a.score);
+  if(!match.length)return null;
+  const x=match[0].x;
+  if(!stateTOD(q)&&!todContext(q)&&!x.aliases?.some(a=>has(q,normalize(a)))&&!has(q,normalize(x.term)))return null;
+  const page=Number.parseInt(x.source.page,10);
+  return {title:x.term,badge:"TAKRIFAN TOD SELANGOR 2016",summary:escape(x.definition)+"<br><small>Takrifan / konteks dokumen 2016, bukan pengesahan pemakaian semasa.</small>",insights:[],sources:[x.source.document+" · "+x.source.section+" · PDF hlm. "+x.source.page],actions:[todAction(page),todIndexAction]};
+ }
+ async function stateTodTechnical(q,db){
+  let data;try{data=await loadTechnical()}catch(e){return null}
+  const records=data.records.filter(x=>x.documentId==="A2-05"&&x.reviewStatus==="source_checked");if(!records.length)return null;
+  const byId=id=>records.find(x=>x.id==="TOD-SG-"+id);
+  const explicit=/\b(?:ptod|prinsip)(?: perancangan)?\s*([1-9])\b/.exec(q);
+  if(/\b(?:9|sembilan|semua|senarai|apakah)\s+prinsip\b/.test(q)||(/\bprinsip\b/.test(q)&&!explicit&&/\b(tod|ptod|transit)\b/.test(q)&&!/^(?:.*\b(?:nisbah plot|densiti|tlk|soho|cpted|basikal|bas perantara|feeder bus|bangunan hijau|kemudahan masyarakat|ruang niaga)\b).*$/.test(q))){
+   const ps=records.filter(x=>/^TOD-SG-P[1-9]$/.test(x.id));
+   return {title:"Sembilan Prinsip Perancangan TOD Selangor (2016)",badge:"DASAR TOD SELANGOR 2016",summary:"Dokumen menetapkan sembilan prinsip perancangan dalam seksyen 6.0. Semak pemakaian dan piawaian semasa dengan PBT.",table:{columns:["Prinsip","Rujukan PDF"],rows:ps.map(x=>[x.title,"Hlm. "+x.pages[0]])},insights:ps.map(x=>({label:x.section,title:x.title,text:x.answer})),sources:ps.map(x=>x.source+" · "+x.section+" · PDF hlm. "+x.pages.join(", ")),actions:[todTechAction,todIndexAction,todAction(22)]};
+  }
+  const subjectTokens=tokens(q).filter(t=>!["tod","zpt","transit","ptod","2016","dasar","prinsip","berapa","apa","maksud","minimum","maksimum","maksima","maximum","had","peratus","kadar","jumlah","syarat","keperluan","pdf","rujukan","dokumen","piawaian"].includes(t));
+  const ranked=records.map(x=>{
+    let score=0;
+    for(const k of x.keywords){const key=normalize(k);if(has(q,key))score+=key.includes(" ")?12:["zpt","radius","jarak","lingkungan","intensiti","densiti","tlk","tlm","oku","soho","cpted","ventilasi","kiosk"].includes(key)?6:4}
+    const head=normalize(x.title);score+=subjectTokens.filter(t=>has(head,t)).length*2;
+    return {x,score};
+  }).sort((a,b)=>b.score-a.score);
+  let rec=explicit?byId("P"+explicit[1]):ranked[0]?.score>=4?ranked[0].x:null;
+  if(!rec&&!subjectTokens.length)rec=byId(q.includes("zpt")?"ZPT":"DEF");
+  if(!rec)return null;
+  const {summary,table}=technicalTable(rec,data);
+  return {title:rec.title,badge:"DASAR TOD SELANGOR 2016",summary:summary+"<br><small>"+escape(rec.applicability)+"</small>",table,insights:[],sources:[rec.source+" · "+rec.section+" · PDF hlm. "+rec.pages.join(", ")],actions:[...rec.pages.map(page=>todAction(page)),todTechAction,todIndexAction]};
+ }
  function technicalTable(rec,data){
+  if(rec.documentId==="A2-05"&&Array.isArray(rec.parameter?.rows))return {summary:escape(rec.answer),table:{columns:["Perkara","Ketetapan / konteks 2016"],rows:rec.parameter.rows}};
   const p=rec.parameter||{};
   if(rec.documentId==="B-01"&&Array.isArray(p.rows))return {summary:escape(rec.answer),table:{columns:["Perkara","Piawaian"],rows:p.rows}};
   if(rec.id==="GIS-CLASS"&&Array.isArray(p.counts))return {summary:"Jadual 3.4 melaporkan <strong>12 jenis GT1, 55 kategori GT2 dan 381 aktiviti GT3</strong>. Jadual perincian 3.7–3.18 memberikan 378 kod GT3 unik untuk carian.",table:{caption:"Klasifikasi guna tanah semasa menurut Jadual 3.4",columns:["Jenis guna tanah (GT1)","GT2","GT3"],rows:p.counts,total:["Jumlah",p.gt2,p.gt3],numericColumns:[1,2]}};
@@ -148,7 +191,7 @@
  }
  async function answer(raw){
   const q=expand(raw),ts=tokens(q);if(!ts.length)return null;
-  const docIntent=Boolean(q.match(gisCode))||/\b(dokumen|pdf|rujukan|guideline|document|library|perpustakaan|katalog|garis panduan|manual|dasar|policy|piawaian|standard|takrifan|definisi|maksud|tod|zpt|ksas|kpu|mp\d+|gtn[123]|gt[123]|gis|kod gtn|kod guna tanah|kod warna|rgb|klasifikasi|metadata|pt\d{3}|upi|fcode|dd1000|zon neutralisasi|anjakan|densiti|nisbah plot|plot ratio|mgpppns|rumah selangorku|rsku|tlk|tlm|oku|tahfiz|zoning|kampung|sia|akta|ladang solar|pelancongan)\b/.test(q);
+  const docIntent=Boolean(q.match(gisCode))||/\b(dokumen|pdf|rujukan|guideline|document|library|perpustakaan|katalog|garis panduan|manual|dasar|policy|piawaian|standard|takrifan|definisi|maksud|tod|zpt|ksas|kpu|mp\d+|gtn[123]|gt[123]|gis|kod gtn|kod guna tanah|kod warna|rgb|klasifikasi|metadata|pt\d{3}|upi|fcode|dd1000|zon neutralisasi|anjakan|densiti|nisbah plot|plot ratio|mgpppns|rumah selangorku|rsku|tlk|tlm|oku|tahfiz|zoning|kampung|sia|akta|ladang solar|pelancongan|ptod|soho|cpted|feeder bus|bas perantara|bangunan hijau|green building|modal split|ruang niaga mampu milik|pangsapuri perkhidmatan|ventilasi|pencahayaan semula jadi|kiosk)\b/.test(q);
   if(!docIntent)return null;
   if(/\b(buka|open|cari|find|senarai|list)\b/.test(q)&&/\b(dashboard|aplikasi|geoportal|storymap)\b/.test(q)&&!/\b(dokumen|pdf|rujukan)\b/.test(q))return null;
   const [db,g]=await load();
@@ -156,8 +199,9 @@
   const numeric=/\b(berapa|jumlah|bilangan|how many|how much|keluasan|luas|area|penduduk|population|densiti|density)\b/.test(q);
   const locality=/\b(petaling|klang|gombak|sepang|hulu langat|kuala langat|kuala selangor|hulu selangor|sabak bernam|mbsa|mbpj|mbsj|mbdk|mpaj|mpkj|mpks|mphs|mpkl|mpsp|mdsb)\b/.test(q);
   if(numeric&&locality&&!catalogue)return null;
-  const stateTod=/\b(tod|zpt|transit)\b/.test(q)&&/\b(selangor|2016)\b/.test(q)&&!/\b(gp028|2018|persekutuan|negara)\b/.test(q);
-  if(stateTod&&!/\b(cari|buka|senarai|find|open|list)\b/.test(q)){const statePage=await pageAnswer(q,db,'A2-05');if(statePage)return statePage;}
+  const stateTod=stateTOD(q),docLookup=/\b(cari|buka|senarai|find|open|list)\b/.test(q)&&catalogue;
+  if(!nationalTOD(q)&&!docLookup){const def=todDefinition(q,g);if(def)return def;}
+  if(stateTod&&!docLookup){const structured=await stateTodTechnical(q,db);if(structured)return structured;const statePage=await pageAnswer(q,db,'A2-05');if(statePage)return statePage;}
   const technical=stateTod?null:await technicalAnswer(q,db);if(technical)return technical;
   const candidates=[];
   for(const x of g.glossary.filter(x=>x.reviewStatus==="source_checked"&&x.source)){const t=x.term,body=x.definition+" "+(x.classification||[]).join(" ");const r=rank(q,t,body,x.aliases||[]);if(r.n>=5&&r.hit&&r.ratio>=.5)candidates.push({title:t,text:body,source:[x.source.document,x.source.section,"hlm. "+x.source.page+" ("+x.source.pageType+")"].filter(Boolean).join(" · "),query:x.source.catalogQuery,score:r.n,kind:"Takrifan"})}

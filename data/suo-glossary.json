@@ -1,10 +1,10 @@
 {
   "meta": {
-    "count": 66,
-    "version": "2.1",
-    "updated": "2026-12-01",
+    "count": 90,
+    "version": "2.2",
+    "updated": "2026-12-18",
     "legacyCount": 50,
-    "sourceCheckedCount": 16,
+    "sourceCheckedCount": 40,
     "notes": "Rekod asal dikekalkan; definisi baharu ialah ringkasan sumber yang disemak, bukan petikan verbatim. Kelulusan pemakaian rasmi SUO masih diperlukan."
   },
   "glossary": [
@@ -530,6 +530,644 @@
         "Kampung Orang Asli"
       ],
       "version": "1.0"
+    },
+    {
+      "id": "SUO-TOD-SG-PTOD",
+      "term": "Prinsip Perancangan TOD (PTOD)",
+      "definition": "Sembilan prinsip dalam seksyen 6.0 Dasar TOD Selangor 2016, meliputi guna tanah, intensiti, keterangkuman, akses, kemudahan, parkir, bas dan bangunan hijau.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "PTOD",
+        "sembilan prinsip",
+        "9 prinsip"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "6.0",
+        "page": "20–30",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-MIX",
+      "term": "Pembangunan bercampur (TOD)",
+      "definition": "Gabungan kediaman, perniagaan, institusi dan kemudahan masyarakat dalam ZPT untuk memudahkan aktiviti harian berdekatan transit.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "mixed use",
+        "guna tanah bercampur"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 1",
+        "page": "22",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-INT",
+      "term": "Intensiti pembangunan TOD",
+      "definition": "Tahap pembangunan sekitar transit yang digalakkan melalui nisbah plot dan densiti, tertakluk kepada kapasiti infrastruktur serta penentuan PBT.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "intensiti",
+        "development intensity"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 2",
+        "page": "23",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-PLOT",
+      "term": "Nisbah plot dalam TOD Selangor",
+      "definition": "Parameter intensiti ruang lantai; dokumen 2016 menyatakan maksimum 1:8, tertakluk pertimbangan PBT dan kesesuaian kemudahan.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "nisbah plot",
+        "plot ratio"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 2",
+        "page": "23",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-DEN",
+      "term": "Densiti perumahan dalam ZPT",
+      "definition": "Bilangan unit per ekar; dokumen membezakan perumahan berbilang tingkat kos tinggi dan rumah mampu milik.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "densiti",
+        "density",
+        "kepadatan perumahan"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 2",
+        "page": "23",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-RMM",
+      "term": "Rumah mampu milik dalam TOD",
+      "definition": "Penyediaan perumahan bersasar di ZPT yang tertakluk dasar LPHS/Rumah Selangorku.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "rumah mampu milik",
+        "Rumah Selangorku",
+        "RSKU"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 1–2",
+        "page": "22–23",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-SP",
+      "term": "Pangsapuri perkhidmatan mampu milik (TOD)",
+      "definition": "Unit mampu milik dalam pembangunan pangsapuri perkhidmatan komersial; dasar 2016 memperuntukkan 30% daripada ruang lantai kasar jenis tersebut.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "serviced apartment",
+        "pangsapuri perkhidmatan"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 3",
+        "page": "24",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-SOHO",
+      "term": "Small Office Home Office (SOHO)",
+      "definition": "Jenis unit komersial yang diberikan ketetapan penyediaan unit mampu milik berasingan dalam PTOD 3.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "SOHO",
+        "Small Office Home Office"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 3",
+        "page": "24",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-GFA",
+      "term": "Ruang lantai kasar dalam TOD",
+      "definition": "Asas pengiraan kuota ruang lantai bagi unit atau ruang niaga mampu milik dan kadar parkir komersial dalam dokumen.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "gross floor area",
+        "GFA",
+        "luas ruang lantai kasar"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 3, 4, 7",
+        "page": "24–25, 28",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-NIAGA",
+      "term": "Ruang niaga mampu milik (TOD)",
+      "definition": "Ruang lot kecil atau kiosk bagi peniaga kecil, disediakan untuk sewaan dengan kadar ditetapkan Pihak Berkuasa Negeri.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "kedai mampu milik",
+        "ruang niaga mampu milik",
+        "kiosk"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 4",
+        "page": "25",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-WALK",
+      "term": "Laluan pejalan kaki TOD",
+      "definition": "Laluan berbumbung atau tertutup yang disambungkan ke stesen, mengutamakan keselamatan dan akses berjalan kaki.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "walkway",
+        "pejalan kaki",
+        "walkable",
+        "walkability"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 5",
+        "page": "26",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-CYCLE",
+      "term": "Laluan basikal TOD",
+      "definition": "Rangkaian laluan basikal yang menghubungkan pembangunan dengan stesen transit serta tempat parkir basikal yang boleh dikunci.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "cycling",
+        "laluan basikal",
+        "parkir basikal"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 5",
+        "page": "26",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-CPTED",
+      "term": "Crime Prevention Through Environmental Design (CPTED)",
+      "definition": "Prinsip reka bentuk keselamatan persekitaran yang ditekankan bagi laluan pejalan kaki dan basikal dalam PTOD 5.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "CPTED",
+        "reka bentuk keselamatan"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 5",
+        "page": "26",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-FAC",
+      "term": "Kemudahan masyarakat dalam ZPT",
+      "definition": "Kemudahan untuk memenuhi keperluan penduduk di ZPT dan sekitarnya dengan mengambil kira kemudahan sedia ada.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "community facilities",
+        "kemudahan masyarakat"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 6",
+        "page": "27",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-VERT",
+      "term": "Kemudahan masyarakat vertikal",
+      "definition": "Pendekatan menyediakan kemudahan masyarakat secara bersepadu di dalam bangunan.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "pembangunan vertikal",
+        "kemudahan vertikal"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 6",
+        "page": "27",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-TLK",
+      "term": "Tempat Letak Kenderaan (TLK) dalam TOD",
+      "definition": "Petak parkir kenderaan yang dikawal melalui kadar mengikut jenis pembangunan perumahan atau komersial.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "TLK",
+        "parking",
+        "parkir"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 7",
+        "page": "28",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-TLM",
+      "term": "Tempat Letak Motosikal (TLM) dalam TOD",
+      "definition": "Petak parkir motosikal; penyediaannya dikira berasaskan jumlah TLK bagi perumahan atau ruang lantai kasar bagi komersial.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "TLM",
+        "parkir motosikal"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 7",
+        "page": "28",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-OKU",
+      "term": "TLK OKU dalam TOD",
+      "definition": "Petak tambahan untuk OKU, ditempatkan berdekatan lif dan ramp mengikut dokumen 2016.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "TLK OKU",
+        "parkir OKU",
+        "accessible parking"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 7",
+        "page": "28",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-BUS",
+      "term": "Bas perantara (Feeder Bus)",
+      "definition": "Perkhidmatan bas untuk menyambungkan transit dengan kawasan tumpuan awam, termasuk pendidikan, kesihatan dan keselamatan.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "feeder bus",
+        "bas perantara",
+        "bas pengantara"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 8",
+        "page": "29",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-GREEN",
+      "term": "Bangunan hijau (Green Building) dalam TOD",
+      "definition": "Konsep reka bentuk yang menggalakkan solar, bahan cekap tenaga, penarafan hijau, pengudaraan dan pencahayaan semula jadi serta elemen mesra alam.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "green building",
+        "bangunan hijau"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 9",
+        "page": "30",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-VENT",
+      "term": "Ventilasi semula jadi dalam TOD",
+      "definition": "Penggunaan aliran udara semula jadi dalam reka bentuk bangunan hijau bagi menyokong pengudaraan.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "ventilasi",
+        "pengudaraan semula jadi"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 9",
+        "page": "30",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-LIGHT",
+      "term": "Pencahayaan semula jadi dalam TOD",
+      "definition": "Pemanfaatan cahaya semula jadi bagi mengurangkan keperluan tenaga bangunan.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "natural lighting",
+        "cahaya semula jadi",
+        "pencahayaan semula jadi"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "PTOD 9",
+        "page": "30",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-MODAL",
+      "term": "Modal split pengangkutan awam",
+      "definition": "Bahagian penggunaan mod pengangkutan; dokumen 2016 menyatakan sasaran penggunaan pengangkutan awam Selangor 60% menjelang 2035, bukan pencapaian semasa.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "modal split",
+        "mode share",
+        "modal share"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "1.0",
+        "page": "12",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
+    },
+    {
+      "id": "SUO-TOD-SG-RT",
+      "term": "Penerimapakaian TOD dalam Rancangan Tempatan",
+      "definition": "Dokumen 2016 menetapkan pengubahan Rancangan Tempatan oleh PBT sebelum penerimagunaan dasar TOD.",
+      "category": "Pengangkutan",
+      "aliases": [
+        "rancangan tempatan",
+        "kebenaran merancang",
+        "penerimapakaian"
+      ],
+      "source": {
+        "document": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)",
+        "section": "Pendahuluan",
+        "page": "9",
+        "pageType": "PDF",
+        "catalogQuery": "Dasar Perancangan Pembangunan Berorientasikan Transit Negeri Selangor (2016)"
+      },
+      "reviewStatus": "source_checked",
+      "definitionType": "paraphrase",
+      "version": "1.0",
+      "documentId": "A2-05",
+      "keywords": [
+        "TOD",
+        "Selangor",
+        "2016"
+      ]
     }
   ]
 }
